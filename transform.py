@@ -326,13 +326,14 @@ def create_bulletin_stub(src_path, dst_path, xslt_path, base_name, all_ones=Fals
                             'vars': ['', *range(int(g['from']), int(g['to']) + 1)]
                         })
             elif g['type'] == 'multiselect':
-                json.append({
-                    'type': 'multi',
-                    'num': g['start'],
-                    'count': len(g['answs']),
-                    'text': g['prefix'],
-                    'vars': ['', *(a['text'] for a in g['answs'])]
-                })
+                for i, q in enumerate(g['questions']):
+                    json.append({
+                        'type': 'multi',
+                        'num': g['start'] + i,
+                        'count': len(g['answs']),
+                        'text': q['full_text'],
+                        'vars': ['', *(a['text'] for a in g['answs'])]
+                    })
             elif g['type'] == 'treeselect':
                 for i, q in enumerate(g['questions']):
                     json.append({
