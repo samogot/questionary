@@ -19,8 +19,11 @@ How it works:
   renamed, so no request sees a half-written file.
 - Before anything else, every path in the target's "required_remote_files" (e.g. the
   server's config/secrets.php, which is not in git) must exist on the server.
-- Before uploading, the current remote copy of every file about to change is checked
-  against the manifest. If it was edited on the server outside of deploys, the deploy
+- The manifest is not trusted blindly: every tracked file's size on the server is
+  compared with what the last deploy wrote, and files that look different are
+  downloaded and checked. Files restored or edited by hand are therefore uploaded
+  again (they show as "drift"). Before uploading, the current remote copy of every file
+  about to change is checked against the manifest. If it was edited on the server outside of deploys, the deploy
   stops and lists those files, so nobody's manual edits get overwritten silently.
   The first deploy to a target has no manifest; pass --assume-deployed REV to say
   which revision the server holds now (e.g. the snapshot import commit).
@@ -91,14 +94,28 @@ def matches_redacted(base: bytes, current: bytes) -> bool:
 
 
 def tree(git_dir: str, commit: str) -> dict:
-    """path (relative to server/) -> (mode, blob id)"""
+    """path (relative to server/) -> (mode, blob id, size)"""
     files = {}
-    for line in run('git', f'--git-dir={git_dir}', 'ls-tree', '-r', commit, PREFIX).splitlines():
+    for line in run('git', f'--git-dir={git_dir}', 'ls-tree', '-r', '-l', commit, PREFIX).splitlines():
         meta, path = line.split('\t', 1)
-        mode, kind, blob = meta.split()
+        mode, kind, blob, size = meta.split()
         if kind == 'blob':
-            files[path[len(PREFIX):]] = (mode, blob)
+            files[path[len(PREFIX):]] = (mode, blob, int(size))
     return files
+
+
+def blob_sizes(git_dir: str, blobs) -> dict:
+    blobs = sorted(blobs)
+    if not blobs:
+        return {}
+    out = subprocess.run(['git', f'--git-dir={git_dir}', 'cat-file', '--batch-check'],
+                         input='\n'.join(blobs) + '\n', check=True, capture_output=True, text=True).stdout
+    sizes = {}
+    for line in out.splitlines():
+        parts = line.split()
+        if len(parts) == 3:
+            sizes[parts[0]] = int(parts[2])
+    return sizes
 
 
 def contents(git_dir: str, commit: str, paths: list) -> dict:
@@ -159,6 +176,33 @@ class Remote:
                 self.ftp.sendcmd(f'SITE CHMOD 755 {self.path(rel)}')
             except ftplib.error_perm as e:
                 print(f'  warning: could not chmod {rel}: {e}')
+
+    def sizes(self, rel_files) -> dict:
+        """Size on the server of each given file that exists: rel path -> bytes."""
+        rel_files = sorted(set(rel_files))
+        try:
+            list(self.ftp.mlsd(self.root, facts=['type']))
+            use_mlsd = True
+        except ftplib.error_perm:
+            use_mlsd = False  # old server: fall back to one SIZE command per file
+        out = {}
+        if use_mlsd:
+            for d in sorted({posixpath.dirname(p) for p in rel_files}):
+                try:
+                    entries = list(self.ftp.mlsd(self.path(d), facts=['type', 'size']))
+                except ftplib.error_perm:
+                    continue  # directory doesn't exist yet
+                for name, facts in entries:
+                    if facts.get('type') == 'file' and 'size' in facts:
+                        out[posixpath.join(d, name) if d else name] = int(facts['size'])
+            return {p: out[p] for p in rel_files if p in out}
+        self.ftp.voidcmd('TYPE I')
+        for p in rel_files:
+            try:
+                out[p] = self.ftp.size(self.path(p))
+            except ftplib.error_perm:
+                pass
+        return out
 
     def is_dir(self, full: str) -> bool:
         cwd = self.ftp.pwd()
@@ -255,11 +299,14 @@ def main():
                  f'Upload it first (see server/config/README.md). Nothing was changed.')
 
     raw = remote.read(MANIFEST)
+    if raw and args.assume_deployed:
+        sys.exit(f'{args.target} already has {MANIFEST}; --assume-deployed is only for the first deploy. '
+                 f'Nothing was changed.')
     if raw:
         manifest = json.loads(raw)
     elif args.assume_deployed:
         base = resolve(args.assume_deployed)
-        manifest = {'commit': base, 'files': {p: blob for p, (_, blob) in tree(git_dir, base).items()}}
+        manifest = {'commit': base, 'files': {p: blob for p, (_, blob, _) in tree(git_dir, base).items()}}
     else:
         sys.exit(f'{args.target} has no {MANIFEST}. For the first deploy, pass --assume-deployed REV '
                  f'(the revision the server holds now) so edits made on the server can be detected.')
@@ -272,28 +319,41 @@ def main():
     def scheduled_for_removal(path):
         return any(path == r or (r.endswith('/') and path.startswith(r)) for r in removals)
 
-    changed = sorted(p for p, (_, blob) in files.items() if manifest['files'].get(p) != blob)
+    # What is really on the server? The manifest only says what the last deploy wrote,
+    # so compare sizes of all tracked files and download the ones that look different.
+    remote_sizes = remote.sizes(files)
+    deployed_sizes = blob_sizes(git_dir, set(manifest['files'].values()))
+    candidates = [p for p, (_, blob, _) in files.items()
+                  if manifest['files'].get(p) != blob
+                  or p not in remote_sizes
+                  or remote_sizes[p] != deployed_sizes.get(manifest['files'][p])]
+    remote_now = {p: remote.read(p) if p in remote_sizes else None for p in candidates}
+    base_tree = tree(git_dir, manifest['commit']) if manifest.get('commit') else {}
+    base_data = contents(git_dir, manifest['commit'], [p for p in candidates if p in base_tree])
+    changed, drifted, already = [], [], []
+    for p in sorted(candidates):
+        cur, blob = remote_now[p], files[p][1]
+        if cur is not None and blob_id(cur) == blob:
+            already.append(p)  # server already has the new version
+            continue
+        changed.append(p)
+        if cur is not None and blob_id(cur) != manifest['files'].get(p) \
+                and not matches_redacted(base_data.get(p, b''), cur):
+            drifted.append(p)
     untracked_now = sorted(p for p in set(manifest['files']) - set(files) if not scheduled_for_removal(p))
     for p in changed:
-        print(f'  {"new " if p not in manifest["files"] else "upd "} {p}')
+        tag = 'new ' if remote_now[p] is None else 'drift' if p in drifted else 'upd '
+        print(f'  {tag} {p}')
     for p in untracked_now:
         print(f'  gone {p}  (no longer in the repo; left on the server, add it to remove-on-server.txt to delete)')
-
-    remote_now = {p: remote.read(p) for p in changed}
-    suspects = [p for p, cur in remote_now.items()
-                if cur is not None and blob_id(cur) not in (manifest['files'].get(p), files[p][1])]
-    base_data = contents(git_dir, manifest['commit'], [p for p in suspects if p in manifest['files']]) \
-        if manifest.get('commit') else {}
-    drifted = [p for p in suspects if not matches_redacted(base_data.get(p, b''), remote_now[p])]
 
     present = [r for r in removals if remote.exists(r)]
     for r in present:
         print(f'  del  {r}')
 
     if drifted:
-        print(f'{len(drifted)} file(s) were changed on the server since the last deploy:')
-        for p in drifted:
-            print(f'  drift {p}')
+        print(f'{len(drifted)} file(s) marked "drift" differ on the server from what the last deploy '
+              f'wrote (edited or restored by hand).')
         if not args.force:
             sys.exit('Stopping. Bring those edits into the repo first, or rerun with --force to overwrite them.')
 
@@ -311,6 +371,8 @@ def main():
         print(f'  [{i}/{len(changed)}] {p}')
         remote.write(p, data[p], executable=files[p][0] == '100755')
         manifest['files'][p] = files[p][1]
+    for p in already:
+        manifest['files'][p] = files[p][1]
     manifest.update(previous_commit=manifest.get('commit'), commit=commit,
                     deployed_at=time.strftime('%Y-%m-%dT%H:%M:%S%z'))
     remote.write(MANIFEST, json.dumps(manifest, indent=1, sort_keys=True).encode())
@@ -325,8 +387,13 @@ def main():
     if args.skip_removals:
         return
     for r in present:
-        print(f'  del  {r}')
+        print(f'  deleting {r}')
         remote.remove(r)
+    if present:
+        gone = [p for p in manifest['files'] if p not in files and scheduled_for_removal(p)]
+        for p in gone:
+            del manifest['files'][p]
+        remote.write(MANIFEST, json.dumps(manifest, indent=1, sort_keys=True).encode())
     print('done')
 
 
