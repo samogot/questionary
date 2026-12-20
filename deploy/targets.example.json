@@ -1,0 +1,19 @@
+{
+  "staging": {
+    "host": "ftp.example.com",
+    "user": "staging-ftp-user",
+    "password": "only for staging; leave out for production and use $DEPLOY_PASSWORD_<TARGET> or the prompt",
+    "remote_dir": "/",
+    "tls": true,
+    "require_reviewed": false,
+    "smoke_urls": ["https://staging.example.org/", "https://staging.example.org/bulletin.php?bulletin_id=1"]
+  },
+  "production": {
+    "host": "ftp.example.com",
+    "user": "production-ftp-user",
+    "remote_dir": "/iris-psy.org.ua/questionary",
+    "tls": true,
+    "require_reviewed": true,
+    "smoke_urls": ["https://questionary.iris-psy.org.ua/", "https://questionary.iris-psy.org.ua/bulletin.php?bulletin_id=1"]
+  }
+}

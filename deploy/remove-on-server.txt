@@ -1,0 +1,16 @@
+# Paths under the web root that deploys delete on the server (after a passing smoke test).
+# Deploys never delete anything else.
+
+# Replaced by ~/.site-config/<domain>/<site>.json (see server/config/README.md).
+secrets.py
+__pycache__/
+
+# Dead Android-era and unreachable files.
+upload.php
+cmp/Upload/
+register.php
+register.html
+1.php
+QuestionaryServer.iml
+Questionary.apk
+last.apk
