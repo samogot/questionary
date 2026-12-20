@@ -2,6 +2,20 @@ Redirect /register_new.html /register_new.php
 Redirect /register.php /register_new.php
 Redirect /register.html /register_new.php
 
+# Files that are only read by code on the server must not be downloadable.
+# secrets.py and its __pycache__ copy held the DB password in plain text.
+<FilesMatch "\.(py|pyc|sql|lock|iml|ini|log|md)$|^composer\.json$|^\.">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+RedirectMatch 404 ^/(vendor|config|__pycache__)(/|$)
+RedirectMatch 404 ^/cmp/[^/]+/db(/|$)
+
 RewriteEngine On
 RewriteBase /
 RewriteCond %{HTTP_HOST} ^(www.)?questionary.profprestige.org.ua [NC]
