@@ -41,6 +41,10 @@ import json
 import os
 import posixpath
 import re
+try:
+    import ssl
+except ImportError:  # Python without SSL support
+    ssl = None
 import subprocess
 import sys
 import tarfile
@@ -177,11 +181,38 @@ class Remote:
             except ftplib.error_perm as e:
                 print(f'  warning: could not chmod {rel}: {e}')
 
+    def _mlsd(self, full: str):
+        """MLSD that tolerates file names that aren't UTF-8.
+
+        ftplib.mlsd() decodes the listing strictly as UTF-8 and crashes on the old
+        cp1251-named files in some study folders. Those can't be tracked files, so
+        their names only need to survive decoding, not be readable.
+        """
+        self.ftp.sendcmd('TYPE A')
+        raw = []
+        with self.ftp.transfercmd('MLSD ' + full) as conn, conn.makefile('rb') as fp:
+            for line in fp:
+                raw.append(line.rstrip(b'\r\n'))
+            if ssl is not None and isinstance(conn, ssl.SSLSocket):
+                conn.unwrap()
+        self.ftp.voidresp()
+        for line in raw:
+            facts_found, _, name = line.decode('utf-8', 'surrogateescape').partition(' ')
+            entry = {}
+            for fact in facts_found.rstrip(';').split(';'):
+                key, _, value = fact.partition('=')
+                entry[key.lower()] = value
+            yield name, entry
+
     def sizes(self, rel_files) -> dict:
         """Size on the server of each given file that exists: rel path -> bytes."""
         rel_files = sorted(set(rel_files))
         try:
-            list(self.ftp.mlsd(self.root, facts=['type']))
+            try:
+                self.ftp.sendcmd('OPTS MLST type;size;')
+            except ftplib.error_perm:
+                pass  # server sends its default facts, which include type and size
+            list(self._mlsd(self.root))
             use_mlsd = True
         except ftplib.error_perm:
             use_mlsd = False  # old server: fall back to one SIZE command per file
@@ -189,7 +220,7 @@ class Remote:
         if use_mlsd:
             for d in sorted({posixpath.dirname(p) for p in rel_files}):
                 try:
-                    entries = list(self.ftp.mlsd(self.path(d), facts=['type', 'size']))
+                    entries = list(self._mlsd(self.path(d)))
                 except ftplib.error_perm:
                     continue  # directory doesn't exist yet
                 for name, facts in entries:
@@ -215,12 +246,14 @@ class Remote:
             self.ftp.cwd(cwd)
 
     def exists(self, rel: str) -> bool:
+        # SIZE/CWD instead of listing the parent: listings can contain non-UTF-8 names.
         full = self.path(rel.rstrip('/'))
-        parent, name = posixpath.split(full)
         try:
-            return name in [posixpath.basename(n) for n in self.ftp.nlst(parent)]
+            self.ftp.voidcmd('TYPE I')
+            self.ftp.size(full)
+            return True
         except ftplib.error_perm:
-            return False
+            return self.is_dir(full)
 
     def remove(self, rel: str):
         full = self.path(rel.rstrip('/'))
