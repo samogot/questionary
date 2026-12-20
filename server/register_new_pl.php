@@ -94,7 +94,7 @@ function print_form() {
         </script>
         <div class="mb-3">
           <button class="btn btn-primary g-recaptcha" 
-            data-sitekey="6LfrqVgqAAAAAK7ILVf7UWYFrDctuT0S98M9eN3Y" 
+            data-sitekey="6LeR50wuAAAAAJFCEz9Y-iXqtaZpPhwcVyrVM4hK" 
             data-callback='onSubmit' 
             data-action='submit'>Rejestr</button>
         </div>
