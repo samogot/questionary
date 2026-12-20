@@ -17,28 +17,30 @@ $GL_SITE_NAME = "iris-psy.org.ua";
  * @global string $GL_HOST
  * @name $GL_HOST
  */
-$GL_HOST = "irispsy.mysql.tools";
+require_once dirname(__FILE__) . '/../lib/php/site_config.php';
+$GL_CONFIG = site_config();
+$GL_HOST = $GL_CONFIG['mysql_host'];
 
 /**
  * Имя БД
  * @global string $GL_DB_NAME
  * @name $GL_DB_NAME
  */
-$GL_DB_NAME = "irispsy_question";
+$GL_DB_NAME = $GL_CONFIG['mysql_database'];
 
 /**
  * Пользователь БД
  * @global string $GL_DB_USER
  * @name $GL_DB_USER
  */
-$GL_DB_USER = "irispsy_question";
+$GL_DB_USER = $GL_CONFIG['mysql_user'];
 
 /**
  * Пароль БД
  * @global string $GL_DB_PASSW
  * @name $GL_DB_PASSW
  */
-$GL_DB_PASSW = "REDACTED_DB_PASSWORD";
+$GL_DB_PASSW = $GL_CONFIG['mysql_password'];
 
 /**
  *

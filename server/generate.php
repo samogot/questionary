@@ -9,11 +9,9 @@
   gtag('config', 'UA-118775467-1');
 </script>
 <?php
+require_once __DIR__ . '/lib/php/site_config.php';
 
-$SECURE['sql_server'] = 'irispsy.mysql.tools';
-$SECURE['sql_login'] = 'irispsy_question';
-$SECURE['sql_passw'] = 'REDACTED_DB_PASSWORD';
-$SECURE['sql_db'] = 'irispsy_question';
+$SECURE = site_secure_array();
 
 $db = new mysqli($SECURE['sql_server'], $SECURE['sql_login'], $SECURE['sql_passw'], $SECURE['sql_db']);
 $db->set_charset('utf8');
@@ -118,7 +116,7 @@ if(!(isset($_POST['pass']) && $region>0 && $city>0 && $school>0 && (($class>0 &&
 	<?php
 	exit;
 }
-else if($_POST['pass']==substr(md5($school),0,6) || $_POST['pass']=='REDACTED_MASTER_PASSWORD')
+else if($_POST['pass']==substr(md5($school),0,6) || $_POST['pass']==site_master_password())
 {
 	if(isset($_POST['data'])) {
 		$lines_arr = explode("\n", $_POST['data']);

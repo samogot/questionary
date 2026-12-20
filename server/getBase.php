@@ -1,10 +1,8 @@
 <?php
-if ($_GET['secure'] !== 'REDACTED_MASTER_PASSWORD') exit;
+require_once __DIR__ . '/lib/php/site_config.php';
+if ($_GET['secure'] !== site_master_password()) exit;
 
-$SECURE['sql_server'] = 'irispsy.mysql.tools';
-$SECURE['sql_login'] = 'irispsy_question';
-$SECURE['sql_passw'] = 'REDACTED_DB_PASSWORD';
-$SECURE['sql_db'] = 'irispsy_question';
+$SECURE = site_secure_array();
 
 function query_or_die($db, $sql, $data = null) {
     $res = $db->query($sql);

@@ -1,14 +1,15 @@
 #!/usr/bin/python3.9
 import mysql.connector
-import secrets
+import site_config
 
 
 def get_db() -> mysql.connector.MySQLConnection:
+    config = site_config.load()
     return mysql.connector.MySQLConnection(
-        host=secrets.MYSQL_HOST,
-        user=secrets.MYSQL_USER,
-        password=secrets.MYSQL_PASSWORD,
-        database=secrets.MYSQL_DATABASE,
+        host=config['mysql_host'],
+        user=config['mysql_user'],
+        password=config['mysql_password'],
+        database=config['mysql_database'],
     )
 
 

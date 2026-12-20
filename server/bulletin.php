@@ -8,16 +8,14 @@
   gtag('config', 'UA-118775467-1');
 </script>
 <?php
-//if ($_GET['secure'] !== 'REDACTED_MASTER_PASSWORD') exit;
+require_once __DIR__ . '/lib/php/site_config.php';
+//if ($_GET['secure'] !== site_master_password()) exit;
 
 require_once "vendor/autoload.php";
 use HJSON\HJSONParser;
 use HJSON\HJSONStringifier;
 
-$SECURE['sql_server'] = 'irispsy.mysql.tools';
-$SECURE['sql_login'] = 'irispsy_question';
-$SECURE['sql_passw'] = 'REDACTED_DB_PASSWORD';
-$SECURE['sql_db'] = 'irispsy_question';
+$SECURE = site_secure_array();
 $db = new mysqli($SECURE['sql_server'], $SECURE['sql_login'], $SECURE['sql_passw'], $SECURE['sql_db']);
 $db->set_charset('utf8');
 
@@ -435,7 +433,7 @@ switch($ind_type) {
 		includeStatic($bulletin_id, 'self');
 		break;
 	case 'school':
-		if($pass === substr(md5($ind_code), 0, 6) || $pass === 'REDACTED_MASTER_PASSWORD') {
+		if($pass === substr(md5($ind_code), 0, 6) || $pass === site_master_password()) {
 			$ind_where = "quest0_school = '$ind_code'";
 			$ind_title = "Моя школа $ind_code";
 		}
@@ -446,7 +444,7 @@ switch($ind_type) {
 		includeStatic($bulletin_id, 'school');
 		break;
 	case 'city':
-		if($pass === substr(md5($ind_code . 'city'), 0, 6) || $pass === 'REDACTED_MASTER_PASSWORD') {
+		if($pass === substr(md5($ind_code . 'city'), 0, 6) || $pass === site_master_password()) {
 			$ind_where = "quest0_city = '$ind_code'";
 			$ind_title = "Мій нас. пункт $ind_code";
 		}
@@ -457,7 +455,7 @@ switch($ind_type) {
 		includeStatic($bulletin_id, 'city');
 		break;
 	case 'region':
-		if($pass === substr(md5($ind_code . 'region'), 0, 6) || $pass === 'REDACTED_MASTER_PASSWORD') {
+		if($pass === substr(md5($ind_code . 'region'), 0, 6) || $pass === site_master_password()) {
 			$ind_where = "quest0_region = '$ind_code'";
 			$ind_title = "Моя область $ind_code";
 		}
