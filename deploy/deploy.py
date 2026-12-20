@@ -50,8 +50,6 @@ import subprocess
 import sys
 import tarfile
 import time
-import urllib.error
-import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MANIFEST = '.deploy-manifest.json'
@@ -268,14 +266,25 @@ class Remote:
             self.ftp.delete(full)
 
 
+def fetch(url: str):
+    """(status, first 64 KiB of the body) or raises OSError.
+
+    Uses curl, which trusts the macOS system certificates; Homebrew's Python often has
+    no CA bundle and rejects every HTTPS certificate.
+    """
+    result = subprocess.run(['curl', '-sS', '--max-time', '30', '-o', '-', '-w', '\n%{http_code}', url],
+                            capture_output=True)
+    if result.returncode != 0:
+        raise OSError(result.stderr.decode(errors='replace').strip())
+    body, _, status = result.stdout.rpartition(b'\n')
+    return int(status), body[:65536]
+
+
 def smoke_test(urls: list) -> bool:
     ok = True
     for url in urls:
         try:
-            with urllib.request.urlopen(url, timeout=30) as resp:
-                status, body = resp.status, resp.read(65536)
-        except urllib.error.HTTPError as e:
-            status, body = e.code, e.read(65536)
+            status, body = fetch(url)
         except OSError as e:
             print(f'  FAIL {url}: {e}')
             ok = False
@@ -418,8 +427,9 @@ def main():
     if urls:
         print('smoke test:')
         if not smoke_test(urls):
-            sys.exit(f'SMOKE TEST FAILED. Removals skipped. Roll back with: '
-                     f'deploy/deploy.py {args.target} --rev {manifest["previous_commit"]}')
+            sys.exit(f'SMOKE TEST FAILED. The new files are uploaded; removals were skipped. Check the site '
+                     f'by hand. The previous deploy was {manifest["previous_commit"]}; redeploy it only if it '
+                     f'works with the server as it is now (e.g. its config file).')
 
     if args.skip_removals:
         return
