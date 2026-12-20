@@ -34,6 +34,7 @@ import io
 import json
 import os
 import posixpath
+import re
 import subprocess
 import sys
 import tarfile
@@ -63,6 +64,27 @@ def is_reviewed(commit: str) -> bool:
 
 def blob_id(data: bytes) -> str:
     return hashlib.sha1(b'blob %d\0' % len(data) + data).hexdigest()
+
+
+def matches_redacted(base: bytes, current: bytes) -> bool:
+    """Whether current is base with its REDACTED_* placeholders filled in.
+
+    The snapshot import replaced secrets with placeholders, so the server copies of
+    those files never match the repo byte for byte. Each placeholder must stand for
+    the same single-line value everywhere it occurs in the file.
+    """
+    parts = re.split(rb'(REDACTED_[A-Z_]+)', base)
+    if len(parts) == 1:
+        return False
+    pattern, seen = b'', set()
+    for i, part in enumerate(parts):
+        if i % 2 == 0:
+            pattern += re.escape(part)
+        else:
+            name = part.decode()
+            pattern += b'(?P=%s)' % part if name in seen else b'(?P<%s>[^\'"\r\n]+)' % part
+            seen.add(name)
+    return re.fullmatch(pattern, current, re.S) is not None
 
 
 def tree(git_dir: str, commit: str) -> dict:
@@ -224,18 +246,30 @@ def main():
     print(f'{args.target}: deployed {manifest.get("commit") or "nothing (no manifest)"}')
     print(f'{args.target}: deploying {commit}{"  (dry run)" if args.dry_run else ""}')
 
+    with open(os.path.join(HERE, 'remove-on-server.txt'), encoding='utf-8') as f:
+        removals = [l.strip() for l in f if l.strip() and not l.startswith('#')]
+
+    def scheduled_for_removal(path):
+        return any(path == r or (r.endswith('/') and path.startswith(r)) for r in removals)
+
     changed = sorted(p for p, (_, blob) in files.items() if manifest['files'].get(p) != blob)
-    untracked_now = sorted(set(manifest['files']) - set(files))
+    untracked_now = sorted(p for p in set(manifest['files']) - set(files) if not scheduled_for_removal(p))
     for p in changed:
         print(f'  {"new " if p not in manifest["files"] else "upd "} {p}')
     for p in untracked_now:
         print(f'  gone {p}  (no longer in the repo; left on the server, add it to remove-on-server.txt to delete)')
 
-    drifted = []
-    for p in changed:
-        current = remote.read(p)
-        if current is not None and blob_id(current) not in (manifest['files'].get(p), files[p][1]):
-            drifted.append(p)
+    remote_now = {p: remote.read(p) for p in changed}
+    suspects = [p for p, cur in remote_now.items()
+                if cur is not None and blob_id(cur) not in (manifest['files'].get(p), files[p][1])]
+    base_data = contents(git_dir, manifest['commit'], [p for p in suspects if p in manifest['files']]) \
+        if manifest.get('commit') else {}
+    drifted = [p for p in suspects if not matches_redacted(base_data.get(p, b''), remote_now[p])]
+
+    present = [r for r in removals if remote.exists(r)]
+    for r in present:
+        print(f'  del  {r}')
+
     if drifted:
         print(f'{len(drifted)} file(s) were changed on the server since the last deploy:')
         for p in drifted:
@@ -243,13 +277,7 @@ def main():
         if not args.force:
             sys.exit('Stopping. Bring those edits into the repo first, or rerun with --force to overwrite them.')
 
-    with open(os.path.join(HERE, 'remove-on-server.txt'), encoding='utf-8') as f:
-        removals = [l.strip() for l in f if l.strip() and not l.startswith('#')]
-
     if args.dry_run:
-        present = [r for r in removals if remote.exists(r)]
-        for r in present:
-            print(f'  del  {r}')
         print(f'{len(changed)} to upload, {len(present)} to delete. Dry run: nothing changed.')
         return
 
@@ -271,10 +299,9 @@ def main():
 
     if args.skip_removals:
         return
-    for r in removals:
-        if remote.exists(r):
-            print(f'  del  {r}')
-            remote.remove(r)
+    for r in present:
+        print(f'  del  {r}')
+        remote.remove(r)
     print('done')
 
 
