@@ -1,0 +1,211 @@
+﻿<questionary lang="ukr">
+
+   
+
+
+
+
+
+    <stickytext>
+        <text>
+            <p>Нижче попарно представлені різні професії. Ваше завдання — з кожної пари вибрати одну професію "для себе". Якщо Вам не підходить жодна з двох професій, поставте себе в ситуацію вимушеного вибору, виберіть те, що вважаєте кращим</p>
+        </text>
+        <question type="select">
+            <text></text>
+            <answer>інженер будівельник</answer>
+            <answer>конструктор</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>електротехнік</answer>
+            <answer>санітарний лікар</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>токар</answer>
+            <answer>набирач</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>фотограф</answer>
+            <answer>завідувач крамниці</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>кресляр</answer>
+            <answer>дизайнер</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>філософ</answer>
+            <answer>психіатр</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>редактор наукового журналу</answer>
+            <answer>адвокат</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>лінгвіст</answer>
+            <answer>перекладач художньої літератури</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>педіатр</answer>
+            <answer>статистик</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>спортивний лікар</answer>
+            <answer>фельєтоніст</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>нотаріус</answer>
+            <answer>постачальник</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>перфораторник</answer>
+            <answer>карикатурист</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>політичний діяч</answer>
+            <answer>письменник</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>садівник</answer>
+            <answer>метеоролог</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>водій автобуса</answer>
+            <answer>фельдшер</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>інженер-електронщик</answer>
+            <answer>секретар друкарка</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>маляр</answer>
+            <answer>художник по дереву або металу</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>біолог</answer>
+            <answer>лікар окуліст</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>телеоператор</answer>
+            <answer>режисер</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>гідролог</answer>
+            <answer>ревізор</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>зоолог</answer>
+            <answer>головний зоотехнік</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>математик</answer>
+            <answer>архітектор</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>інспектор дитячої кімнати</answer>
+            <answer>рахівник</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>учитель</answer>
+            <answer>профспілковий лідер</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>вихователь</answer>
+            <answer>художник по кераміці</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>економіст</answer>
+            <answer>завідувач відділом</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>коректор</answer>
+            <answer>критик</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>завідувач господарством</answer>
+            <answer>диригент</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>радіооператор</answer>
+            <answer>фізик-ядерщик</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>наладчик</answer>
+            <answer>монтажник</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>агроном насінник</answer>
+            <answer>менеджер</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>закрійник</answer>
+            <answer>декоратор</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>археолог</answer>
+            <answer>експерт</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>науковий працівник музею</answer>
+            <answer>консультант</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>вчений</answer>
+            <answer>актор</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>логопед</answer>
+            <answer>стенографіст</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>лікар</answer>
+            <answer>дипломат</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>головний бухгалтер</answer>
+            <answer>директор</answer>
+        </question>
+        <question type="select">
+            <text></text>
+            <answer>поет</answer>
+            <answer>психолог</answer>
+        </question>
+    </stickytext>
+    
+
+</questionary>

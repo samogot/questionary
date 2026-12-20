@@ -1,0 +1,306 @@
+﻿<questionary lang="ukr"
+             xmlns="https://questionary.iris-psy.org.ua/schema2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://questionary.iris-psy.org.ua/schema2 https://questionary.iris-psy.org.ua/questionary2.xsd">
+
+    <!-- Комплект для дітей 8-10 років -->
+
+	<question type="context">
+		<text>
+			<p><b>Вітаємо в системі, друже!</b></p>
+			<p>Зробио разом спільну справу - розберемося, як почувають себе діти твого віку, щоб науковці допомогли дорослим краще зрозуміти і врахувати, що потрібно дітям зараз.</p>
+			<p>Батьки дали згоду на твою участь, але важливо, ми  врахували і твої бажання, це добровільна участь. Ти можеш відмовитися продовжувати в будь-який момент.</p> 
+			<p>Якщо важко самому читати, можна попросити допомоги в батьків. Правильних чи неправильних відповідей немає. Важлива саме твоя думка і твої відповіді.</p>
+			<p>Вхід в комплекс означає, що ви погоджуєтесь з тим, що ваш унікальний код пароль доступний вашому консультанту-психологу. </p>
+			<p><b>Не тисніть ок,  якщо ви не хочете передавати права доступу вашому консультанту!</b></p>
+			
+									<p><b>Дякуємо за співпрацю!</b></p>
+									<p>Якщо погоджуєшся продовжувати, натисни ОК</p>
+									
+</text>
+	</question>
+	<question type="select">
+    <text>
+      <p>Давай познайомимося.Розкажи про себе:
+	  </p>
+    </text>
+    <answer>Я хлопчик</answer>
+    <answer>Я двічинка	</answer>
+      </question>
+
+  <question type="scale" from="1" to="12">
+    <text>
+      <p><b>Скільки тобі років? Обери потрібне число і натисни на нього</b></p>
+      </text>
+  </question>
+  
+   <!--CPDS  для дітей 8-10 років -->
+   <question type="context">
+		<text>
+   <p>Далі система буде задавати запитання, а ти обиратимеш відповіді - картинки, щоб повідомити, як часто таке з тобою бувало.
+			</p>
+			<p>Не буває такого або дуже рідко - обери картинку, де в стакані зовсім мало соку </p>
+			<p>Якщо таке буває часто - обирай 	повний стакан соку</p>
+			<p> Якщо ні те, ні те,тобто інколи буває, але не часто - обирай середню картинку.</p>
+			<image width="200">i1vsi.jpg</image><p></p><p></p><p></p>
+			<p>Якщо зрозуміло, натисни ОК</p>
+							
+</text>
+</question>
+
+  <question type="select"><text><p>Чи траплялися з тобою якісь погані події?
+  </p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Чи засмучували тебе якісь події?
+  </p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як ти думаєш, чи є люди, які тебе підтримують і допомагають?
+  </p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як ти думаєш, наскільки ти можеш впоратися самостійно зі своїми проблемами?
+  </p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+   <!--CRIES-8+  для дітей 8-10 років -->
+   
+  <question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що ти
+  </p>
+  <p><b>думаєш про якусь  подію, навіть коли не хочеш про неї думати?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що ти
+  </p>
+  <p><b>намагаєшся прибрати цю подію зі своєї пам’яті?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що ти
+  </p>
+  <p><b>маєш хвилі сильних  почуттів щодо цієї події?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що ти
+  </p>
+  <p><b>тримаєшся подалі від тих місць, які нагадують про цю подію?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+
+<question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що ти
+  </p>
+  <p><b>намагаєшся не говорити про цю подію?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що 
+  </p>
+  <p><b>картини цієї події раптово самі з’являються у тебе в голові?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+<question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ,  
+  </p>
+  <p><b>наче щось змушує тебе думати про цю подію?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що ти
+  </p>
+  <p><b>намагаєшся не думати про подію?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+   
+   <!--Додаткові для дітей 8-10 років -->
+
+<question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що ти
+  </p>
+  <p><b>засмучуєшся від того, що щось у тебе не вийшло, як хотілося (не запам'яталося чи була якась помилка)?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+ 
+  <question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що тебе
+  </p>
+  <p><b>щось злить чи дратує?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що тобі
+  </p>
+  <p><b>було важко заснути чи снилися погані сни?</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало ЗА ОСТАННІЙ ТИЖДЕНЬ, що в тебе
+  </p>
+  <p><b>боліла голова, спина або шлунок, чи було важко дихати?
+  </b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+	    
+<question type="select"><text><p>Як часто тобі ЗА ОСТАННІЙ ТИЖДЕНЬ  </p>
+  <p><b>було весело і радісно?  </b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+	
+<question type="select"><text><p>Як часто тобі ЗА ОСТАННІЙ ТИЖДЕНЬ  </p>
+  <p><b>було дуже цікаво?  </b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+   <!--IMES-S для дітей 8-10 років -->
+	
+	<question type="context">
+		<text>
+<p><b>Інколи буває, що схвилювало побачене  на екрані - смартфону, комп'ютера або  телевізора. Буде кілька питань про це. Відповідай також за допомогою картинок. Не буває такого або рідко - склянка, де мало соку. Буває інколи, але не часто - склянка з половиною
+соку. Буває часто - повна склянка.
+</b></p>
+<image width="200">i1vsi.jpg</image><p></p><p></p><p></p></text>
+	</question>
+	
+<question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Коли дивлюся відео, то здається, що це реально прямо тут відбувається зі мною</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+
+<question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Коли вже не дивлюся відео, а воно ніби стоїть перед очима</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>  
+	
+	<question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Сильно переживаю чи засмучуюся через побачене на екрані у відео</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question> 
+  
+  <question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Не хочу думати про побачене, але воно крутиться в голові</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Мені це снилося</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані засмучувало сильно
+  </b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані лякало, було страшно
+  </b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані викликало сором,  було стидно</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані викликало співчуття, було когось жаль </b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+  
+  <question type="select"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані радувало, було приємно</b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+
+<question type="select"><text><p>Ми майже завершили.
+  </p>
+  <p><b>Наскільки тобі сподобалося брати участь і відповідати на запитання?
+  </b></p><p></p><p></p></text>
+  <answer><image width="60">i1min.jpg</image></answer>
+  <answer><image width="60">i1mid.jpg</image></answer>
+  <answer><image width="60">i1max.jpg</image></answer>
+  </question>
+
+<question type="context">
+		<text>
+			<p><b>Ми дуже вдячні за твої відповіді! Це допоможе багатьом дітям і батькам здолати все погане і бути щасливішими.
+			</b></p>
+			<p>
+			Якщо хочеш, розкажи батькам про свої враження і поділись своїми думками. 
+			</p><p> Допомагаючи іншим ми відчуваєм у собі більше сили і 
+			можемо здолати все. Щиро бажаємо тобі стійкості і завзяття!</p>
+						<p><b>Дякуємо за співпрацю!			</b></p>
+</text>
+	</question>
+	</questionary>
+

@@ -1,0 +1,677 @@
+﻿<questionary lang="ukr">
+
+    <!--FSSC-P  АНКЕТА САМООЦІНЮВАННЯ (версія для батьків)-->
+	<!--БЛОК 1. Інструкція-->
+	<question type="context">
+		<text>
+			<p>Нижче наведено перелік страхів. Оцініть, будь ласка, якомога точніше за кожним з наведених пунктів, наскільки сильно ваша дитина цього боїться (<b>зовсім не боїться, боїться трішки або боїться сильно</b>). </p>
+			<p>Уважно прочитайте кожен пункт і оберіть потрібну відповідь. Це може бути важко зробити, але постарайтеся зробити це якнайкраще.</p>
+			<p>Правильних чи неправильних відповідей немає.</p>
+			
+		</text>
+	</question>
+
+
+	<!--БЛОК 2. Введіть перше питання з альтернативами і далі копіюйте уважно цей блок для заміни запитань-->
+	<question type="select">
+		<text>
+			<p>Для початку позначте, будь ласка, Вашу стать. </p>
+		</text>
+		<answer>чоловіча</answer>
+		<answer>жіноча</answer>
+		<answer>інше</answer>
+		<answer>не хочу повідомляти</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>1. Виступ з усною доповіддю</p>
+		</text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>2. Їзда в машині ао автобусі</p>
+		</text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>3. Покарання від матері</p>
+		</text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>4. Ящірки</p>
+		</text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>5. Виглядати дурнем (безглуздо) </p>
+		</text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>6. Привиди або моторошні речі  </p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>7. Гострі предмети </p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>8. Необхідність іти до лікарні </p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>9. Смерть або мертві люди </p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>10. Загубитися в незнайомому місці</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>11. Змії</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>12. Розмовляти по телефону</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>13. Американські гірки або карнавальні атракціони</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>14. Мені стане погано в школі</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>15. Бути викликаним до директора</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>16. Їхати в потязі</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>17. Залишитися вдома з нянею</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>18. Ведмеді чи вовки</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>19. Зустрічатися з кимось вперше</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>20. Бомбардування — вторгнення</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>21. Укол медсестри або лікаря</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>22. Похід до стоматолога</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>23. Високі місця, такі як гори</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>24. Що тебе дражнитимуть</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>25. Павуки</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>26. Проникнення грабіжника в наш будинок</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>27. Політ на літаку</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>28. Виклик учителя</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>29. Отримання поганих оцінок</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>30. Кажани або птахи</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>31. Критика від батьків</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>32. Зброя</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>33. Участь у бійці</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>34. Вогонь і отримання опіків</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>35. Отримання порізів або травми</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>36. Перебування у великому натовпі</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>37. Грози</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>38. Необхідність їсти їжу, яка не подобається</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>39. Кішки</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>40. Провалити іспит</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>41. Бути збитим автомобілем або вантажівкою</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>42. Необхідність ходити в школу</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>43. Гра в грубі ігри під час перерви</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>44. Коли мої батьки сваряться</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>45. Темні кімнати або шафи</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>46. Необхідність виступити з сольним номером</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>47. Мурахи або жуки</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>48. Критика з боку інших</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>49. Дивні на вигляд люди</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>50. Вид крові</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>51. Похід до лікаря</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>52. Незнайомі або злі собаки</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>53. Кладовища</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>54. Отримання табеля успішності</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>55. Стригтися</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>56. Глибока вода або океан</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>57. Кошмари</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>58. Падіння з висоти</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>59. Отримання удару струмом</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>60. Лягати спати в темряві</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>61. Захитування (нудота) в автомобілі</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>62. Бути насамоті</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>63. Необхідність носити одяг, який відрізняється від того, що носять інші</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>64. Покарання від батька</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>65. Залишатися після уроків</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>66. Помилятися</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>67. Містичні фільми</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>68. Гучні сирени</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>69. Робити щось нове</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>70. Мікроби або серйозна хвороба</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>71. Закриті простори</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>72. Землетруси</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>73. Терористи</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>74. Ліфти</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>75. Темні місця</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>76. Неможливість дихати</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>77. Бути вжаленим бджолою</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>78. Черви або равлики</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>79. Щури чи миші</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	<question type="select">
+		<text>
+			<p>80. Писати контрольну</p></text>
+		<answer>Зовсім ні</answer>
+		<answer>Трішки</answer>
+		<answer>Сильно</answer>
+	</question>
+	
+	
+	<!--БЛОК 3. Фіналізація -->
+	<question type="context">
+		<text>
+			<p> <b>Щиро дякуємо за вашу участь у дослідженні! </b></p>
+		</text>
+	</question>
+</questionary>

@@ -1,0 +1,32 @@
+		<meta charset='utf-8'> 
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-118775467-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-118775467-1');
+</script>
+		<form action="showBase.php" method="get">
+		<label>
+			Область
+			<select id="region-select"><option value="0">Виберіть область</option></select>
+		</label><br/>
+		<label>
+	        Населений пункт
+	        <select id="city-select"><option value="0">Виберіть населений пункт</option></select>
+		</label><br/>
+		<label>
+			Навчальний заклад
+	        <select name="data" id="school-select"><option value="0">Виберіть навчальний заклад</option></select>
+		</label><br/>
+		<label>
+			Пароль 
+			<input type="text" name="pass"/>	
+		</label><br/>
+		<input type="hidden" name="action" value="9.1"/>	
+		<input type="submit" value="Далі"/>	
+		</form>
+        <script src="/android_asset/js/jquery.js"> </script>
+        <script type="text/javascript" src="/android_asset/schools.js"></script>

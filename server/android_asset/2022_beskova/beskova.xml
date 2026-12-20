@@ -1,0 +1,159 @@
+<questionary lang="ukr">
+<question type="context">
+    <text>
+      <p>
+        <b>Твердження характеризує відносини, стани та почуття, що виникають при взаємодії з іншими людьми.</b>
+      </p>
+      <p>Оцініть, наскільки наведені нижче твердження властиві вам, маючи на увазі не лише сьогоднішній день, а й тривалий проміжок вашого життя.</p>
+    </text>
+  </question>
+<stickytext>
+<text>
+Оцініть, наскільки наведені нижче твердження властиві вам, маючи на увазі не лише сьогоднішній день, а й тривалий проміжок вашого життя.
+</text>
+<question type="select"><text><b>
+Буває, що в мене виникає бажання поширювати чутки про того, хто більш успішніший.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я часто порівнюю себе з іншими.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мені буває прикро від усвідомлення того, що моє життя склалося менш вдало, ніж у моїх знайомих.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я готовий погодитися з висловом: «Якщо побити рекорд ніяк не вдається, виникає спокуса побити його власника».
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Для мене важливо, щоб люди, що мене оточують, вважали мене менш успішною людиною.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мене дещо засмучує той факт, що деякі колеги більш професійні та талановиті, ніж я.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мої більш благополучні знайомі викликають у мене деяке роздратування.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я відчуваю тріумф, коли в чомусь перевершив суперника.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Іноді мене охоплює розпач через те, що я не можу змінити життя на краще.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мені неприємно усвідомлення того, що серед мого оточення є більш зовні привабливі люди, ніж я.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Життя принесло мені більше розчарувань, ніж більшості людей.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я роблю все можливе для досягнення бажаної мети, вкладаючи всі свої сили, але успіх (матеріальний достаток, визнання тощо) так і не приходить.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Успіхи та досягнення друга певною мірою принижують мене.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я вважаю, що гідний кращого.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я почуваюся дещо приниженим, коли значуща для мене людина хвалить когось іншого, а не мене.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мене засмучує, коли на вечірці проголошується хвалебний тост на адресу мого друга (подруги), а про мене не сказано жодного слова.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мені щастить у житті менше, ніж багатьом іншим.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Якщо друг (колега) успішніший, ніж я, то в мене виникає бажання змінити предмет порівняння на більш виграшний для мене («нехай у нього грошей кури не клюють, зате у мене все гаразд з інтелектом").
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Буває, що в мене виникає бажання якось нашкодити тому, хто перевершує мене в чомусь значущому.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Часом у мене з'являються думки, що я ні на що не здатний і життя не вдалося.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Успіх багатьох людей здається мені незаслуженим.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мені неприємно, коли на друга (подругу) звертають більше уваги жінки (чоловіки).
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+У мене не вистачає волі та завзятості для досягнення життєвих цілей.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+У мене покращується настрій, коли оприлюднюється інформація про непристойні справи політиків.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мене дратують люди, яким все легко дається.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Часом у мене виникає сильне бажання будь-що домогтися того, чого досягли інші.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мене засмучує, що інші на відміну від мене можуть дозволити собі відвідувати ресторани, подорожувати.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Буває, що я необґрунтовано критикую того, хто в чомусь перевершує мене.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мене дратують люди, які виставляють свої успіхи та придбання напоказ.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Прикро, коли все життя працюєш, щоб придбати квартиру, а інший отримує спадщину від багатого дядечка.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Перевага інших певною мірою знецінює мої власні досягнення.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я дуже хочу досягти суспільного визнання, престижу, пошани, слави.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Часом мене мучить питання: "Чому все дістається іншим, а не мені?"
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+У мене пробуджуються недобрі почуття стосовно людей, які живуть краще за мене.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я люблю похвалитися своїми успіхами.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мені всього доводиться досягати самому (самій), а багатьом все ніби валиться з неба.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Хоч і складно в цьому зізнатися, але неприємності друга (колеги) часом тішать мене.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+У мене часто змінюється настрій.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я визнаю, що багато людей перевершують мене, і це викликає в мене прикрість.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Іноді я страждаю від думки, що в іншого є те бажане, чого я не маю.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я хочу бути першим у всьому.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Мені буває сумно тому, що сімейне життя тих, з ким я спілкуюся, набагато гармонійніше за моє.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я б не хотів (не хотіла), щоб друг (подруга) створив (створила) сім'ю з людиною, яка була б схожа на мій ідеал.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Доля часто до мене несправедлива.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Іноді я вдаю, що не помічаю досягнень суперника.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я відчуваю певні ревнощі до успіхів своїх друзів і колег.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+<question type="select"><text><b>
+Я відчуваю деяку обділеність, коли розумію, що друг (подруга) розумніший, багатший і красивіший за мене.
+</b></text><answer>повністю не погоджусь</answer><answer>скоріше не погоджусь</answer><answer>десь посередині</answer><answer>скоріше погоджусь</answer><answer>повністю погоджусь</answer></question>
+</stickytext>
+</questionary>
+
+
+

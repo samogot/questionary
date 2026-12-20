@@ -1,0 +1,14 @@
+﻿<questionary lang="ukr">
+<stickytext><text><p> Уявіть людей своєї країни як політичну націю, далі це називається "моя група". Укажіть міру своєї згоди з наведеними судженнями.</p>
+<p>Оцініть за 7-бальною шкалою: від 1 – зовсім не згоден до 7 – повністю згоден.</p></text>
+<question type="scale" from="1" to="9"><text><b>Я хотів би, щоб інші групи швидше визнавали авторитет моєї групи.</b> </text></question>
+<question type="scale" from="1" to="9"><text><b>Моя група заслуговує особливого ставлення.</b> </text></question>
+<question type="scale" from="1" to="9"><text><b>Я ніколи не буду задоволений, поки моя група не отримує все, на що заслуговує.</b> </text></question>
+<question type="scale" from="1" to="9"><text><b>Я наполягаю на тому, щоб моя група отримала належну їй повагу</b> </text></question>
+<question type="scale" from="1" to="9"><text><b>Мене дуже злить, коли інші критикують мою групу.</b> </text></question>
+<question type="scale" from="1" to="9"><text><b>Якби моя група мала головне слово у світі, світ був би набагато кращим</b> </text></question>
+<question type="scale" from="1" to="9"><text><b>Я не засмучуюсь, коли люди не помічають досягнень моєї групи.</b> </text></question>
+<question type="scale" from="1" to="9"><text><b>Небагато людей, здається, повністю розуміють важливість моєї групи.</b> </text></question>
+<question type="scale" from="1" to="9"><text><b>Справжню цінність моєї групи часто неправильно розуміють.</b></text></question>
+</stickytext>
+</questionary>

@@ -1,0 +1,939 @@
+<questionary lang="ukr" xmlns="https://questionary.iris-psy.org.ua/schema2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://questionary.iris-psy.org.ua/schema2 https://questionary.iris-psy.org.ua/questionary2.xsd">
+	<!-- перевір кодування utf-8 -->
+	<!--ВСТУП-->
+	<!--правильно 01 -->
+	<question type="context">
+		<text>
+			<p>Drogi przyjacielu/przyjaciółko!</p>
+			<p>Dziękujemy za udział w badaniu.</p>
+			<p>Witamy w trzecim etapie tego eksperymentu! Rozpoczynasz ostatni blok badania – kwestionariusz końcowy.</p>
+			<p>Zostaniesz poproszony/a o odpowiedź na kilka pytań dotyczących Twoich doświadczeń w korzystaniu z nowoczesnych mediów i technologii, a także - odnośnie wrażeń, jakie odniosłeś/aś  biorąc dziś udział w badaniu.</p>
+			<p>Jeśli nie rozumiesz czegokolwiek w kwestionariuszu, możesz zadać gospodarzowi pytania. Jeśli rozumiesz te instrukcje, kliknij „OK”.</p>
+		</text>
+	</question>
+	<question type="number">
+		<text>Aby chronić swoje dane osobowe, zamiast swojego pełnego imienia i nazwiska wpisz swój cyfrowy identyfikator</text>
+		<input placeholder="według numeru"/>
+	</question>
+	<!--БЛОК 1. Самооцінювання стану SAM -->
+	<question type="select">
+		<text>
+			<p>Na początku, proponujemy żebyś ocenił/a swój obecny  stan, po obejrzeniu zdjęć, korzystając z rysunków postaci, które już znasz.</p>
+			<p>Pierwszy zestaw to skala <b> „NIESZCZĘŚLIWY-SZCZĘŚLIWY”</b>
+			</p>
+			<p>Pamiętaj, że po naciśnięciu przycisku OK nie będziesz mógł wrócić i zmienić swojego wyboru. Nie używaj przycisku Back Space, ponieważ program go nie obsługuje. Będziesz musiał ponownie przejść do testu, klikając link „Kontynuuj ankietę”.</p>
+			<p>Jak się teraz czujesz? Wybierz odpowiedną  postać
+i kliknij OK.</p>
+		</text>
+		<answer>
+			<image width="100">sam_p_1.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_2.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_3.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_4.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_5.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_6.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_7.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_8.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_9.png</image>
+		</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Drugi zestaw to skala <b> „SPOKÓJ-POBUDZENIE”</b>
+			</p>
+			<p>Jak się teraz czujesz? Wybierz odpowiedną  postać
+i kliknij OK.</p>
+		</text>
+		<answer>
+			<image width="100">sam_a_1.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_2.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_3.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_4.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_5.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_6.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_7.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_8.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_9.png</image>
+		</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Trzeci zestaw to skala<b> „BEZRADNY – WPŁYWOWY”</b>
+			</p>
+			<p>Jak się teraz czujesz? Wybierz odpowiedną  postać
+			i kliknij OK.</p>
+		</text>
+		<answer>
+			<image width="100">sam_d_1.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_2.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_3.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_4.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_5.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_6.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_7.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_8.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_9.png</image>
+		</answer>
+	</question>
+	<!--БЛОК 2. комфорт-->
+	<question type="select">
+		<text>
+			<p>Następnie proszę określić, jak komfortowo czułeś się podczas badania:</p>
+			<p>Naszym celem jest uchwycenie Twoich wrażeń z udziału w badaniu. Twoje odczucia nie są w żaden sposób oceniane. Możesz pominąć każde z pytań, które Ci zadamy. Jeśli nie masz nic do powiedzenia, możesz wybrać odpowiedź „Trudno odpowiedzieć” lub „Nie chcę odpowiadać”.</p>
+		</text>
+		<answer>komfortowo, nic mi nie przeszkadzało</answer>
+		<answer>całkiem komfortowo, ale odczuwałem/am lekki dyskomfort</answer>
+		<answer>miałem/am raczej nieprzyjemne odczucia</answer>
+		<answer>miałem/am dużo nieprzyjemnych odczuć</answer>
+		<answer>było było nie do zniesienia</answer>
+		<answer>trudno powiedzieć</answer>
+		<answer>nie chcę odpowiadać</answer>
+	</question>
+	<!-- Якість досвіду поч -->
+	<stickytext>
+		<text>
+			<p>Chcielibyśmy wiedzieć, jak przebiegło Twoje doświadczenie z wirtualną rzeczywistością.</p>
+		</text>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Instrukcje podawane przez instruktora były jasne i zrozumiałe.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Pomieszczenie, w którym przeprowadzano test, zapewniało mi komfort.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	W pokoju było za gorąco.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Pokój był za mały.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Sprzęt używany podczas testu był komfortowy.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Okulary VR były za ciężkie.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	W goglach VR było mi za gorąco.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Okulary VR wydawały się niehigieniczne.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Kable podłączone do sprzętu mi przeszkadzały.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Przeszkadzało mi to, że po założeniu gogli VR nie mogłem widzieć prowadzącego.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Niepokoiło mnie to, że inni ludzie mnie obserwowali.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Po założeniu okularów VR obawiałem/am  się, że uderzę w coś lub upadnę.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<!-- контроль -->
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	To test uwagi, pamiętaj o naciśnięciu przycisku 4.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Sprzęt użyty do testu był zbyt delikatny i bałem/am  się, że mogę coś uszkodzić.	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – zdecydowanie nie do 5 – zdecydowanie tak	</i>
+				</p>
+			</text>
+		</question>
+	</stickytext>
+	<!-- Якість досвіду кін -->
+	<question type="select">
+		<text>
+			<p>Jeśli odczuwałeś dyskomfort z jakiegoś innego powodu, opisz go pokrótce poniżej: </p>
+		</text>
+		<answer>Tak<input placeholder="napisz"/>
+		</answer>
+		<answer>Nie</answer>
+	</question>
+	<!-- відчували поч -->
+	<stickytext>
+		<text>
+			<p>Proszę określić, w jakim stopniu odczuwałeś(-aś) wrażenia podczas doświadczenia VR:</p>
+		</text>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Ogólny dyskomfort	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	  Zmęczenie	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	  Ból głowy	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	  Zmęczenie oczu	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	  Trudności z koncentracją	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	  Zwiększone wydzielanie śliny	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	  Pocenie się	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	  Mdłości	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	  Uczucie "ciężkości"</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	  Niewyraźne widzenie	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am</i>	</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Zawrót głowy	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	 Nieprzyjemne doznania w żołądku	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="1" to="5">
+			<text>
+				<p>
+					<b>	Zgaga	</b>
+				</p>
+				<p>
+					<i>	Proszę odpowiedzieć na poniższe stwierdzenia, używając skali od 1 – nie odczuwałem/am tego, do 5 – bardzo mocno tego doświadczałem/am	</i>
+				</p>
+			</text>
+		</question>
+	</stickytext>
+	<!-- відчували кін -->
+	<question type="select">
+		<text>
+			<p>Czy przed dzisiejszym spotkaniem miałeś jakieś doświadczenie z rzeczywistością wirtualną?
+      </p>
+			<p>Wybierz jedną z poniższych odpowiedzi</p>
+		</text>
+		<answer>tak</answer>
+		<answer>nie</answer>
+		<answer>trudno odpowiedzieć</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Czy to, co widziałeś na ekranie, wydało Ci się bardziej realne, niż gdybyś widział zdjęcie na telefonie lub komputerze? </p>
+			<p>Wybierz jedną z poniższych odpowiedzi</p>
+		</text>
+		<answer>tak</answer>
+		<answer>nie</answer>
+		<answer>trudno odpowiedzieć</answer>
+	</question>
+	<!--БЛОК 1. Блок ставлення до ШІ+ (AIAS-4 Grassini, 2023) додані 5 запитань-->
+	<stickytext>
+		<text>
+			<p>PONIŻEJ ZNAJDZIESZ STWIERDZENIA DOTYCZĄCE POSTAW WOBEC SZTUCZNEJ INTELIGENCJI (AI).</p>
+		</text>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Wierzę, że sztuczna inteligencja (AI) poprawi moje życie.</b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Wierzę, że sztuczna inteligencja (AI) usprawni moją pracę. </b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Myślę, że w przyszłości będę korzystać z technologii sztucznej inteligencji.</b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Wierzę, że technologie sztucznej inteligencji są korzystne dla ludzkości.</b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Wykorzystuję sztuczną inteligencję (czat GPT lub inne modele językowe) do realizacji zadań edukacyjnych i innych.</b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Chciałbym komunikować się ze sztuczną inteligencją, która wygląda jak znane osobistości.</b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Nie ma dla mnie znaczenia, czy komunikuję się z prawdziwą osobą czy ze sztuczną inteligencją, ważne, żeby mnie rozumiała. </b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Chcę dowiedzieć się więcej o współczesnej sztucznej inteligencji.</b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Chcę częściej korzystać ze sztucznej inteligencji. </b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Chcę tworzyć sztuczne inteligencje.</b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>W jakim stopniu, Twoim zdaniem, współczesna sztuczna inteligencja (AI), a w szczególności modele językowe, różnią się od przyszłej uogólnionej LUB silnej sztucznej inteligencji (AGI)?  </b>
+				</p>
+				<p>
+					<i>Oceń od 1 – brak różnicy do 10 – bardzo duża różnica, 0 – trudno powiedzieć</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Chcę dowiedzieć się więcej o sztucznej inteligencji ogólnej (AGI).</b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+		<question type="scale" from="0" to="10">
+			<text>
+				<p>
+					<b>Chcę stworzyć sztuczną inteligencję ogólną (AGI).</b>
+				</p>
+				<p>
+					<i>Oceń, na ile się zgadzasz z tym stwierdzeniem od 1 – „zupełnie się nie zgadzam” do 10 – „całkowicie się zgadzam”, 0 oznacza „trudno powiedzieć”</i>
+				</p>
+			</text>
+		</question>
+	</stickytext>
+	<!--БЛОК 1. Блок ставлення до ШІ кінець -->
+	<stickytext>
+		<text>
+			<p>
+				<b>Jak się zazwyczaj czujesz?</b>
+			</p>
+			<p>Wybierz odpowiedź, która uważasz za najbardziej adekwatną.</p>
+		</text>
+		<question type="select">
+			<text>
+				<p>1) <b>Łatwo mi się skoncentrować.</b>
+				</p>
+			</text>
+			<answer>Tak, zawsze łatwo się koncentruję</answer>
+			<answer>Tak, zazwyczaj jest to łatwe, ale czasami bywa trochę trudne</answer>
+			<answer>Nie, skupienie bywa dla mnie trudne</answer>
+			<answer>Nie, prawie zawsze mam trudności z koncentracją</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        2)
+        <b>Jestem pesymistą.</b>
+				</p>
+			</text>
+			<answer>Tak, zawsze zwracam uwagę na negatywną stronę</answer>
+			<answer>Tak, jestem raczej pesymistą niż optymistą</answer>
+			<answer>Nie, jestem raczej optymistą niż pesymistą</answer>
+			<answer>Nie, zawsze zwracam uwagę na pozytywną stronę rzeczy</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        3)
+        <b>Mam poczucie winy.</b>
+				</p>
+			</text>
+			<answer>Tak, prawie zawsze mam poczucie winy</answer>
+			<answer>Tak, czasami mam poczucie winy</answer>
+			<answer>Nie, prawie nigdy nie mam poczucie winy</answer>
+			<answer>Nie, nigdy nie mam poczucie winy</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        4)
+        <b>Jestem smutny/a.</b>
+				</p>
+			</text>
+			<answer>Tak, prawie zawsze czuję się smutny/a i przygnębiony/a</answer>
+			<answer>Tak, czasami czuję się smutny/a</answer>
+			<answer>Nie, prawie nigdy nie czuję się smutny/a</answer>
+			<answer>Nie, nigdy nie czuję się smutny/a ani przygnębiony/a</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        5)
+        <b>Jestem ciekawski/a.</b>
+				</p>
+			</text>
+			<answer>Tak, prawie zawsze jestem ciekawski/a</answer>
+			<answer>Tak, czasami jestem ciekawski/a</answer>
+			<answer>Nie, prawie nigdy nie jestem ciekawski/a</answer>
+			<answer>Nie, ciągle czuję, że nic mnie nie interesuje</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        6)
+        <b>Jest mi ciężko.</b>
+				</p>
+			</text>
+			<answer>Tak, czuję ciężkość w całym ciele, nie mam ochoty się ruszać
+      </answer>
+			<answer>Tak, czasami mam uczucie ciężkości </answer>
+			<answer>Nie, prawie nigdy nie mam uczucia ciężkości</answer>
+			<answer>Nie, nigdy nie mam uczucia ciężkości, mam raczej uczucie lekkości</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        7)
+        <b>Dobrze śpię i odpoczywam.</b>
+				</p>
+			</text>
+			<answer>Tak, prawie zawsze dobrze śpię i najlepiej czuję się rano
+      </answer>
+			<answer>Tak, dobrze śpię, ale czasami się nie wysypiam</answer>
+			<answer>Nie, czasami źle śpię i prawie zawsze się nie wysypiam.</answer>
+			<answer>Nie, nie sypiam dobrze i nigdy nie czuję się wypoczęty/a
+      </answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        8)
+        <b>Jeśli mam problemy, mogę zwrócić się o pomoc do kogoś z rodziny.</b>
+				</p>
+			</text>
+			<answer>Tak, moja rodzina zawsze ma czas dla mnie i moich uczuć</answer>
+			<answer>Tak, moja rodzina ogólnie ma czas dla mnie, ale czasami brakuje im czasu na moje problemy
+      </answer>
+			<answer>Nie, rodzina nie ma czasu na moje problemy</answer>
+			<answer>Nie, moje problemy nie zaprzątają głowy nikogo z mojej rodziny /lub/ nie
+        zwracam się do nikogo, bo może to pogorszyć sytuację
+      </answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        9)
+        <b>Akceptuję siebie takim/ą, jaki/a jestem.</b>
+				</p>
+			</text>
+			<answer>Tak, jestem bardzo zadowolony/a z tego, kim jestem</answer>
+			<answer>Tak, generalnie mam o sobie dobre zdanie</answer>
+			<answer>Nie, jestem bardzo krytyczny/a wobec swoich wad</answer>
+			<answer>Nie, jestem bardzo niezadowolony/a z tego, kim jestem
+      </answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        10)
+        <b>Moi przyjaciele są ze mną nawet gdy mam problemy.</b>
+				</p>
+			</text>
+			<answer>Tak, moi przyjaciele zawsze bardzo się o mnie troszczą</answer>
+			<answer>Tak, jeśli zajdzie taka potrzeba, mogę poprosić o pomoc przyjaciół
+      </answer>
+			<answer>Nie, jeśli pojawiają się problemy, nie zwracam się o pomoc do moich przyjaciół</answer>
+			<answer>Nie, nigdy nie szukam wsparcia u innych (albo nie mam przyjaciół)</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        11)
+        <b>Moje problemy można przezwyciężyć.</b>
+				</p>
+			</text>
+			<answer>Tak, jestem w stanie łatwo uporać się ze swoimi trudnościami</answer>
+			<answer>Tak, moje problemy są liczne i trudne, ale można sobie z nimi poradzić</answer>
+			<answer>Nie, mam tak wiele problemów i są one tak poważne, że wątpię, czy uda mi
+        się je pokonać
+      </answer>
+			<answer>Nie, czuję, że moje problemy są zdecydowanie nie do pokonania</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        12)
+        <b>Spodziewam się wielu dobrych rzeczy w przyszłości.</b>
+				</p>
+			</text>
+			<answer>Tak, mam wiele interesujących planów na przyszłość</answer>
+			<answer>Tak, generalnie mam pozytywne nastawienie do mojej przyszłości</answer>
+			<answer>Nie, staram się nie myśleć o przyszłości</answer>
+			<answer>Nie, myślę, że w przyszłości będzie jeszcze gorzej</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+        13)
+        <b>Mam chęć walczyć o życie.</b>
+				</p>
+			</text>
+			<answer>Tak, czuję, że muszę walczyć o swoje życie</answer>
+			<answer>Nie, życie nie jest warte walki</answer>
+			<answer>Nie, życie toczy się samo, nie wymaga walki</answer>
+			<answer>Życie jest piękne takie, jakie jest</answer>
+			<answer>Trudno odpowiedzieć</answer>
+		</question>
+	</stickytext>
+	<stickytext>
+		<text> 
+
+			   
+		Jak często rozmawiałeś/aś na poniższy temat z bliskimi przed wojną (odpowiedz wybierając stwierdzenie, które  jest najbardziej adekwatne):</text>
+		<question type="select">
+			<text>
+				<p>
+					<b>uczucia</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+					<b>relacje</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+					<b>wiedza</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+					<b>doświadczenie </b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+	</stickytext>
+	<stickytext>
+		<text> 
+  
+		Jak często rozmawiasz obecnie z bliskimi na poniższy temat? (odpowiedz wybierając stwierdzenie, które jest najbardziej adekwatne):</text>
+		<question type="select">
+			<text>
+				<p>
+					<b>uczucie</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+					<b>relacja</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+					<b>wiedza</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+					<b>doświadczenie </b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+	</stickytext>
+	<stickytext>
+		<text> Czy zdarza Ci się, że w swoich myślach lub rozmowach zauważasz coś nowego w:</text>
+		<question type="select">
+			<text>
+				<p>
+					<b>uczuciach</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+					<b>relacjach</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+					<b>wiedzy</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+		<question type="select">
+			<text>
+				<p>
+					<b>doświadczeniu</b>
+				</p>
+			</text>
+			<answer>nigdy</answer>
+			<answer>rzadko</answer>
+			<answer>czasami</answer>
+			<answer>często</answer>
+			<answer>bardzo często</answer>
+		</question>
+	</stickytext>
+	<question type="context" id="media_trauma">
+		<text>
+			<p>Badanie zostało zakończone.</p>
+			<p>
+				<b>Dziękuję Ci bardzo, przyjacielu/przyjaciółko, za Twój udział w badaniu! </b>
+			</p>
+		</text>
+	</question>
+</questionary>

@@ -1,0 +1,202 @@
+﻿<questionary lang="ukr">
+
+
+<question type="number" id="problem_1_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_2_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_1_try_1</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_1", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_1_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Спроба 2 з 3</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_2_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_1_try_2</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_2", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_1_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Спроба 3 з 3</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="problem_2_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_1_try_3</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_3", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_1_success">
+    <text>Це вірний розвязок</text>
+    <answer>Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+</question>
+
+<question type="number" id="problem_2_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Якщо для створення 5 віджетів 5 машин займає 5 хвилин, скільки часу знадобиться 100 машинам, щоб зробити 100 віджетів?</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_2_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_3_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_2_try_1</load>
+        <load>problem_2_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_2_try_1", "input1") == 5)
+                API.goto("problem_2_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_2_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Якщо для створення 5 віджетів 5 машин займає 5 хвилин, скільки часу знадобиться 100 машинам, щоб зробити 100 віджетів?</p><p>Спроба 2 з 3</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_2_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_3_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_2_try_2</load>
+        <load>problem_2_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_2_try_2", "input1") == 5)
+                API.goto("problem_2_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_2_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Якщо для створення 5 віджетів 5 машин займає 5 хвилин, скільки часу знадобиться 100 машинам, щоб зробити 100 віджетів?</p><p>Спроба 3 з 3</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_2_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="problem_3_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_2_try_3</load>
+        <load>problem_2_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_2_try_3", "input1") == 5)
+                API.goto("problem_2_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_2_success">
+    <text>Це вірний розвязок</text>
+    <answer>Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+</question>
+
+<question type="number" id="problem_3_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>В озері є ділянка лілій. З кожним днем пластир подвоюється. Якщо пляма покриє все озеро за 48 днів, скільки часу знадобиться, щоб пляма покрило половину озера?</p><p>Скільки днів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_3_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_4_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_3_try_1</load>
+        <load>problem_3_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_3_try_1", "input1") == 47)
+                API.goto("problem_3_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_3_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>В озері є ділянка лілій. З кожним днем пластир подвоюється. Якщо пляма покриє все озеро за 48 днів, скільки часу знадобиться, щоб пляма покрило половину озера?</p><p>Спроба 2 з 3</p><p>Скільки днів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_3_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_4_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_3_try_2</load>
+        <load>problem_3_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_3_try_2", "input1") == 47)
+                API.goto("problem_3_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_3_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>В озері є ділянка лілій. З кожним днем пластир подвоюється. Якщо пляма покриє все озеро за 48 днів, скільки часу знадобиться, щоб пляма покрило половину озера?</p><p>Спроба 3 з 3</p><p>Скільки днів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_3_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="problem_4_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_3_try_3</load>
+        <load>problem_3_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_3_try_3", "input1") == 47)
+                API.goto("problem_3_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_3_success">
+    <text>Це вірний розвязок</text>
+    <answer>Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+</question>
+
+<question type="number" id="problem_4_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Два лісоруби, Микита та Павло, працювали разом у лісі та сіли снідати. У Микити було 4 коржики, у Павла - 7. Тут до них підійшов мисливець. "От, братики, заблукав у лісі, до села далеко, а їсти дуже хочеться; поділіться зі мною хлібом-сіллю!" "Ну що ж, сідай. Чим багаті, тим і раді", - сказали Микита та Павло. 11 коржиків були розділені на трьох порівну. Після сніданку мисливець пошарив у кишенях, знайшов гривеник і копійку і сказав: "Вибачайте, браття, більше при собі нічого немає. Поділіться, як знаєте!". Мисливець пішов, а лісоруби засперечалися. Микита каже: "На мою думку, гроші треба розділити порівну!". А Павло йому заперечує: "За 11 коржів - 11 копійок. І на коржик доводиться по копійці. У тебе було 4 коржики, тобі 4 копійки, у мене 7 коржиків, мені 7 копійок!"</p><p>Хто із них зробив правильний розрахунок? </p><p>Скільки копійок треба дати Микиті?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_4_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_4_try_1</load>
+        <load>problem_4_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_4_try_1", "input1") == 1)
+                API.goto("problem_4_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_4_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Два лісоруби, Микита та Павло, працювали разом у лісі та сіли снідати. У Микити було 4 коржики, у Павла - 7. Тут до них підійшов мисливець. "От, братики, заблукав у лісі, до села далеко, а їсти дуже хочеться; поділіться зі мною хлібом-сіллю!" "Ну що ж, сідай. Чим багаті, тим і раді", - сказали Микита та Павло. 11 коржиків були розділені на трьох порівну. Після сніданку мисливець пошарив у кишенях, знайшов гривеник і копійку і сказав: "Вибачайте, браття, більше при собі нічого немає. Поділіться, як знаєте!". Мисливець пішов, а лісоруби засперечалися. Микита каже: "На мою думку, гроші треба розділити порівну!". А Павло йому заперечує: "За 11 коржів - 11 копійок. І на коржик доводиться по копійці. У тебе було 4 коржики, тобі 4 копійки, у мене 7 коржиків, мені 7 копійок!"</p><p>Хто із них зробив правильний розрахунок? </p><p>Спроба 2 з 3</p><p>Скільки копійок треба дати Микиті?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_4_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_4_try_2</load>
+        <load>problem_4_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_4_try_2", "input1") == 1)
+                API.goto("problem_4_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_4_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Два лісоруби, Микита та Павло, працювали разом у лісі та сіли снідати. У Микити було 4 коржики, у Павла - 7. Тут до них підійшов мисливець. "От, братики, заблукав у лісі, до села далеко, а їсти дуже хочеться; поділіться зі мною хлібом-сіллю!" "Ну що ж, сідай. Чим багаті, тим і раді", - сказали Микита та Павло. 11 коржиків були розділені на трьох порівну. Після сніданку мисливець пошарив у кишенях, знайшов гривеник і копійку і сказав: "Вибачайте, браття, більше при собі нічого немає. Поділіться, як знаєте!". Мисливець пішов, а лісоруби засперечалися. Микита каже: "На мою думку, гроші треба розділити порівну!". А Павло йому заперечує: "За 11 коржів - 11 копійок. І на коржик доводиться по копійці. У тебе було 4 коржики, тобі 4 копійки, у мене 7 коржиків, мені 7 копійок!"</p><p>Хто із них зробив правильний розрахунок? </p><p>Спроба 3 з 3</p><p>Скільки копійок треба дати Микиті?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_4_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="after_problems">Повернутись до меню</answer>
+    <script>
+        <load>problem_4_try_3</load>
+        <load>problem_4_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_4_try_3", "input1") == 1)
+                API.goto("problem_4_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="context" id="problem_4_success">
+    <text>Це вірний розвязок</text>
+</question>
+
+<question type="context" id="after_problems"><text><p>Повернутись до меню</p></text></question>
+
+</questionary>
+

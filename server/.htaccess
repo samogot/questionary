@@ -1,0 +1,13 @@
+Redirect /register_new.html /register_new.php
+Redirect /register.php /register_new.php
+Redirect /register.html /register_new.php
+
+RewriteEngine On
+RewriteBase /
+RewriteCond %{HTTP_HOST} ^(www.)?questionary.profprestige.org.ua [NC]
+RewriteRule ^(.*)$ https://questionary.iris-psy.org.ua/$1 [L,R=301]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L]
+

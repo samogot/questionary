@@ -1,6 +1,9 @@
 # macOS Finder metadata
 .DS_Store
 
+# Old plain-text secrets files (cgi/secrets.py locally, server/secrets.py on the host)
+secrets.py
+
 ### JetBrains template
 # Covers JetBrains IDEs: IntelliJ, RubyMine, PhpStorm, AppCode, PyCharm, CLion, Android Studio, WebStorm and Rider
 # Reference: https://intellij-support.jetbrains.com/hc/en-us/articles/206544839
@@ -246,3 +249,33 @@ cython_debug/
 /Archive/
 /in*/
 /bulletin/
+
+# --- server/: mirror of the production web root ---
+# The Python template above ignores lib/; the server needs it.
+!/server/lib/
+# Composer dependencies; reinstall from composer.lock.
+/server/vendor/
+/server/*.apk
+# Generated questionnaire pages; they exist only on the server.
+/server/android_asset/**/quest*.html
+/server/android_asset/**/[0-9]*.htm
+/server/android_asset/**/o[0-9]*.htm
+# Study media stays out of git for now (jj has no Git LFS support).
+/server/android_asset/**/*.[jJ][pP][gG]
+/server/android_asset/**/*.[jJ][pP][eE][gG]
+/server/android_asset/**/*.[pP][nN][gG]
+/server/android_asset/**/*.[gG][iI][fF]
+/server/android_asset/**/*.[bB][mM][pP]
+/server/android_asset/**/*.[wW][eE][bB][pP]
+/server/android_asset/**/*.[mM][pP]3
+/server/android_asset/**/*.[mM][pP]4
+/server/android_asset/**/*.[zZ][iI][pP]
+/server/android_asset/**/*.[pP][dD][fF]
+!/server/android_asset/css/**
+!/server/android_asset/js/**
+!/server/android_asset/*.gif
+# Participant data exports and working materials left in the web root.
+/server/android_asset/**/data*.csv
+/server/android_asset/2024_cwtq/14 CWTQ_*/
+# Syncfusion bundle (13 MB); the pages load it from the CDN.
+/server/android_asset/js/ej.web.all.min.js

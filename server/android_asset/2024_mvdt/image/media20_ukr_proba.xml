@@ -1,0 +1,60 @@
+﻿<questionary lang="ukr">
+
+    <!-- анкета для оцінювання ...
+     Розроблено на ...-->
+	<!--БЛОК 1. Інструкція-->
+	<question type="context">
+		<text>
+			<p><b>Інструкція</b></p>
+			<p>
+			Шановні батьки!...
+			</p>
+						<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+	<question type="select">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про дитину</p>
+    </text>
+    <answer>Для збереження персональних даних, замість П.І.Б. дитини, напишіть її ідентифікатор 
+      <input placeholder="напишіть число"/>
+    </answer>
+    <answer>2.Вік вашої дитини (скільки років)
+      <input placeholder="напишіть число"/>
+    </answer>
+  </question>
+<question type="select">
+		<text>
+			<p>Стать дитини</p>
+		</text>
+		<answer>чол.</answer>
+		<answer>жін.</answer>
+	</question>
+
+<!--хлопчики-->
+	<question>
+		<text>
+
+			<p><b>Запитай у дитини</b></p>
+						<image width="300">image001.jpg</image>
+												<p></p>
+												<p></p>
+												<p></p>
+		</text>
+		<subquestion type="select">
+			<answer>
+			<image width="60">imgx0.jpg</image>
+			</answer>
+			<answer>
+       <image width="60">imgx1.jpg</image>
+			</answer>
+		</subquestion>
+	</question>
+	<!--хлопчики кінець-->
+
+	<question type="context">
+		<text>
+<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+</questionary>

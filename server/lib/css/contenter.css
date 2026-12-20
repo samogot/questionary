@@ -1,0 +1,70 @@
+.edit-mode-switcher {
+    position: fixed;
+    margin: 10px;
+    top: 0px;
+    right: 0px;
+    z-index: 1;
+}
+
+.active-edit-mode .edit-mode-switcher .activate {
+    display: none;
+}
+
+.active-view-mode .edit-mode-switcher .disactivate {
+    display: none;
+}
+
+.active-view-mode .edit-mode-visable {
+    display: none;
+}
+
+.active-edit-mode .contenter-input {
+    cursor: pointer;
+    background: #FFF8BA;
+}
+
+.contenter-input {
+    display: inline-block;
+}
+
+.active-view-mode .contenter-input.button {
+    display: none;
+}
+
+.contenter-input.button {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    cursor: pointer;
+}
+
+.contenter-input.add {
+    background: url('../images/add.png');
+}
+
+.contenter-input.delete {
+    background: url('../images/delete.png');
+}
+
+.contenter-input.textarea {
+    display: block;
+}
+
+.input-overlay {
+    position: absolute;
+    display: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.input-overlay.color input {
+    margin: 0px;
+    padding: 0px;
+}
+
+.color-box {
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    margin-right: 4px;
+}

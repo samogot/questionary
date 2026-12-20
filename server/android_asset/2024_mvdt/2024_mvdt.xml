@@ -1,0 +1,652 @@
+<questionary lang="ukr"
+             xmlns="https://questionary.iris-psy.org.ua/schema2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://questionary.iris-psy.org.ua/schema2 https://questionary.iris-psy.org.ua/questionary2.xsd">
+  <!-- анкета для оцінювання ...
+   Розроблено на ...-->
+  <!--БЛОК 1. Інструкція-->
+  <question type="context">
+    <text>
+      <p>
+        <b>Шановні батьки!</b>
+      </p>
+      <p>Для вас воно може бути корисне тим, що ми краще підготуємося до розмови з психологом-консультантом.</p>
+      <p>В ході тестування на екрані ви будете бачити фразу яку у різноманітний спосіб треба проговорити вашій дитині.</p>
+      <p>Зараз розкажіть дитині про те, що далі будуть картинки які нагадують життя.
+      </p>
+      <p>Гра буде полягати в тому, що треба уявити себе на місці дитини яка зображена на картинці.</p>
+      <p>Чи ваша дитина була сумна або весела в випадку який відповідає сюжету.</p>
+      <p>Тоді їй треба клацнути на необхідний смайлик</p>
+      <p>Пам'ятаємо, що ваша згода на участь у дослідженні представляє інтереси дитини і, що їх найкраще можна представити, якщо надати доступ до даних вашому психологу.</p>
+      <p>Увага якщо ви не хочете передавати дані дитини до психолога не тисніть на кнопку ок!!!</p>
+      <p>Пам'ятаємо відмова від передачі даних означає втрати права на консультацію.
+      </p>
+      <p></p>
+    </text>
+  </question>
+  <question type="select">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про дитину</p>
+    </text>
+    <subquestion type="number">
+      <text>Для збереження персональних даних, замість П.І.Б. дитини, напишіть її ідентифікатор</text>
+      <input placeholder="напишіть число"/>
+    </subquestion>
+    <subquestion type="number">
+      <text>2.Вік вашої дитини (скільки років)</text>
+      <input placeholder="напишіть число"/>
+    </subquestion>
+  </question>
+  <question type="select" id="age">
+    <text>
+      <p>Стать дитини</p>
+    </text>
+    <answer>чол.</answer>
+    <answer goto="girls">жін.</answer>
+  </question>
+
+  <!--хлопчики-->
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex001.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex002.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex003.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex004.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex005.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex006.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex007.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex008.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex009.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex010.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex011.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex012.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex013.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex014.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex015.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex016.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imagex017.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgx0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgx1.jpg</image>
+    </answer>
+  </question>
+
+  <!--хлопчики кінець-->
+
+  <!--дівчата-->
+
+  <question type="select" id="girls">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged001.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+    <scripts>
+      <load>age</load>
+      <load>done</load>
+      <beforecreate>
+        if (API.getQuestValue("age") == 1)
+        API.goto("done");
+      </beforecreate>
+    </scripts>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged002.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged003.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged004.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged005.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged006.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged007.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged008.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged009.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged010.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged011.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged012.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged013.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged014.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged015.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged016.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!</b>
+      </p>
+      <image width="300">imaged017.jpg</image>
+      <p></p>
+      <p></p>
+      <p></p>
+    </text>
+    <answer>
+      <image height="60">imgd0.jpg</image>
+    </answer>
+    <answer>
+      <image height="60">imgd1.jpg</image>
+    </answer>
+  </question>
+
+
+
+  <!--дівчата кінець-->
+
+
+  <question type="context" id="done">
+    <text>
+      <p>
+        <b>Дякуємо за співпрацю.</b>
+      </p>
+    </text>
+  </question>
+</questionary>

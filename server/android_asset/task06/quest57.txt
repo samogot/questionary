@@ -1,0 +1,2 @@
+href="http://iris-psy.org.ua/publ/zv.htm" rel="external"
+увага rel="external" для виходу за межі хосту

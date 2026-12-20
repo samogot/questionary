@@ -1,0 +1,9 @@
+#Group_member_in_group {
+    margin-right: 50px;
+    float: left;
+}
+
+#visit_scroll {
+    overflow-x: scroll;
+    width: 521px;
+}

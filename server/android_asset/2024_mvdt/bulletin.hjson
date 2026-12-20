@@ -1,0 +1,77 @@
+{
+  quests:
+  [
+    {
+      type: one
+      num: 3
+      text: Стать дитини
+      vars:
+      [
+        ""
+        чол.
+        жін.
+      ]
+    }
+    {
+      type: pct
+      num: 4
+      count: 34
+      _todo_pick_values:
+      {
+        1: ""
+        2: ""
+      }
+      values:
+      [
+        1
+      ]
+      text: Уяви себе на місці дитини. Тобі було б весело? Тобі було б сумно? Клацни потрібного смайлика!
+      vars:
+      [
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+        ""
+      ]
+    }
+  ]
+  params:
+  [
+    {
+      text: У цілому
+    }
+  ]
+  file_where: id_file = (SELECT id_file FROM rsrch_files WHERE name = '2024_mvdt') AND id_worker != 585858
+  last_quest: quest3
+}

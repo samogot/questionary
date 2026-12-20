@@ -1,0 +1,73 @@
+﻿<questionary lang="ukr">
+<text><p>	Коментар: Зміна місця проживання Також включає переміщення в інший регіон країни, інший район (не тільки в іншу країну). Мається на увазі вимушена зміна школи, садочка, іншого закладу освіти.	</p></text><question type="scale" from="0" to="15"><text><b>	Переміщення: Чи змінювала дитина місце проживання і/або навчання?	</b><p>	Вкажіть кількість переміщень	</p><p><i> 	0 означає – ні, не було переміщень, а будь-яке інше число - кількість переміщень, що пережила дитина	</i></p></text></question>	
+<text><p>	Коментар: Враховується і короткочасне проживання в іноземній країні, і/або тривалий статус біженця.	</p></text><question type="scale" from="0" to="15"><text><b>	Чи жила дитина в іншій країні?	</b><p>	Вкажіть кількість країн	</p><p><i> 	0 означає – ні, не жила в іншій країні, а будь-яке інше число - кількість країн	</i></p></text></question>	
+<question type="select"><text><p>	В яких саме країнах проживала дитина?	</p></text><answer>Країни Європи, США, Канада</answer><answer>Росія, Білорусь, інші країни бувшого радянського союзу</answer><answer>Інші країни</answer></question>	Країни Європи, США, Канада	Росія, Білорусь, інші країни бувшого радянського союзу	Інші країни				
+									
+<question type="select"><text><p>	Чи була дитина розлучена зі своєю матір'ю, батьком та/або обома батьками?	</p></text><answer>□ТАК, з батьком</answer><answer>□ТАК, з мамою</answer><answer>□ТАК, з мамою і батьком одночасно</answer><answer>□ ні</answer></question>							
+<stickytext>									
+		<text><p><b>Нижче перераховано можливі причини Таких розставань. Виберіть ті, які найбільше підходять для вашого досвіду:</b></p></text>							
+<question type="select"><text><p>	Батьків (одного з батьків) було викрадено або затримано	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Дитина була викрадена/затримана 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Батьків (одного з батьків) було оголошено зниклими безвісти 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Дитина була переміщена або відправлена жити в інше місце 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Батьки (один з батьків) виїхали в пошуках роботи 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Дитина поїхала в пошуках роботи (для дошкільників пропустити) 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Батьки (один з батьків) пішли воювати 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Дитина пішла воювати (для дошкільників пропустити) 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Батьки (один з батьків) втекли до іншого місця 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Дитина втекла до іншого місця 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+</stickytext>									
+<text><p>		</p></text><question type="scale" from="1" to="18"><text><b>	В зазначенному варіанті розставання який найбільше підійшов  для вашого досвіду	</b><p>	 Зазначте, скільки разів таке відбувалося.	</p><p><i> 	число означає  кількість розставаннь	</i></p></text></question>	
+<question type="select"><text><p>	Чи дитина втратила когось із близьких (через смерть, пов’язану з умовами війни, чи природну смерть)?	</p></text><answer></answer><answer></answer><answer></answer></question>	Ні 	Так, внаслідок природної смерті 	Так, внаслідок війни  				
+<stickytext>									
+		<text><p><b>Оскільки ви відповіли ТАК, вкажіть, будь ласка, ким ці особи дитині доводяться і вік дитини, коли це сталося.</b></p></text>							
+<question type="select"><text><p>	Батьком	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Мамою 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Сестрою 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Братом 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Дідусем/бабусею 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	Хтось ще з родини, напишіть, хто саме (ким доводиться): 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+<question type="select"><text><p>	хтось із близьких (друг, учитель, сусід), напишіть, хто саме: 	</p></text><answer>Так</answer><answer>Ні</answer></question>							
+</stickytext>			Оскільки ви відповіли ТАК, вкажіть, будь ласка, ким ці особи дитині доводяться і вік дитини, коли це сталося.						
+<text><p>		</p></text><question type="scale" from="1" to="18"><text><b>	 Ви вказали ким ці особи дитині доводяться	</b><p>	 Зазначте, вік дитини, коли це сталося.	</p><p><i> 	число означає  кількість розставаннь	</i></p></text></question>	
+<question type="select"><text><p><b>	Чи була дитина свідком насильницьких дій?	</b></p></text>	<text><p>	Чи має дитина досвід, коли насправді бачила залякування, тортури, поранення та/або смерть?	</p></text>	<text><p>	Це стосується ситуацій, коли дитина дійсно бачила насильницькі акти (а не дивилася їх по телевізору чи слухала розповіді дорослих).	</p></text>	<answer>Ні</answer><answer>Так</answer></question>
+<question type="select"><text><p><b>	Дитина була свідком побиття, залякування, катування:	</b></p></text>							<answer>Ні</answer><answer>Так</answer></question>
+<question type="select"><text><p><b>	Вплив збройних дій: чи зазнавала дитина обстрілу, стрілянини, вибухів тощо?	</b></p></text>							<answer>Ні</answer><answer>Так</answer></question>
+<question type="select"><text><p><b>	Чи зазнавала дитина: вибухів бомби чи ручної гранати на дуже близькій відстані?	</b></p></text>							<answer>Ні</answer><answer>Так</answer></question>
+<question type="select"><text><p><b>	Чи зазнавала дитина залякування, тортур, затримання, викрадення тощо?	</b></p></text>							<answer>Ні</answer><answer>Так</answer></question>
+<question type="select"><text><p><b>	Військова діяльність: Чи брала дитина коли-небудь участь у бойових зіткненнях або інших військових діях?	</b></p></text>	<text><p>	(Таких, як бій, шпигування, патрулювання тощо)?	</p></text>				<answer>Ні</answer><answer>Так</answer></question>
+<question type="select"><text><p><b>	Інколи під час війни дітей змушують кривдити інших...Чи змушували вашу дитину когось вбити чи поранити?	</b></p></text>							<answer>Ні</answer><answer>Так</answer></question>
+<question type="select"><text><p><b>	Надзвичайна бідність: чи перебувала дитина без їжі, води та/або притулку протягом тривалого часу	</b></p></text>	<text><p>	(два дні та більше)	</p></text>	<text><p>	Це питання стосується впливу війни на життя дитини, яка може зазнавати більше позбавлень внаслідок воєнних умов, ніж у звичайний час. Якщо перебування без їжі або води протягом двох днів є звичайним явищем для конкретної дитини, оберіть інший проміжок часу (тобто дні або один тиждень).	</p></text>	<answer>Ні</answer><answer>Так</answer></question>
+<question type="select"><text><p><b>	Чи відбувалися з дитиною інші травматичні події?	</b></p></text>							<answer>Ні</answer><answer>Так</answer></question>
+<stickytext>									
+		<text><p><b>Ви вибрали ТАК (Дитина була свідком побиття, залякування, катування), УТОЧНІТЬ:</b></p></text>							
+<question type="select"><text><p>	Дитина була свідком побиття, залякування, катування:	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Дитина була свідком насильницької фізичної травми (наприклад, опіку, кровотечі тощо)	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Дитина стала свідком насильницької смерті. «Бути свідком насильницької смерті» включає смерть внаслідок замаху та/або під час бойових дій (обстріл, стрілянина, вибухи тощо) 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: обстріл або бомбардування на дуже близькій відстані? 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: стрілянини на дуже близькій відстані? 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: бути свідком масових вбивств? 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: нападу на будинок дитини або обстріл? 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: нападу або обстрілу школи (заклад освіти) дитини? 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: повітряний нальотів і тривог? 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: бути свідком безладної стрілянини? 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: побиття військовими 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: погроз вбивством 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: переслідування військовими 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: катування 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: викрадення 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: тримання під вартою 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: арешту 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: пограбування власного будинку 	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+<question type="select"><text><p>	Чи зазнавала дитина: згвалтування/ знущання і приниження військовими	</p></text><answer>	Ні	</answer><answer>	Так (нижче вкажете, скільки разів була свідком)	</answer></question>			
+</stickytext>									
+<text><p>		</p></text><question type="scale" from="1" to="18"><text><b>	В  уточненні варіанті	</b><p>	 вкажіть, скільки разів була свідком	</p><p><i> 	число означає  кількість	</i></p></text></question>	
+<text><p>		</p></text><question type="scale" from="1" to="18"><text><b>	Коли це сталося вперше?	</b><p>	виберіть, скільки було дитині років	</p><p><i> 	число означає  кількість повних років	</i></p></text></question>	
+
+<text><p>		</p></text><question type="scale" from="1" to="18"><text><b>	В  уточненому варіанті	</b><p>	 вкажіть, скільки разів була свідком	</p><p><i> 	число означає  кількість	</i></p></text></question>	
+<text><p>		</p></text><question type="scale" from="1" to="18"><text><b>	Коли стався уточнений вами випадок ВПЕРШЕ?	</b><p>	виберіть, скільки було дитині повних років	</p><p><i> 	число означає  кількість повних років	</i></p></text></question>	
+
+<text><p>		</p></text><question type="scale" from="1" to="18"><text><b>	В  уточненому варіанті	</b><p>	 вкажіть, скільки разів дитина була свідком	</p><p><i> 	число означає  кількість	</i></p></text></question>	
+<text><p>		</p></text><question type="scale" from="1" to="18"><text><b>	Коли стався уточнений вами випадок ВПЕРШЕ?	</b><p>	виберіть, скільки було дитині повних років	</p><p><i> 	число означає  кількість повних років	</i></p></text></question>	
+
+</questionary>

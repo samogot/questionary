@@ -1,0 +1,97 @@
+﻿<questionary lang="ukr">
+
+    <!--TSCC (Trauma Symptom Checklist for Children) Опитувальник травматичного стресу дитини  -->
+
+	<question type="context">
+		<text>
+			<p><b>Інструкція</b></p>
+			<p>
+			Після пережитих важких подій люди можуть перебувати у різних станах. Прочитай опис кожного і вкажи, як часто це з тобою відбувалося  протягом ОСТАННЬОГО МІСЯЦЯ: «ніколи», «іноді», «багато разів» або «майже весь час».  Обери потрібну відповідь.
+			</p>
+						<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+	<question type="select">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про дитину</p>
+    </text>
+    <answer>Для збереження персональних даних, замість П.І.Б. дитини, напишіть її ідентифікатор 
+      <input placeholder="напишіть число"/>
+    </answer>
+		<answer>Ім’я та статус особи, що заповнювала анкету
+      <input placeholder="напишіть "/>
+    </answer>
+    <answer>2.Вік вашої дитини (скільки років)
+      <input placeholder="напишіть число"/>
+    </answer>
+  </question>
+<question type="select">
+		<text>
+			<p>Стать дитини</p>
+		</text>
+		<answer>чол.</answer>
+		<answer>жін.</answer>
+	</question>
+
+<question type="select"><text><p>	Погані сни або кошмари	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страх, що може статися щось погане 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страшні картини самі виникають у моїй голові	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання говорити брудні слова	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Прикидаюсь кимось іншим	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Занадто багато сперечаюсь	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Почуття самотності	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Занадто часто торкаюся своїх інтимних місць	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Почуваюся засмученим або нещасним	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Згадування того, що сталося, і що мені не подобається	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Подумки уникаю, намагаюсь не думати	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Згадування страшних речей 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання кричати та ламати речі	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Плач	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Раптом лякаюся і не знаю чому	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Злюся і не можу заспокоїтися	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Думки про секс	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття запаморочення	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Хочеться накричати на людей	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання завдати собі шкоди 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання завдати болю іншим людям	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Думки про торкання до інтимних місць інших людей	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Думаю про секс, коли цього не хочу	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страх перед чоловіками	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страх перед жінками	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Миюся, тому що почуваюся брудним всередині 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Почуваюся дурним або поганим	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття, ніби я зробив щось не так 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття, ніби все несправжнє	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Забуваю, не можу згадати якісь речі	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття, що я не в своєму тілі 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Я нервую і мене трясе зсередини	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття страху	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Недовіра до людей, тому що вони можуть захотіти сексу	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Не можу перестати думати про те погане, що зі мною сталося  	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Участь у бійках	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуваю злість	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Вдаю, що я десь в іншому місці	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Боязнь темряви	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Лякаюся або засмучуюся, коли думаю про секс	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Тривожуся про щось	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття, що я нікому не подобаюся	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Згадування речей, які я не хочу згадувати	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Сексуальні відчуття в моєму тілі	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Мій розум стає пустопорожнім	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття ненависті до людей 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Не можу припинити думати про секс	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Намагаюся не мати жодних почуттів	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Почуття скаженої люті	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страх, що хтось мене вб'є	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання, щоб нічого поганого ніколи не траплялося 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання вбити себе	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Фантазую, занурююсь у мрії 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Засмучуюся, коли люди говорять про секс 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+
+
+	<question type="context">
+		<text>
+<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+</questionary>

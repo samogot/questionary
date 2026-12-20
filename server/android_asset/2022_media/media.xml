@@ -1,0 +1,673 @@
+<questionary lang="ukr">
+
+
+  <question type="select">
+    <text>
+      <p>
+        <b>Про Вашу інформаційну поведінку. Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я часто помічаю логічні неузгодженості між змістом
+          суспільно-політичних телепередач і життєвими реаліями.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Зазвичай мені вдається помічати фальш у повідомленнях засобів масової
+          інформації.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я продивляюся кілька передач різних телеканалів, щоб зіставити різні
+          тлумачення подій.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Після перегляду телепередач звертаюся до інших джерел за ширшими
+          повідомленнями та коментарями.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Коли працює телевізор, для мене нічого іншого не існує.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я забуваю власні труднощі і проблеми, влаштувавшись перед
+          телевізором.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>У нашій сім’ї є правила перегляду телепередач.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Коли я заходжу в Інтернет, для мене решта перестає існувати.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я забуваю власні труднощі і проблеми, коли перебуваю в Інтернеті.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>У нашій сім’ї є правила користування Інтернетом.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>У мене виникала думка, що мені слід зменшити час перегляду
+          телепередач.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>У мене виникала думка, що мені слід зменшити час перебування в
+          Інтернеті.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Мене дратують обставини, які перешкоджають продовженню гри на
+          комп’ютері (смартфоні).
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я вибираю з програм телебачення те, що вважаю за потрібне
+          переглянути.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я знаю, яка інформація мені зараз не потрібна.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Є інформація, яку я не буду дивитися за жодних обставин.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Коли я шукаю інформацію, то зосереджуюся виключно на пошуку
+          необхідної для мене, не відволікаюсь на іншу.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я використовую телевізор як фон, займаючись іншими справами.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я завжди планую, чим буду займатися в Інтернеті (що і коли буду
+          дивитися по телевізору).
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я регулюю і обмежую своє споживання інформації.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я часто знаходжу докази, щоб спростувати інформацію.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я знаю, хто є власниками телеканалів, які я дивлюся.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Якщо я дізнаюсь, що інформація походить з країни-агресора, не
+          витрачаю на неї час, шукаю інше джерело.
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>
+        <b>Я свідомо ставлюся до будь-якої інформації.</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+    <text>
+      <p><b>Чи практикуєте Ви медіадієту (проведення часу без телебачення, інтернету, зокрема
+          без смартфону)?
+        </b>
+      </p>
+    </text>
+    <answer>Так, часто</answer>
+    <answer>Так, іноді</answer>
+    <answer>Не знав, що так можна</answer>
+    <answer>Не роблю медіапаузу, я постійно онлайн</answer>
+    <answer>Важко відповісти</answer>
+    <stickytext>
+        <text>
+            <p>Оцініть, наскільки Ви згодні із судженням за 9-бальною шкалою</p>
+            <p>9 балів – це найвищий рівень згоди, 1 бал – зовсім не згоден (не згодна)</p>
+        </text>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>Всі МЕДІА брешуть</b>
+            </text>
+         </question>
+    </stickytext>
+
+<stickytext>
+        <text>
+            <p>Оцініть, наскільки Ви згодні із судженням за 9-бальною шкалою</p>
+            <p>9 балів – це найвищий рівень згоди із цим судженням, 1 бал – зовсім не згоден (не згодна)</p>
+        </text>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>ВСІ брешуть</b>
+            </text>
+         </question>
+    </stickytext>
+<stickytext>
+        <text> Як часто ви обговорюєте з близькими людьми свої (дайте відповідь обравши висловлювання, яке найбільш точно відповідає дійсності): </text>
+        <question type="select">
+            <text>
+                <b>почуття</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>стосунки</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>знання</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>досвід </b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>питання власного професіоналізму</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+
+	</stickytext>
+	<stickytext>
+        <text> Чи трапляється, що у роздумах або розмовах Ви відмічаєте нове в:</text>
+        <question type="select">
+            <text>
+                <b>почуттях</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>стосунках</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		<question type="select">
+            <text>
+                <b>знаннях</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		<question type="select">
+            <text>
+                <b>досвіді</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+				        <question type="select">
+            <text>
+                <b>у власному професіоналізмі</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+	</stickytext>
+<question type="context">
+    <text>
+      <p>
+        <b>Наступні кілька питань - про Ваше загальне ставлення до життя, як воно
+          Вам відчувається саме сьогодні.
+        </b>
+      </p>
+    </text>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я роблю добро людям.</b>
+      </p>
+    </text>
+    <answer>так, із задоволенням</answer>
+    <answer>так, час від часу</answer>
+    <answer>не роблю, але планую</answer>
+    <answer>не планую</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я спілкуюся з людьми.</b>
+      </p>
+    </text>
+    <answer>так, із задоволенням</answer>
+    <answer>так, час від часу</answer>
+    <answer>не роблю, але планую</answer>
+    <answer>не планую</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я дбаю про своє тіло.</b>
+      </p>
+    </text>
+    <answer>так, із задоволенням</answer>
+    <answer>так, час від часу</answer>
+    <answer>не роблю, але планую</answer>
+    <answer>не планую</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я спостерігаю за навколишнім життям (природою, людьми).</b>
+      </p>
+    </text>
+    <answer>так, із задоволенням</answer>
+    <answer>так, час від часу</answer>
+    <answer>не роблю, але планую</answer>
+    <answer>не планую</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я здобуваю нові знання.</b>
+      </p>
+    </text>
+    <answer>так, із задоволенням</answer>
+    <answer>так, час від часу</answer>
+    <answer>не роблю, але планую</answer>
+    <answer>не планую</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я ставлю перед собою мету, яку хочу досягти.</b>
+      </p>
+    </text>
+    <answer>так, із задоволенням</answer>
+    <answer>так, час від часу</answer>
+    <answer>не роблю, але планую</answer>
+    <answer>не планую</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я маю свою формулу (правило) життєвої стійкості в подоланні негараздів.</b>
+      </p>
+    </text>
+    <answer>так, маю</answer>
+    <answer>шукаю</answer>
+    <answer>планую шукати</answer>
+    <answer>не планую</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я виробив (виробила)у собі позитивне ставлення до життя.</b>
+      </p>
+    </text>
+    <answer>так, маю</answer>
+    <answer>шукаю</answer>
+    <answer>планую шукати</answer>
+    <answer>не планую</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я навчився (навчилася) сприймати себе таким (такою), яким (якою) є.
+        </b>
+      </p>
+    </text>
+    <answer>так, навчився (навчилася)</answer>
+    <answer>навчаюся</answer>
+    <answer>планую навчатися</answer>
+    <answer>не планую</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Я знайшов (знайшла) сенс життя.</b>
+      </p>
+    </text>
+    <answer>так, маю</answer>
+    <answer>шукаю</answer>
+    <answer>планую шукати</answer>
+    <answer>не планую</answer>
+  </question>
+   </questionary>

@@ -1,0 +1,83 @@
+﻿<questionary lang="ukr">
+
+    <!-- Шкала тривоги (SCARED-P) -->
+
+	<question type="context">
+		<text>
+			<p><b>Інструкція</b></p>
+			<p>
+			Нижче наводиться список тверджень, що можуть описувати те, як почуває себе Ваша дитина. Прочитайте кожне твердження і оберіть ту відповідь, яка найкраще відображає самопочуття Вашої дитини протягом останніх трьох місяців. 
+			</p>
+						<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+	<question type="select">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про дитину</p>
+    </text>
+    <answer>Для збереження персональних даних, замість П.І.Б. дитини, напишіть її ідентифікатор 
+      <input placeholder="напишіть число"/>
+    </answer>
+		<answer>Ім’я та статус особи, що заповнювала анкету
+      <input placeholder="напишіть "/>
+    </answer>
+    <answer>2.Вік вашої дитини (скільки років)
+      <input placeholder="напишіть число"/>
+    </answer>
+  </question>
+<question type="select">
+		<text>
+			<p>Стать дитини</p>
+		</text>
+		<answer>чол.</answer>
+		<answer>жін.</answer>
+	</question>
+<question type="select"><text><p>	Коли моя дитина налякана, їй важко дихати	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	У моєї дитини з’являються головні болі у школі	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моїй дитині не подобається бути з людьми, яких вона добре не знає.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моїй дитині стає страшно, якщо вона спить не вдома.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина переживає, чи вона подобається іншим.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Коли моя дитина лякається, то відчуває, ніби втрачає свідомість.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина нервова/стривожена.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина всюди ходить за мною.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Інші говорять мені, що моя дитина нервова/стривожена.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина нервує/тривожиться поруч з людьми, яких не знає.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	У моєї дитини з’являються болі в животі у школі.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Коли моя дитина переживає сильний страх, то їй здається, що вона може зійти з розуму.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина хвилюється, коли спить сама.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина переживає за те, щоб бути настільки ж вправною, як інші діти.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Коли моя дитина лякається, то їй здається, ніби все навколо несправжнє.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моїй дитині сняться жахи про те, що з її батьками стається щось погане.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Школа викликає хвилювання у моєї дитини	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Коли моя дитина лякається, то її серце починає пришвидшено битись	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Він/вона тремтить.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моїй дитині сняться жахи про те, що з нею стається щось погане.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина хвилюється за те, чи їй все вдасться.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Коли моя дитина лякається, то сильно пітніє.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Мою дитину постійно мучать сумніви.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моїй дитині стає дійсно страшно без жодної на те причини.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина боїться бути вдома сама.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моїй дитині важко розмовляти з людьми, яких вона добре не знає	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Коли моя дитина переживає сильний страх, то їй здається, що вона може задихнутися від нестачі повітря	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Інші говорять мені, що моя дитина надмірно хвилюється.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моїй дитині не подобається бути далеко від своєї сім’ї.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	.Моя дитина боїться, що у неї можуть бути напади тривоги (або панічні атаки).	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина переживає, що з її батьками може статись щось погане.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина соромиться людей, яких добре не знає.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина переживає за те, що станеться в майбутньому.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина переживає за те, наскільки добре все вдається.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Коли моя дитина переживає сильний страх, то їй хочеться блювати.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина боїться ходити до школи.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина переживає за події, які вже відбулися.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Коли моя дитина переживає сильний страх, то відчуває запаморочення.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина нервує, коли перебуває з іншими дітьми або дорослими, і їй потрібно зробити щось в той час, як вони за нею спостерігають (наприклад, читати вголос, говорити, грати в гру, займатися спортом).	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина нервує, коли йде на вечірку, дискотеку, чи в будь-яке інше місце, де будуть люди, яких вона добре не знає.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+<question type="select"><text><p>	Моя дитина сором’язлива.	</p></text><answer>Дуже / часто</answer><answer>Трохи / іноді</answer><answer>Ні / ледь-ледь</answer></question>
+
+
+	<question type="context">
+		<text>
+<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+</questionary>

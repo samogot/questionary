@@ -1,0 +1,52 @@
+﻿<questionary lang="ukr">
+    <!--WHO-5 Опитувальник «Індекс благополуччя ВООЗ-5» (WHO-5 WELL-BEING INDEX).-->
+		 <!--Опитувальник Всесвітньої організації здоров’я випробувано в дослідженнях школярів і може бути використано разом або окремо від шкали вітальності та опитувальника суб’єктивного благополуччя. Раніше апробовані в дослідженні (Шишко, 2020) методики є умовно замінними і використовуються для найбільш узагальненого оцінювання сукупних наслідків медіатравматизації.-->
+	<!--БЛОК 1. Інструкція-->
+	<question type="context">
+		<text>
+			<p><b>Інструкція</b></p>
+			<p>
+			Будь ласка, вкажіть наскільки кожне з п’яти тверджень точно описує те, як Ви почувалися протягом останніх 2-х тижнів. 
+			</p>
+						<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+	<question type="select">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані </p>
+    </text>
+    <answer>Вік
+      <input placeholder="напишіть число"/>
+    </answer>
+
+	<answer>Клас
+      <input placeholder="напишіть число"/>
+    </answer>
+  </question>
+<question type="select">
+		<text>
+			<p>Стать</p>
+		</text>
+		<answer>чол.</answer>
+		<answer>жін.</answer>
+	</question>
+
+<stickytext>
+		<text><p><b>Протягом останніх 2-х тижнів:</b></p></text>
+<question type="select"><text><p>	1. Я відчував/відчувала бадьорість і був/була у гарному настрої	</p></text><answer>Ніколи</answer><answer>Певний час</answer><answer>Менше половини часу</answer><answer>Більше половини часу</answer><answer>Більшість часу</answer><answer>Весь час</answer></question>
+<question type="select"><text><p>	2. Я відчував/відчувала спокій і розслабленість	</p></text><answer>Ніколи</answer><answer>Певний час</answer><answer>Менше половини часу</answer><answer>Більше половини часу</answer><answer>Більшість часу</answer><answer>Весь час</answer></question>
+<question type="select"><text><p>	3. Я почувався / почувалась активним / активною і повним / повною енергії	</p></text><answer>Ніколи</answer><answer>Певний час</answer><answer>Менше половини часу</answer><answer>Більше половини часу</answer><answer>Більшість часу</answer><answer>Весь час</answer></question>
+<question type="select"><text><p>	4. Я прокидався / прокидалась свіжим/свіжою і відпочившим / відпочившою	</p></text><answer>Ніколи</answer><answer>Певний час</answer><answer>Менше половини часу</answer><answer>Більше половини часу</answer><answer>Більшість часу</answer><answer>Весь час</answer></question>
+<question type="select"><text><p>	5. Моє щоденне життя було наповнене цікавими речами	</p></text><answer>Ніколи</answer><answer>Певний час</answer><answer>Менше половини часу</answer><answer>Більше половини часу</answer><answer>Більшість часу</answer><answer>Весь час</answer></question>
+
+
+		</stickytext>
+		<question type="context">
+		<text>
+						<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+		
+</questionary>
+
+

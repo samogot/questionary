@@ -1,0 +1,15 @@
+#Schedule_adding_dialog {
+    display: none;
+}
+
+.dialog {
+    position: fixed;
+    display: block;
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.schedule th, .schedule td {
+    font-weight: normal;
+    padding: 0px;
+}

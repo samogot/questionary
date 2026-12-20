@@ -1,0 +1,1374 @@
+﻿<questionary lang="ukr">
+    <question type="context">
+        <text>
+            <p>
+                <center>Шановний співвітчизнику!</center>
+            </p>
+            <p>Просимо Вас відповісти на запитання анкети, які стосуються престижності професій та спрямовані на з'ясування чинників, що на неї впливають. Заповнюючи анкету, ознайомтесь, будь ласка, з кожним запитанням та виберіть варіант відповіді, з яким Ви найбільше згодні.
+            </p>
+            <p>В анкеті також міститься достатньо великий перелік професій, які треба оцінити за рівнем (ступенем) їх престижності.
+            </p>
+			<p>Ваші відповіді стануть у пригоді при вирішенні проблем ринку праці в Україні. Анкета анонімна, зібрані дані буде використано лише в узагальненому вигляді.
+            </p>
+            <p>Наперед вдячні Вам за допомогу.</p>
+        </text>
+    </question>
+    <question type="context">
+        <text>Повідомте, будь ласка, деякі дані про себе</text>
+    </question>
+    <question type="number">
+        <text>Вік</text>
+        <input placeholder="років"/>
+    </question>
+    <question type="select">
+        <text>Стать</text>
+        <answer>чол.</answer>
+        <answer>жін.</answer>
+    </question>
+    <question type="select">
+        <text>Національність</text>
+        <answer>українець</answer>
+        <answer>росіянин</answer>
+        <answer>інша
+            <input placeholder="напишіть"/>
+        </answer>
+    </question>
+    <question type="text">
+        <text>Будь ласка, розгорнуто назвіть професію, якою Ви володієте, за якою Ви працюєте та (або) працювали в
+            минулому і в якій установі (на виробництві). Наприклад, "апаратник виробництва хімічних реактивів на
+            N-ському заводі". Якщо Ви володієте кількома професіями, напишіть ту з них, яку вважаєте найбільш престижною:
+        </text>
+        <input/>
+    </question>
+    <question type="select">
+        <text>Місце проживання</text>
+        <answer>Київ</answer>
+        <answer>обласний центр</answer>
+        <answer>інше місто<input placeholder="напишіть"/>,
+            <input placeholder="область"/>
+        </answer>
+        <answer>селище міського типу</answer>
+        <answer>село</answer>
+    </question>
+    <question type="select">
+        <text>
+            <b>1. Чи маєте Ви уявлення про те, що таке престижність професії?</b>
+        </text>
+        <answer>так, я точно знаю, що таке престижність професії</answer>
+        <answer>так, мені здається, я маю про це уявлення</answer>
+        <answer>важко відповісти</answer>
+        <answer>ні, я не зовсім уявляю, що таке престижність професії</answer>
+        <answer>ні, я нічого про це не знаю</answer>
+    </question>
+    <question type="text">
+        <text>2а. Назвіть три найбільш престижні, на Вашу думку, професії
+            <b>у вашому регіоні</b>
+        </text>
+        <input/>
+        <input/>
+        <input/>
+    </question>
+    <question type="text">
+        <text>2б. Назвіть три найбільш престижні, на Вашу думку, професії
+            <b>в Україні</b>
+        </text>
+        <input/>
+        <input/>
+        <input/>
+    </question>
+    <question type="text">
+        <text>2в. Назвіть три найбільш престижні, на Вашу думку, професії
+            <b>на світовому ринку праці</b>
+        </text>
+        <input/>
+        <input/>
+        <input/>
+    </question>
+    <question type="text">
+        <text>3а. Назвіть три професії, з яких, на Вашу думку, найбільше не вистачає робітників (тобто є багато вакансій)
+            <b>у вашому регіоні</b>
+        </text>
+        <input/>
+        <input/>
+        <input/>
+    </question>
+    <question type="text">
+        <text>3б. Назвіть три професії, з яких, на Вашу думку, найбільше не вистачає робітників (тобто є багато вакансій)
+            <b>в Україні</b>
+        </text>
+        <input/>
+        <input/>
+        <input/>
+    </question>
+    <question type="text">
+        <text>3в. Назвіть три професії, з яких, на Вашу думку, найбільше не вистачає робітників (тобто є багато вакансій)
+            <b>на світовому ринку праці</b>
+        </text>
+        <input/>
+        <input/>
+        <input/>
+    </question>
+    <question type="text">
+        <text>4а. Назвіть три професії, за якими кількість вільних робочих місць є, на Вашу думку, найбільш обмеженою (тобто
+            не вистачає робочих місць)
+            <b>у вашому регіоні</b>
+        </text>
+        <input/>
+        <input/>
+        <input/>
+    </question>
+    <question type="text">
+        <text>4б. Назвіть три професії, за якими кількість вільних робочих місць є, на Вашу думку, найбільш обмеженою (тобто
+            не вистачає робочих місць)
+            <b>в Україні</b>
+        </text>
+        <input/>
+        <input/>
+        <input/>
+    </question>
+    <question type="text">
+        <text>4в. Назвіть три професії, за якими кількість вільних робочих місць є, на Вашу думку, найбільш обмеженою (тобто
+            не вистачає робочих місць)
+            <b>на світовому ринку праці</b>
+        </text>
+        <input/>
+        <input/>
+        <input/>
+    </question>
+    <question type="text">
+        <text>5. Назвіть професії, престижність яких, на Вашу думку, зростатиме найближчі 5 років:
+        </text>
+        <input/>
+    </question>
+    <question type="text">
+        <text>6. Назвіть професії, престижність яких, на Вашу думку, знижуватиметься протягом найближчих 5 років:
+        </text>
+        <input/>
+    </question>
+    <question type="context">
+        <text>
+            <p>
+                <b>7. Нижче наводиться перелік професій, розташованих в алфавітному порядку. Просимо Вас оцінити їх престижність. 
+                </b>
+            </p>
+            <p>Оцінювати престижність професій потрібно за 9-бальною шкалою:<b>9 балів – це найвищий рівень
+                престижності, 1 бал – найнижчий</b>. Перш ніж приступити до роботи, уявіть найбільш престижну, на Вашу
+                думку, професію, яку б Ви оцінили у 9 балів, і найменш престижну, яку б Ви оцінили в 1 бал. Виставляючи
+                бал за престижність професіям зі списку, подумки розташовуйте їх між цими найбільш престижною і найменш
+                престижною, на Вашу думку, професіями.
+            </p>
+        </text>
+    </question>
+    <stickytext>
+        <text>
+            <p>Оцініть престижність професії за 9-бальною шкалою</p>
+            <p>9 балів – це най-вищий рівень престижності, 1 бал – найнижчий</p>
+        </text>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>агент страховий</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>актор</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>аудитор</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>бармен</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>бетоняр</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>бухгалтер</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>вантажник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>військовослужбовець</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>виноградар</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>вихователь дитячого садка (ясел-садка)</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>водій автобуса, тролейбуса, трамвая</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>водій вантажівки</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>водій автомобіля</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>вчитель середнього навчально-виховного закладу</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>гірник (шахтар)</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>гірник підземний</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>головний бухгалтер</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>державний службовець</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>директор великого підприємства</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>дояр</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>економіст</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>експедитор</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>електрогазозварник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>електромонтер з ремонту та обслуговування електроустаткування</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>інженер-конструктор</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>інженер-програміст</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>інженер-технолог</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>інспектор патрульної служби</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>касир (в банку)</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>касир торговельного залу</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>керуючий банком</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>комірник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>кондуктор громадського транспорту</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>контролер енергонагляду</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>контролер промислових роботів</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>кур'єр</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>кухар</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>лаборант у науковому підрозділі</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>листоноша</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>лікар-терапевт</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>лікар-стоматолог</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>лісник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>лісоруб</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>майстер виробничого навчання</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>майстер гірничий</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>маляр</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>машиніст екскаватора</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>машиніст крана (кранівник)</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>машиніст підземних установок</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>менеджер (управитель) із збуту</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>механік</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>молодша медична сестра (санітарка-прибиральниця, санітарка-буфетниця та ін.)</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>монтажник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>муляр</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>народний депутат України</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>науковий співробітник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>начальник відділу з реклами</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>нотаріус</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>овочівник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>озеленювач</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>оператор комп'ютерного набору</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>офіціант</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>працівник захисних та/чи охоронних служб (охоронець, стрілець, рятівник)</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>перукар-модельєр</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>підприємець</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>підсобний робітник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>прибиральник службових приміщень</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>прибиральник територій</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>продавець непродовольчих товарів</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>продавець продовольчих товарів</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>птахівник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>регент</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>рибалка прибережного лову</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>рибовод (кваліфікований робітник)</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>робітник на низькокваліфікованих ручних роботах у сільському господарстві</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>садівник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>секретар</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>сестра медична</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>слюсар з ремонту автомобілів</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>слюсар-ремонтник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>слюсар-сантехнік</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>столяр</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>сторож</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>суддя</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>токар</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>тваринник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>технік-технолог з виробництва борошняних, кондитерських виробів і харчоконцентратів</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>тракторист-машиніст</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>туризмознавець</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>укладальник-пакувальник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>фахівець із готельної справи</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>фахівець із санаторно-курортної справи</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>фахівець з інформаційних технологій (ІТ)</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>фельдшер</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>фрезерувальник</b>
+            </text>
+        </question>
+        <question type="scale" from="1" to="9">
+            <text>
+                <b>швачка</b>
+            </text>
+        </question>
+    </stickytext>
+    <question type="multiselect" max="4">
+        <text>8. Чому, на Вашу думку, люди намагаються отримати престижні професії? (Оберіть не більше 4-х варіантів
+            відповіді)
+        </text>
+        <answer>престижна професія викликає в людини почуття гордості</answer>
+        <answer>престижною професією можна похвалитися перед друзями, знайомими</answer>
+        <answer>престижна професія батьків дасть більше шансів у житті їхній дитині</answer>
+        <answer>престижна професія додає авторитету в сім'ї</answer>
+        <answer>люди вважають надбання престижної професії досягненням</answer>
+        <answer>люди, коли дізнаються, що в тебе престижна професія, починають ставитися до тебе з більшою повагою
+        </answer>
+        <answer>маючи престижну професію, можна легко зайти в будь-який кабінет і розв'язати багато проблем</answer>
+        <answer>престижна професія додає людині значущості, більшої ваги в суспільстві</answer>
+        <answer>престижна професія дає змогу почувати себе вищим за інших людей</answer>
+        <answer>престижна професія – це квиток до кола обраних</answer>
+        <answer>непрестижна професія позбавляє людину поваги інших</answer>
+        <answer>інше
+            <input placeholder="напишіть, що саме"/>
+        </answer>
+        <answer>важко відповісти</answer>
+    </question>
+    <question type="multiselect" max="8">
+        <text>
+            <p>9. Нижче наводяться твердження щодо чинників престижності професій. Прочитайте список до кінця і відмітьте
+                ті твердження (не більше 8-ми), з якими Ви найбільше згодні. Отже, престиж професії тим вищий,
+                чим більше вона:
+            </p>
+        </text>
+        <answer>потребує непересічних здібностей, через що не всі можуть її опанувати</answer>
+        <answer>приносить славу, дає змогу стати відомим</answer>
+        <answer>дає можливість впливати на думки і погляди багатьох людей</answer>
+        <answer>пов'язана з прийняттям рішень, які мають надзвичайно важливі наслідки для багатьох людей</answer>
+        <answer>дає змогу мати привілеї, пільги</answer>
+        <answer>дає владу над іншими людьми</answer>
+        <answer>дає змогу ні від кого не залежати</answer>
+        <answer>корисна для суспільства</answer>
+        <answer>додає стабільності, упевненості в завтрашньому дні, тому що на неї завжди буде попит</answer>
+        <answer>дає змогу допомагати конкретним людям, розв’язувати їхні проблеми</answer>
+        <answer>потребує тривалого часу для її опанування, гарної освіти</answer>
+        <answer>є ризикованою, дає змогу відчути себе переможцем (справжнім чоловіком)</answer>
+        <answer>потребує важкої праці, через що відчуваєш задоволення</answer>
+        <answer>передбачає вирішення складних завдань, які не кожен здатен виконати</answer>
+        <answer>дає змогу працювати в комфортних умовах</answer>
+        <answer>унікальна, потребує обмеженої кількості фахівців, до кола яких важко потрапити</answer>
+        <answer>гарно оплачується</answer>
+        <answer>дає змогу реалізувати творчі здібності</answer>
+        <answer>відкриває перспективи для швидкого кар'єрного зростання</answer>
+        <answer>пов'язана з новітніми технологіями, що визначають майбутнє</answer>
+        <answer>належить до успішної галузі</answer>
+        <answer>дає змогу завести корисні знайомства, зв'язки</answer>
+        <answer>затребувана у світі, дає змогу знайти роботу будь-де</answer>
+        <answer>потребує високих моральних якостей</answer>
+        <answer>дає змогу мати великі професійні досягнення</answer>
+        <answer>вважається престижною не тільки в Україні, але й у будь-якій іншій державі, спільноті</answer>
+    </question>
+	<stickytext>
+        <text>10. Чи згодні Ви з наведеними нижче судженнями?</text>
+        <question type="select">
+            <text>
+                <b>1) професія обирається один раз і на все життя</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>2) треба обирати не професію, а те, чим в житті хочеш займатися</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>3) найважливіше – вибрати з ким бути</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>4) сьогодні обирають не професію, а рівень споживання, який вона може забезпечити</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>5) не має значення, яку професію обираєш – будеш працювати там, де вдасться влаштуватися</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>6) професії сьогодні швидко змінюються, головне – навчитись постійно самовдосконалюватися</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>7) наполегливість і робота над собою важать більше, ніж здібності та вдача</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>8) починати свій трудовий шлях треба з робітничої професії, навіть якщо мрієш про великі досягнення</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>9) роботодавцю необов'язково мати професію – усе зроблять наймані працівники</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>10) щоб бути гарним підприємцем, треба спочатку стати гарним професіоналом</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>11) професія має бути такою, щоб давала все і відразу</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>12) робітнича професія – це те, що може годувати все життя</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>13) щоб правильно обрати професію, треба звернутися до консультанта</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>14) найпочесніша праця – це праця хлібороба</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+    </stickytext>
+	<stickytext>
+        <text>11. Чи згодні Ви особисто з наведеними нижче судженнями?</text>
+        <question type="select">
+            <text>
+                <b>1) моя сім’я та родичі – це зразок вибору професії і успішного професійного самоздійснення</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>2) я точно знаю, ким хочу бути</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>3) мені не буває нудно, бо маю хобі, знаю, чим мені цікаво займатися</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>4)	я вже остаточно обрав свою майбутню професію</b>
+            </text>
+            <answer>цілком згоден</answer>
+            <answer>скоріше згоден, ніж не згоден</answer>
+            <answer>важко відповісти</answer>
+            <answer>скоріше не згоден, ніж згоден</answer>
+            <answer>зовсім не згоден</answer>
+        </question>
+    </stickytext>
+    <question type="multiselect" max="4">
+        <text>12. Які з наведених нижче аргументів були (або будуть) для Вас найвагомішими при виборі професії? (Оберіть не
+            більше 4-х варіантів відповіді)
+        </text>
+        <answer>маю до неї здібності</answer>
+        <answer>невеликий конкурс у навчальний заклад</answer>
+        <answer>можливість не розлучатися з друзями</answer>
+        <answer>для мене ця професія цікава</answer>
+        <answer>порада батьків, рідних</answer>
+        <answer>порада друзів, знайомих</answer>
+        <answer>думки, ідеї, позиції, що транслюються телебаченням та іншими засобами масової інформації</answer>
+        <answer>престижність професії</answer>
+        <answer>продовження сімейної традиції</answer>
+        <answer>висока зарплатня</answer>
+        <answer>географічне розташування (можливість працювати, навчатися ближче до дому, або навпаки)</answer>
+        <answer>маючи цю професію, завжди можна знайти роботу</answer>
+        <answer>у цій сфері є знайомі, які допоможуть добре влаштуватися</answer>
+        <answer>ця галузь розвивається, отже, можна зробити кар'єру</answer>
+        <answer>інше
+            <input placeholder="напишіть, що саме"/>
+        </answer>
+        <answer>важко відповісти</answer>
+    </question>
+    <question type="multiselect">
+        <text>13. У який спосіб Ви отримували інформацію про професію, яку обрали (схиляєтеся обрати)? (Позначте все
+            потрібне)
+        </text>
+        <answer>пробував працювати за цією професією</answer>
+        <answer>накопичував випадкові спостереження за роботою фахівців, які мене обслуговували (в магазині, транспорті, перукарні тощо)</answer>
+        <answer>спостерігав за роботою фахівців за спеціальним задумом з метою професійного самовизначення</answer>
+        <answer>спеціально ходив на екскурсії на місце роботи</answer>
+        <answer>розпитував тих, хто працював (працює) за цим фахом</answer>
+        <answer>підмічав випадкові захоплення будь-яких людей, навіть тих, хто мав іншу професію</answer>
+        <answer>знаходив інформацію в інтернеті</answer>
+        <answer>дивився про таких фахівців телепередачі, фільми</answer>
+        <answer>мій улюблений герой художніх творів мав таку професію</answer>
+        <answer>мій живий кумир має таку професію</answer>
+        <answer>звернувся до профконсультанта</answer>
+        <answer>мені про професію розповіли батьки</answer>
+        <answer>скористався інформацією, що отримував на уроках у школі</answer>
+        <answer>випадково трапилася інформація, не пам’ятаю, де саме</answer>
+        <answer>я не мав (не маю) жодної інформації про цю професію</answer>
+        <answer>інше
+            <input placeholder="напишіть, що саме"/>
+        </answer>
+        <answer>важко відповісти</answer>
+    </question>
+	    <stickytext>
+        <text>
+            <p>
+                <b>Якою мірою Ви враховували (будете враховувати) перелічені нижче чинники при виборі професії?</b>
+                Дайте оцінку за шкалою від "0" до "5", де "0" означає, що Ви їх не враховували, "1" – враховували
+                найменшою мірою, "5" – враховували найбільше.
+            </p>
+        </text>
+        <question type="scale" from="0" to="5">
+            <text>
+                <b>інтерес до професії, очікуване задоволення від такої праці</b>
+            </text>
+        </question>
+        <question type="scale" from="0" to="5">
+            <text>
+                <b>власні здібності, їх відповідність вимогам професії</b>
+            </text>
+        </question>
+        <question type="scale" from="0" to="5">
+            <text>
+                <b>мої домагання (прагну здобути саме цю професію, надаю їй перевагу перед усіма іншими)</b>
+            </text>
+        </question>
+        <question type="scale" from="0" to="5">
+            <text>
+                <b>поради старших (батьків, членів родини)</b>
+            </text>
+        </question>
+        <question type="scale" from="0" to="5">
+            <text>
+                <b>думки однолітків (однокласників, друзів)</b>
+            </text>
+        </question>
+        <question type="scale" from="0" to="5">
+            <text>
+                <b>зіставлення професійного вибору з моїми життєвими планами в цілому (мати сім’ю, досягти успіху, багато подорожувати тощо)</b>
+            </text>
+        </question>
+        <question type="scale" from="0" to="5">
+            <text>
+                <b>мої знання про цю та інші професії</b>
+            </text>
+        </question>
+        <question type="scale" from="0" to="5">
+            <text>
+                <b>затребуваність цієї професії (оцінка стану ринку праці)</b>
+            </text>
+        </question>
+    </stickytext>
+    <question type="multiselect" max="5">
+        <text>Обираючи професію, людина здебільшого детально обмірковує своє професійне майбутнє, складає про нього
+            досить розлоге уявлення, так званий професійний план. Які з наведених нижче складових професійного плану
+            були (є) у Вас найбільш продуманими? (Оберіть не більше 5-ти варіантів відповіді)
+        </text>
+        <answer>ідеал і мета, уявлення про бажані досягнення в майбутньому, в життєвій перспективі</answer>
+        <answer>усвідомлення того, що серйозний вибір професії можна відкласти на потім, пожити ще кілька років вільним
+            життям, здобуваючи будь-яку освіту
+        </answer>
+        <answer>уявлення про послідовність найближчих цілей, про те, що слід робити в першу чергу</answer>
+        <answer>уявлення про початок професійної діяльності, перше місце роботи</answer>
+        <answer>навчальні заклади для отримання професійної підготовки</answer>
+        <answer>бажані посади по закінченні навчання</answer>
+        <answer>уявлення про майбутній робочий день</answer>
+        <answer>уявлення про подальше кар’єрне просування</answer>
+        <answer>уявлення про найвищий рівень можливих досягнень у професії</answer>
+        <answer>уявлення про шляхи досягнення найближчих цілей</answer>
+        <answer>знання про ймовірні перешкоди і протидію інших людей</answer>
+        <answer>запасний варіант професійного плану, якщо не вдасться подолати пере-шкоди</answer>
+        <answer>припущення про можливість значної зміни планів</answer>
+        <answer>намір постійного професійного самовдосконалення впродовж життя</answer>
+        <answer>інше
+            <input placeholder="напишіть, що саме"/>
+        </answer>
+        <answer>у мене не було (немає) певного професійного плану</answer>
+        <answer>важко відповісти</answer>
+    </question>
+	<stickytext>
+    <text>16. Щоб бути успішним на ринку праці, чи ставили (ставите) ви собі завдання відповідати таким вимогам:</text>
+        <question type="select">
+            <text>
+                <b>1) працювати автономно </b>
+            </text>
+            <answer>повністю враховував (враховую)</answer>
+            <answer>частково враховував (враховую)</answer>
+            <answer>скоріше не враховував (не враховую), ніж враховував (враховую)</answer>
+            <answer>повністю не враховував (не враховую)</answer>
+            <answer>важко сказати</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>2)	працювати відповідально  </b>
+            </text>
+            <answer>повністю враховував (враховую)</answer>
+            <answer>частково враховував (враховую)</answer>
+            <answer>скоріше не враховував (не враховую), ніж враховував (враховую)</answer>
+            <answer>повністю не враховував (не враховую)</answer>
+            <answer>важко сказати</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>3)	працювати творчо </b>
+            </text>
+            <answer>повністю враховував (враховую)</answer>
+            <answer>частково враховував (враховую))</answer>
+            <answer>скоріше не враховував (не враховую), ніж враховував (враховую)</answer>
+            <answer>повністю не враховував (не враховую)</answer>
+            <answer>важко сказати</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>4)	навчатися новому </b>
+            </text>
+            <answer>повністю враховував (враховую)</answer>
+            <answer>частково враховував (враховую)</answer>
+            <answer>скоріше не враховував (не враховую), ніж враховував (враховую)</answer>
+            <answer>повністю не враховував (не враховую)</answer>
+            <answer>важко сказати</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>5)	ефективно спілкуватися </b>
+            </text>
+            <answer>повністю враховував (враховую)</answer>
+            <answer>частково враховував (враховую)</answer>
+            <answer>скоріше не враховував (не враховую), ніж враховував (враховую)</answer>
+            <answer>повністю не враховував (не враховую)</answer>
+            <answer>важко сказати</answer>
+        </question>
+    </stickytext>
+    <question type="select">
+        <text>17. Якщо порівняти Ваш професійний план з професійними планами інших людей, то що про нього можна сказати?</text>
+        <answer>він був (є) кращим, ніж у більшості людей</answer>
+        <answer>він був (є) таким, як і в інших людей</answer>
+        <answer>він був (є) гіршим, ніж у більшості людей</answer>
+        <answer>важко відповісти</answer>
+		<answer>у мене немає професійного плану</answer>
+    </question>
+    <question type="select">
+        <text>18. В Україні  2011 р. було прийнято нормативно-правовий документ «Національна рамка кваліфікацій». Чи чули ви про це?</text>
+        <answer>так</answer>
+        <answer>ні</answer>
+        <answer>важко сказати</answer>
+    </question>
+	<question type="select">
+        <text>19. Чи знаєте Ви, про що йдеться в документі «Національна рамка кваліфікацій»?</text>
+        <answer>так</answer>
+        <answer>ні</answer>
+        <answer>важко сказати</answer>
+    </question>
+    <question type="multiselect" max="2">
+        <text>20. Як ви думаєте, це було зроблено (оберіть не більше двох варіантів відповіді):
+        </text>
+        <answer>для надання преваг роботодавцям</answer>
+        <answer>для надання преваг найманим працівникам</answer>
+        <answer>для надання преваг системі освіти</answer>
+        <answer>для забезпечення інтересів суспільства в рамках професійної сфери</answer>
+        <answer>для приведення у відповідність  професійної сфери до ринкових умов</answer>
+        <answer>інше
+            <input placeholder="напишіть, що саме"/>
+        </answer>
+        <answer>важко сказати</answer>
+    </question>
+	<stickytext>
+        <text>21. Оцініть від 1 до 9,  наскільки це нововведення дозволить простій людині (де 1 – не дозволить, 9 – дозволить в повій мірі):</text>
+        <question type="select">
+            <text>
+                <b>отримати можливість навчання протягом всього життя для підвищення вартості себе, як робочої сили</b>
+            </text>
+            <answer>1</answer>
+            <answer>2</answer>
+            <answer>3</answer>
+            <answer>4</answer>
+			<answer>5</answer>
+			<answer>6</answer>
+		    <answer>7</answer>
+			<answer>8</answer>
+			<answer>9</answer>
+            <answer>важко сказати</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>бути незалежними від свавілля роботодавців та викладачів в оцінці рівня кваліфікації</b>
+            </text>
+            <answer>1</answer>
+            <answer>2</answer>
+            <answer>3</answer>
+            <answer>4</answer>
+			<answer>5</answer>
+			<answer>6</answer>
+		    <answer>7</answer>
+			<answer>8</answer>
+			<answer>9</answer>
+            <answer>важко сказати</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>ефективне визнання результатів самостійного навчання</b>
+            </text>
+            <answer>1</answer>
+            <answer>2</answer>
+            <answer>3</answer>
+            <answer>4</answer>
+			<answer>5</answer>
+			<answer>6</answer>
+		    <answer>7</answer>
+			<answer>8</answer>
+			<answer>9</answer>
+            <answer>важко сказати</answer>
+        </question>
+	</stickytext>
+    <question type="select">
+        <text>22. Як ви думаєте, скільки рівнів компетенції передбачено Ннаціональною рамкою кваліфікації? (оберіть один варіант відповіді)</text>
+        <answer>3</answer>
+        <answer>9</answer>
+        <answer>10</answer>
+		<answer>8</answer>
+        <answer>важко відповісти</answer>
+	</question>
+	<stickytext>
+        <text>23. З яким із наведених альтернативних суджень Ви найбільше згодні? (оберіть одне твердження):</text>
+		<question type="select">
+			<text></text>
+			<answer>Компетентність  —  це фахові знання, уміння </answer>
+			<answer>Компетентність —  це бажання і здатність застосувати знання уміння на практиці</answer>
+		</question>
+		<question type="select">
+            <text></text>
+			<answer>Рівень відповідальності впливає на визначення рівня компетентності</answer>
+            <answer>Рівень відповідальності не впливає на визначення рівня компетентності</answer>
+        </question>
+		<question type="select">
+            <text></text>
+			<answer>Вищий рівень компетентності має людина, здатна автономно виконувати завдання і визначати цілі</answer>
+            <answer>Вищий рівень компетентності матиме людина, здатна точно і вчасно  виконати поставлене завдання під керівництвом </answer>
+        </question>
+		<question type="select">
+            <text></text>
+			<answer>Уміння спілкуватися з іншими не важливе для встановлення рівня компетентності  </answer>
+            <answer>Здатність спілкуватися з іншими впливає на визначення рівня компетентності</answer>
+        </question>
+	</stickytext>
+    <stickytext>
+        <text>
+            <p>24.	Якому мінімальному рівню кваліфікації відповідає, на Вашу думку, описана нижче здатність людини (оберіть цифру від 0 до 9, найнижчому рівню кваліфікації відповідає цифра 0, а найвищому – цифра 9):</p>
+        </text>
+        <question type="scale" from="0" to="9">
+            <text>
+                <b>визначати та розв’язувати соціально значущі системні проблеми </b>
+            </text>
+        </question>
+		<question type="scale" from="0" to="9">
+            <text>
+                <b>відповідати за навчання інших</b>
+            </text>
+        </question>
+				<question type="scale" from="0" to="9">
+            <text>
+                <b>діяти в нестандартних ситуаціях</b>
+            </text>
+        </question>
+				<question type="scale" from="0" to="9">
+            <text>
+                <b>діяти в умовах недостатньої інформації та суперечливих вимог</b>
+            </text>
+        </question>
+				<question type="scale" from="0" to="9">
+            <text>
+                <b>ефективно працювати в команді</b>
+            </text>
+        </question>
+				<question type="scale" from="0" to="9">
+            <text>
+                <b>адекватно діяти у відомих простих ситуаціях під безпосереднім контролем</b>
+            </text>
+        </question>
+				<question type="scale" from="0" to="9">
+            <text>
+                <b>оцінити власне виконання завдання за встановленими критеріями</b>
+            </text>
+        </question>
+				<question type="scale" from="0" to="9">
+            <text>
+                <b>реагувати на прості письмові та усні повідомлення</b>
+            </text>
+        </question>
+				<question type="scale" from="0" to="9">
+            <text>
+                <b>розв’язувати складні завдання в невизначених умовах</b>
+            </text>
+        </question>
+		<question type="scale" from="0" to="9">
+            <text>
+                <b>самостійно планувати власну роботу в змінюваних ситуаціях</b>
+            </text>
+		</question>
+    </stickytext>
+    <question type="multiselect">
+        <text>25.	Які критерії, на Вашу думку, використовуватимуться для встановлення рівня кваліфікації відповідно до нової національної рамки кваліфікацій (відмітьте все потрібне):
+        </text>
+		<answer>взаємодія в колективі для виконання завдань </answer>
+		<answer>виконання типових завдань у різних ситуаціях </answer>
+		<answer>відповідальність за прийняття рішень у непередбачуваних умовах </answer>
+		<answer>відповідальність за результати діяльності </answer>
+		<answer>відповідальність за розвиток інших </answer>
+		<answer> (критичність) глибоке переосмислення наявного знання </answer>
+		<answer>здатність до подальшого навчання </answer>
+		<answer>здійснення наставництва, передавання досвіду </answer>
+		<answer>зрозуміле і недвозначне донесення власних висновків </answer>
+		<answer>лідерство, вільне компетентне спілкування в діалоговому режимі </answer>
+		<answer>оцінювання результатів виконання завдань відповідно до критеріїв </answer>
+		<answer>планування, розподіл ресурсів, аналіз, контроль та оцінювання власної роботи </answer>
+		<answer> (самостійне) покращення результатів власної діяльності </answer>
+		<answer>розв’язання складних непередбачуваних задач </answer>
+		<answer>сприйняття критики, порад і вказівок </answer>
+        <answer>інше
+            <input placeholder="напишіть, що саме"/>
+        </answer>
+        <answer>важко відповісти</answer>
+    </question>
+    <question type="multiselect">
+        <text>26.	Які інституції будуть визначати рівень кваліфікації конкретної людини 
+        </text>
+		<answer>Роботодавець/керівник</answer>
+		<answer>Система освіти</answer>
+		<answer>Незалежний центр оцінки професійних компетенцій </answer>
+		<answer>Фахівці служби занятості</answer>
+		<answer>Територіальна громада</answer>
+        <answer>Інше
+            <input placeholder="напишіть, що саме"/>
+        </answer>
+		<answer>Важко відповісти</answer>
+    </question>
+	<question type="select">
+        <text>27. Чи можете Ви сказати про себе, що відповідали на попередні запитання з однієї із перелічених нижче позицій? (Виберіть, будь  ласка, один найважливіший для Вас варіант відповіді)</text>
+        <answer>як людина, котра саме зараз обирає професію, завершуючи навчання в школі </answer>
+		<answer>як людина, котра уявила себе експертом ринку праці </answer>
+		<answer>як людина, котра уявила себе фахівцем з обраної для себе професії </answer>
+		<answer>як людина, котра просто бере участь в опитуванні </answer>
+		<answer>як людина, котра старанно виконує поставлені завдання </answer>
+		<answer>як людина, що не дуже зацікавлена в точності результатів </answer>
+		<answer>важко відповісти </answer>
+	</question>
+	<stickytext>
+        <text>28. Як часто ви обговорюєте з близькими людьми свої (дайте відповідь обравши висловлювання, яке найбільш точно відповідає дійсності): </text>
+        <question type="select">
+            <text>
+                <b>почуття</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>стосунки</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>знання</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>досвід </b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		        <question type="select">
+            <text>
+                <b>питання вибору професії</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+	</stickytext>
+	<stickytext>
+        <text>29. Чи трапляється, що у роздумах або розмовах Ви відмічаєте нове в:</text>
+        <question type="select">
+            <text>
+                <b>почуттях</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+        <question type="select">
+            <text>
+                <b>стосунках</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		<question type="select">
+            <text>
+                <b>знаннях</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+		<question type="select">
+            <text>
+                <b>досвіді</b>
+            </text>
+			<answer>ніколи</answer>
+            <answer>рідко</answer>
+            <answer>іноді</answer>
+            <answer>часто</answer>
+            <answer>дуже часто</answer>
+        </question>
+	</stickytext>
+</questionary>

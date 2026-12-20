@@ -1,0 +1,2453 @@
+<questionary lang="ukr">
+  <question type="context">
+    <text>
+      <p>
+        <center>Шановний друже!</center>
+      </p>
+      <p>Пропонуємо взяти участь у дослідженні особливостей інформаційної поведінки молоді в сучасних умовах життя України.</p>
+      <p>Просимо відповісти на різні питання про ваші звичні дії і відчуття, не особливо задумуючись, із запропонованих варіантів відповіді оберіть перше, що приходить в голову, і натисніть на потрібне.</p>
+      <p>Анкета анонімна, зібрані дані буде використано лише в узагальненому вигляді.</p>
+      <p>Наперед вдячні Вам за допомогу.</p>
+    </text>
+  </question>
+  <question type="context">
+    <text>Повідомте, будь ласка, деякі дані про себе</text>
+  </question>
+  <question type="number">
+    <text>Вік</text>
+    <input placeholder="років"/>
+  </question>
+  <question type="select">
+    <text>Стать</text>
+    <answer>чол.</answer>
+    <answer>жін.</answer>
+  </question>
+  <question type="select">
+    <text>Національність</text>
+    <answer>українець</answer>
+    <answer>росіянин</answer>
+    <answer>інша
+      <input placeholder="напишіть"/>
+    </answer>
+  </question>
+  <question type="text">
+    <text>Будь ласка, назвіть професію, якою Ви хотіли б оволодіти, де б хотіли працювати або чим хотіли б займатися. Наприклад, "апаратник виробництва хімічних реактивів на N-ському заводі". Якщо Ви орієнтуєтеся на кілька професій, напишіть ту з них, що
+      вважаєте найбільш престижною:
+    </text>
+    <input/>
+  </question>
+  <question type="select">
+    <text>Місце проживання</text>
+    <answer>Київ</answer>
+    <answer>обласний центр</answer>
+    <answer>інше місто
+      <input placeholder="напишіть"/>,
+      <input placeholder="область"/>
+    </answer>
+    <answer>селище міського типу</answer>
+    <answer>село</answer>
+  </question>
+  <question type="number">
+    <text>Клас</text>
+    <input placeholder="клас"/>
+  </question>
+  <question type="multiselect" max="18">
+    <text>
+      1.
+      <b>Як Ви проводите зазвичай вільний час?</b>
+      (Зазначте всі варіанти відповідей, що стосуються Вас)
+    </text>
+    <answer>дивлюся телепередачі чи відеозаписи</answer>
+    <answer>займаюся спортом</answer>
+    <answer>граю в комп’ютерні ігри</answer>
+    <answer>користуюся інтернетом</answer>
+    <answer>читаю художні твори</answer>
+    <answer>читаю газети, журнали</answer>
+    <answer>слухаю музику</answer>
+    <answer>майструю, займаюся рукоділлям, творчістю</answer>
+    <answer>відпочиваю в сімейному колі</answer>
+    <answer>відвідую друзів, приймаю гостей</answer>
+    <answer>займаюся домашніми справами</answer>
+    <answer>ходжу в кіно</answer>
+    <answer>беру участь в громадській роботі</answer>
+    <answer>займаюся волонтерством (допомагаю інвалідам, хворим, одиноким)</answer>
+    <answer>займаюся в ансамблях (хорах, гуртках тощо)</answer>
+    <answer>відпочиваю на природі</answer>
+    <answer>вільного часу у мене практично не залишається</answer>
+    <answer>інше
+      <input placeholder="напишіть, що саме"/>
+    </answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>
+        2.
+        <b>Користуючись Інтернетом, як часто Ви використовуєте такі пристрої?
+        </b>
+      </p>
+      <p>Оцінювати потрібно за 5-бальною шкалою:<b>5 балів – це найвища частота використання, кілька разів кожного дня, 4 бали - щоденно або майже щодня, 3 - принаймні щотижня, 2 - нечасто, 1 бал – ніколи не використовую, 0 - не знаю</b>.
+      </p>
+    </text>
+  </question>
+  <stickytext>
+    <text>
+      <p>2.
+        <b>Користуючись Інтернетом, як часто Ви використовуєте такі пристрої?</b>
+      </p>
+      <p>5 балів – кілька разів кожного дня, 4 бали - щоденно або майже щодня, 3 - принаймні щотижня, 2 - нечасто, 1 бал – ніколи не використовую, 0 - не знаю</p>
+    </text>
+    <question type="scale" from="0" to="5">
+      <text>
+        <b>Настільний комп'ютер</b>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <b>Ноутбук</b>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <b>Мобільний телефон, який не є смартфоном</b>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <b>Смартфон</b>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <b>Планшет</b>
+      </text>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>
+      <p>3.
+        <b>Як часто Ви користуєтеся?</b>
+      </p>
+      <p>5 балів – кілька разів кожного дня, 4 бали - щоденно або майже щодня, 3 - принаймні щотижня, 2 - нечасто, 1 бал – ніколи не використовую, 0 - не знаю</p>
+    </text>
+    <question type="scale" from="0" to="5">
+      <text>
+        <b>Електронною книгою</b>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <b>Телевізором</b>
+      </text>
+    </question>
+  </stickytext>
+  <question type="number">
+    <text>4.
+      <b>Назвіть кількість пристроїв, з яких Ви користуєтесь Інтернетом.</b>
+      Напишіть число</text>
+    <input placeholder="пристроїв"/>
+  </question>
+  <stickytext>
+    <text>
+      <p>5.
+        <b>Які з цих пристроїв є лише у Вашому персональному використанні і не використовуються іншими?</b>
+      </p>
+    </text>
+    <question type="select">
+      <text>
+        <b>Настільний комп'ютер</b>
+      </text>
+      <answer>так, є у персональному використанні</answer>
+      <answer>ні, тільки в спільному користуванні</answer>
+      <answer>ні, взагалі не має</answer>
+      <answer>важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Ноутбук</b>
+      </text>
+      <answer>так, є у персональному використанні</answer>
+      <answer>ні, тільки в спільному користуванні</answer>
+      <answer>ні, взагалі не має</answer>
+      <answer>важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Мобільний телефон, який не є смартфоном</b>
+      </text>
+      <answer>так, є у персональному використанні</answer>
+      <answer>ні, тільки в спільному користуванні</answer>
+      <answer>ні, взагалі не має</answer>
+      <answer>важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Смартфон</b>
+      </text>
+      <answer>так, є у персональному використанні</answer>
+      <answer>ні, тільки в спільному користуванні</answer>
+      <answer>ні, взагалі не має</answer>
+      <answer>важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Планшет</b>
+      </text>
+      <answer>так, є у персональному використанні</answer>
+      <answer>ні, тільки в спільному користуванні</answer>
+      <answer>ні, взагалі не має</answer>
+      <answer>важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Електронна книга</b>
+      </text>
+      <answer>так, є у персональному використанні</answer>
+      <answer>ні, тільки в спільному користуванні</answer>
+      <answer>ні, взагалі не має</answer>
+      <answer>важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Телевізор</b>
+      </text>
+      <answer>так, є у персональному використанні</answer>
+      <answer>ні, тільки в спільному користуванні</answer>
+      <answer>ні, взагалі не має</answer>
+      <answer>важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Інші пристрої, які є в персональному використанні</b>
+        <input placeholder="напишіть, що саме"/>
+      </text>
+    </question>
+  </stickytext>
+  <question type="number">
+    <text>6.
+      <b>Скільки вам було років, коли Ви почали користуватися ІНТЕРНЕТОМ?</b>
+    </text>
+    <input placeholder="років"/>
+  </question>
+  <question type="number">
+    <text>7.
+      <b>Скільки вам було років, коли Ви почали користуватися СМАРТФОНОМ?</b>
+    </text>
+    <input placeholder="років"/>
+  </question>
+  <question type="multiselect" max="2">
+    <text>8.
+      <b>Ви можете підключитися до Інтернету зі свого смартфона / мобільного телефона, і якщо так, то яким чином?</b>
+      (позначте всі потрібні варіанти)
+    </text>
+    <answer>Я користуюся безкоштовним Wi-Fi (вдома або в школі, у кафе тощо)</answer>
+    <answer>Я використовую мобільний інтернет</answer>
+    <answer>Ні, мій телефон не підключається до Інтернету</answer>
+    <answer>Не знаю</answer>
+    <answer>У мене немає смартфона / мобільного телефона</answer>
+  </question>
+  <question type="select">
+    <text>9.
+      <b>Чи є у Вашій школі Wi-Fi, і якщо так, то чи дозволяється Вам користуватися ним?</b>
+    </text>
+    <answer>Ні, у моїй школі немає Wi-Fi доступу</answer>
+    <answer>Так, Wi-Fi є, але школярам не можна його використовувати</answer>
+    <answer>Так, Wi-Fi є, школярам його використовувати не можна, але ми знаємо пароль</answer>
+    <answer>Так, Wi-Fi є, і школярам дозволено використовувати його, але з деякими обмеженнями (наприклад, не всі веб-сайти / онлайн-дії доступні)</answer>
+    <answer>Так, Wi-Fi є, і школярам дозволяється користуватися ним без обмежень</answer>
+    <answer>Не знаю</answer>
+  </question>
+  <question type="select">
+    <text>10.
+      <b>Чи дозволяється школярам користуватися своїми смартфонами?</b>
+    </text>
+    <answer>Ні, в моїй школі учням не дозволяється користуватися смартфонами</answer>
+    <answer>Так, учням дозволяється користуватися смартфоном, але є обмеження (наприклад, лише за наявності дозволу, лише під час перерви, уроку тощо)</answer>
+    <answer>Так, учням дозволяється користуватися смартфоном, і спеціальних обмежень немає</answer>
+    <answer>Не знаю</answer>
+  </question>
+  <question type="select">
+    <text>11.
+      <b>Скільки часу ви проводите в Інтернеті в звичайний шкільний день?</b>
+    </text>
+    <answer>Мало (лише кілька хвилин) або взагалі не провожу</answer>
+    <answer>Близько півгодини</answer>
+    <answer>Близько години</answer>
+    <answer>Близько двох годин</answer>
+    <answer>Близько трьох годин</answer>
+    <answer>Близько чотирьох годин</answer>
+    <answer>Близько п'яти годин</answer>
+    <answer>Близько шести годин</answer>
+    <answer>Близько семи годин або й більше</answer>
+    <answer>Не знаю</answer>
+  </question>
+  <question type="select">
+    <text>11(а).
+      <b>Скільки часу ви проводите в Інтернеті у ВИХІДНИЙ день?</b>
+    </text>
+    <answer>Мало (лише кілька хвилин) або взагалі не провожу</answer>
+    <answer>Близько півгодини</answer>
+    <answer>Близько години</answer>
+    <answer>Близько двох годин</answer>
+    <answer>Близько трьох годин</answer>
+    <answer>Близько чотирьох годин</answer>
+    <answer>Близько п'яти годин</answer>
+    <answer>Близько шести годин</answer>
+    <answer>Близько семи годин або й більше</answer>
+    <answer>Не знаю</answer>
+  </question>
+  <stickytext>
+    <text>
+      <p>12.
+        <b>Як часто ви розмовляєте по мобільному телефону/смартфону з такими людьми:</b>
+      </p>
+    </text>
+    <question type="select">
+      <text>
+        <b>Ваші батьки</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Брат(и) чи сестра(и)</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Друзі</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Родичі</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Люди, з якими познайомились через інтернет, але раніше не знали</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Вчителі</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Інші</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>
+      <p>13.
+        <b>Як часто ви надсилаєте повідомлення у мессенджерах:</b>
+      </p>
+    </text>
+    <question type="select">
+      <text>
+        <b>Вашим батькам</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Брату(ам) чи сестрі(ам)</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Друзям</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Родичам</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Людям, з якими познайомились через інтернет, але раніше не знали</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Вчителям</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Іншим</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>
+      <p>14.
+        <b>Як часто ви надсилаєте електронні листи:</b>
+      </p>
+    </text>
+    <question type="select">
+      <text>
+        <b>Вашим батькам</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Брату(ам) чи сестрі(ам)</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Друзям</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Родичам</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Людям, з якими познайомились через інтернет, але раніше не знали</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Вчителям</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>Іншим</b>
+      </text>
+      <answer>Кілька разів кожного дня;</answer>
+      <answer>Щоденно або майже щодня</answer>
+      <answer>Принаймні щотижня</answer>
+      <answer>Нечасто</answer>
+      <answer>Ніколи</answer>
+      <answer>Близько чотирьох годин</answer>
+      <answer>Не знаю</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>
+      <p>15.
+        <b>Які з цих речей ви умієте робити в інтернеті?</b>
+      </p>
+    </text>
+    <question type="select">
+      <text>
+        <b>1) Порівняти інформацію з різних сайтів, щоб вирішити, чи є вона правдивою</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>2) Змінити налаштування браузера</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>3) Додати сайт у закладки</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>4) Заблокувати небажану рекламу або спам</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>5) Видалити історію відвідування сайтів</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>6) Змінити налаштування конфіденційності в профілі соціальної мережі</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>7) Я знаю, як використовувати кнопку "надіслати скаргу" (за допомогою якої ви, наприклад, можете повідомити про використання вашого зображення без дозволу)
+        </b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>8) Блокувати повідомлення від того, з ким не хочете розмовляти</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>9) Блокування спливаючих вікон (непрохані вікна, які з'являються під час пошуку інформації в інтернеті)</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>10) Знайти інформацію про те, як безпечно користуватися інтернетом</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>11)Опублікувати коментар до блогу, на сайті або форумі</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>12) Завантажити відео чи музику в соціальні мережі</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>13) Створити блог</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>14) Придбати в Інтернет-магазині потрібну програму і встановити її</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>15) Продати щось за допомогою Інтернету</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>
+      <p>16.
+        <b>Які з цих речей ви умієте робити за допомогою смартфона чи планшета?</b>
+      </p>
+    </text>
+    <question type="select">
+      <text>
+        <b>1) Завантаження додатків</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>2) Деактивація функції, що показує ваше географічне положення (на Facebook, Google Maps тощо)</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>3)Підключення до нової Wi-Fi мережі</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>4) Блокування сповіщень від різних додатків</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>5) Блокування спливаючих вікон, що містять рекламу</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>6) Захист смартфона за допомогою PIN-коду чи екранного блокування</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>7) Оновлення статусу в соціальній мережі, якою ви найчастіше користуєтесь</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>8) Пошук інформації про те, як безпечно користуватись смартфонами</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>9) Порівняти різні додатки зі схожими функціями, щоб вибрати найкращий</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>10) Зробити знімок або коротке відео зі смартфона та завантажити його в соціальну мережу</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>11) Порівняти в різних Інтернет-магазинах потрібні товари і вибрати найкращий</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>12) Допомогти дорослим зробити інтернет-платіж чи провести банківську операцію</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>13) Виграти в Інтернеті гроші або цінні подарунки</b>
+      </text>
+      <answer>Вмію</answer>
+      <answer>Не вмію</answer>
+      <answer>Важко визначитись</answer>
+    </question>
+  </stickytext>
+  <question type="select">
+    <text>17.
+      <b>Чи доводилося вам зазнати втрат від шахрайства в Інтернеті?</b>
+    </text>
+    <answer>Ні, не доводилося</answer>
+    <answer>Так, доводилося</answer>
+    <answer>Важко визначитись</answer>
+  </question>
+  <question type="select">
+    <text>17(а).
+      <b>Якщо ви зазнавали грошових втрат від шахрайства в Інтернеті (наприклад, в Інтернет-магазинах), то на яку суму?</b>
+    </text>
+    <answer>Не доводилося зазнавати грошових втрат</answer>
+    <answer>Не більше 50 гривень</answer>
+    <answer>50 і більше, але до 100 гривень</answer>
+    <answer>100 і більше, але до 500 гривень</answer>
+    <answer>500 і більше, але менше 1000 гривень</answer>
+    <answer>1000 і більше, але менше 2000 гривень</answer>
+    <answer>2000 гривень і більше</answer>
+    <answer>Важко відповісти</answer>
+  </question>
+  <question type="select">
+    <text>17(б).
+      <b>Якщо ви знаєте про ваших однолітків, що вони зазнавали грошових втрат від шахрайства в Інтернеті, то на яку суму?</b>
+    </text>
+    <answer>Не чув про такі випадки</answer>
+    <answer>50 і більше, але до 100 гривень</answer>
+    <answer>100 і більше, але до 500 гривень</answer>
+    <answer>500 і більше, але менше 1000 гривень</answer>
+    <answer>1000 і більше, але менше 2000 гривень</answer>
+    <answer>2000 гривень і більше</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Важко відповісти</answer>
+  </question>
+  <stickytext>
+    <text>
+      <p>18.
+        <b>Кілька запитань про вас як телеглядача</b>
+      </p>
+    </text>
+    <question type="select">
+      <text>1)
+        <b>Як часто Ви дивитеся телепередачі?</b>
+      </text>
+      <answer>Щодня</answer>
+      <answer>Кілька разів на тиждень</answer>
+      <answer>Не більше одного разу на тиждень</answer>
+      <answer>Менше, ніж раз на тиждень</answer>
+      <answer>Не дивлюся зовсім</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="number">
+      <text>2)
+        <b>Скільки часу в будній день Ви витрачаєте на перегляд телепередач?</b>
+      </text>
+      <input placeholder="годин"/>
+      <input placeholder="хвилин"/>
+    </question>
+    <question type="number">
+      <text>3)
+        <b>Скільки часу у вихідний день Ви витрачаєте на перегляд телепередач?</b>
+      </text>
+      <input placeholder="годин"/>
+      <input placeholder="хвилин"/>
+    </question>
+    <question type="select">
+      <text>4)
+        <b>Як часто Ви дивитеся новини по телебаченню?</b>
+      </text>
+      <answer>Часто</answer>
+      <answer>Не часто</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>5)
+        <b>Наскільки часто Ви дивитеся новини по телебаченню?</b>
+      </text>
+      <answer>Щодня</answer>
+      <answer>Кілька разів на тиждень</answer>
+      <answer>Не більше одного разу на тиждень</answer>
+      <answer>Менше, ніж раз на тиждень</answer>
+      <answer>Не дивлюся теленовини зовсім, отримую з інших джерел (наприклад, з Інтернету)</answer>
+      <answer>Взагалі не цікавлюся новинами</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+  </stickytext>
+  <question type="select">
+    <text>19.
+      <b>Чи вивчали Ви медіаосвіту, наприклад, якийсь медіаосвітній курс?</b>
+    </text>
+    <answer>Ні, ще не вивчав</answer>
+    <answer>Так, вивчав окремий курс (напишіть, який саме)
+      <input placeholder="курс"/>
+    </answer>
+    <answer>Медіаосвітній курс не вивчав, але окремі уроки медіаграмотності були (напишіть, на яких саме предметах)
+      <input placeholder="предмет1"/>
+      <input placeholder="предмет2"/>
+      <input placeholder="предмет3"/>
+    </answer>
+    <answer>Були лише позакласні медіаосвітні заходи (виховні години тощо)</answer>
+    <answer>Не знаю, що таке медіаосвіта і медіаграмотність</answer>
+    <answer>Важко відповісти</answer>
+  </question>
+  <question type="context">
+    <text>Якщо Ви втомилися, перепочиньте, зробіть вправи для очей, або посидьте якийсь час із заплющеними очима. Коли будете готові, продовжуйте.</text>
+  </question>
+  <question type="context">
+    <text>Нижче наводяться твердження про різні аспекти користування засобами масової інформації, як традиційними медіа, так і Інтернетом</text>
+    <text>У кожному оберіть одну відповідь, яка найбільше відповідає Вашій думці.</text>
+  </question>
+  <stickytext>
+    <text>20.
+      <b>Чи згодні Ви з наведеними нижче судженнями?</b>
+    </text>
+    <question type="select">
+      <text>
+        1)
+        <b>Я часто помічаю логічні неузгодженості між змістом суспільно-політичних телепередач і життєвими реаліями</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        2)
+        <b>Зазвичай мені вдається помічати фальш у повідомленнях засобів масової інформації</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        3)
+        <b>Я продивляюся кілька передач різних телеканалів, щоб зіставити різні тлумачення подій</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        4)
+        <b>Після перегляду телепередач звертаюся до інших джерел за ширшими повідомленнями та коментарями</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        5)
+        <b>Коли працює телевізор, для мене нічого іншого не існує</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        6)
+        <b>Я забуваю власні труднощі і проблеми, влаштувавшись перед телевізором</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        7)
+        <b>У шашій сім’ї є правила перегляду телепередач</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        8)
+        <b>Коли я захожу в Інтернет, для мене решта перестає існувати</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        9)
+        <b>Я забуваю власні труднощі і проблеми, коли перебуваю в Інтернеті</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        10)
+        <b>У нашій сім’ї є правила користування Інтернетом</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        11)
+        <b>У мене виникала думка, що мені слід зменшити час перегляду телепередач</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        12)
+        <b>У мене виникала думка, що мені слід зменшити час перебування в Інтернеті</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        13)
+        <b>Мене дратують обставини, які перешкоджають продовженню гри на комп’ютері</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>21.
+      <b>Чи згодні Ви з наведеними нижче судженнями про слухання музичних творів і пісень?</b>
+    </text>
+    <question type="select">
+      <text>
+        1)
+        <b>Прослуховуючи музику в медіа звертаю увагу насамперед на ритм</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        2)
+        <b>Прослуховуючи музику в медіа звертаю увагу насамперед на її мелодійність</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        3)
+        <b>Прослуховуючи пісні в медіа звертаю увагу насамперед на слова та зміст пісні</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        4)
+        <b>Слухаючи музику або пісні звертаю увагу насамперед на себе, свій стан і бажання</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        5)
+        <b>Музика впливає на моє самопочуття</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        6)
+        <b>Музика впливає на мій настрій</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        7)
+        <b>Музика впливає на мою творчість</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        8)
+        <b>Музика впливає на мою працездатність</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>21.
+      <b>Чи згодні Ви з наведеними нижче судженнями про Ваше ставлення до інформації?</b>
+    </text>
+    <question type="select">
+      <text>
+        1)
+        <b>У невизначених ситуаціях, коли я не отримую повноцінної інформації з медіа, я зазвичай вірю, що все буде добре</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        2)
+        <b>Мене не може вивести з себе жодна інформація з медіа</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        3)
+        <b>Від майбутнього я не чекаю нічого хорошого, коли знайомлюся з новинами</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        4)
+        <b>Я завжди шукаю позитив у інформації з медіа</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        5)
+        <b>Я відкидаю свої оптимістичні плани на майбутнє через інформацію з медіа</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        6)
+        <b>Спілкування з друзями в Інтернеті надає мені задоволення</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        7)
+        <b>Для мене важливо завжди бути в курсі новин</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        8)
+        <b>Спостерігаючи за новинами, я мало вірю в те, що майбутнє буде хорошим</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        9)
+        <b>Я обираю для читання хороші новини, щоб отримати приємні відчуття, віру у майбутнє</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        10)
+        <b>Мене важко засмутити інформацією з медіа</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        11)
+        <b>Я вірю в те, що все, що відбувається, – приведе до хорошого</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        12)
+        <b>Я вважаю, що все погано, і все, що я читаю і бачу в медіа, це підтверджує</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        13)
+        <b>Коли інформація, яку я отримую з медіа, викликає біль, сум чи гнів і образу, я намагаюся її поширити, щоб якомога більше людей про це дізналися</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        14)<b>Коли інформація, яку я отримую з медіа, викликає радість, подив, інші приємні відчуття, я намагаюся її поширити, щоб якомога більше людей про це дізналися</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>23.
+      <b>Чи згодні Ви з наведеними нижче судженнями про Ваше ставлення до новинних медіа, якими Ви користуєтеся?</b>
+    </text>
+    <question type="select">
+      <text>
+        1)
+        <b>Я довіряю новинним медіа</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        2)
+        <b>Я вважаю новинні медіа чесними</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        3)
+        <b>Я вважаю новинні медіа точними</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        4)
+        <b>Я стежу за новинними медіа</b>
+      </text>
+      <answer>цілком згоден</answer>
+      <answer>скоріше згоден, ніж не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, ніж згоден</answer>
+      <answer>зовсім не згоден</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>24.
+      <b>Якою є Ваша медіатворчість у Інтернеті, соціальних мережах?</b>
+    </text>
+    <question type="select">
+      <text>
+        1)
+        <b>Я пишу різноманітні історії(вірші,сценарії тощо) і викладаю їх у мережу</b>
+      </text>
+      <answer>так, дуже часто</answer>
+      <answer>так, але не часто</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        2)
+        <b>Я прагну, щоб інші люди прочитали (подивилися) те, що я створюю, та могли дати мені зворотній зв’язок</b>
+      </text>
+      <answer>так, дуже часто</answer>
+      <answer>так, але не часто</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        3)
+        <b>Через медіатворчість я реалізовую себе</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        4)
+        <b>Мені подобається створювати новий медіаконтент та підписувати його своїм ім’ям (ніком)</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        5)
+        <b>Найбільша тяга до творчості в мене з’являється у період серйозних емоційних потрясінь (коли мені дуже добре, або дуже погано)</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        6)
+        <b>Найчастіше у мережі я працюю із зображеннями: викладаю нові фотографії, створюю колажі тощо</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        7)
+        <b>Найцікавішим для мене є створення відео: зйомка чогось нового, створення відео кліпів на якусь актуальну тему чи відеоколажів</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        8)
+        <b>Найцікавішою для мене є робота зі звуками: піснями, музикою, озвучуванням тощо</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        9)
+        <b>Найцікавішою для мене є та діяльність в Інтернеті, що приносить гроші</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        10)
+        <b>Найцікавішою для мене є та діяльність в Інтернеті, що приносить популярність, наприклад, отримує найбільше лайків</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні чим, так</answer>
+      <answer>ні</answer>
+    </question>
+  </stickytext>
+  <question type="context">
+    <text>Якщо Ви втомилися, перепочиньте, зробіть вправи для очей, або посидьте якийсь час із заплющеними очима. Коли будете готові, продовжуйте.</text>
+  </question>
+  <question type="context">
+    <text>Далі твердження і запитання стосуватимуться Вашого ставлення до України в умовах гібридної війни, яка ведеться з використанням медіа.</text>
+    <text>
+      Пам'ятайте, анкета анонімна, ми наперед вдячні за щирі відповіді.</text>
+  </question>
+  <stickytext>
+    <text>25.
+      <b>Оберіть одну відповідь, яка найбільше зараз відповідає Вашій думці</b>
+    </text>
+    <question type="select">
+      <text>
+        1)
+        <b>Я люблю переглядати в медіа те, що має проукраїнський зміст</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        2)
+        <b>Я патріот України</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        3)
+        <b>Коли я дивлюся теленовини, я ще більше відчуваю себе патріотом України</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        4)
+        <b>Коли я спілкуюся в соцмережах, я ще більше відчуваю себе патріотом України</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        5)
+        <b>Я хотів би боротися за Україну із зовнішньою інформаційною агресією</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        6)
+        <b>Я готуюся боротися за Україну із зброєю в руках, коли мені виповниться 18 років</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        7)
+        <b>Я готовий приєднатися до руху опору в умовах зовнішньої загрози, наприклад поширювати газети і листівки</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        8)
+        <b>Я взяв би участь у демонстрації на підтримку України в умовах зовнішньої загрози</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        9)
+        <b>Я відчуваю себе громадянином України</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        10)
+        <b>Коли хвалять українців, мені приємно
+        </b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        11)
+        <b>Український тризуб є для мене важливим символом</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        12)
+        <b>Український прапор є для мене важливим символом</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        13)
+        <b>Маю урочисте та шанобливе ставлення до українського гімну під час його виконання</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        14)
+        <b>Цікавлюся історією України</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        15)
+        <b>Я люблю Україну
+        </b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        16)
+        <b>Коли я бачу прапор України, що майорить в небі, то відчуваю піднесення</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        17)
+        <b>Коли я співаю гімн України, то відчуваю піднесення</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        18)
+        <b>Мені подобається вишиванка</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        19)
+        <b>Я завжди підтримую мою країну</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        20)
+        <b>Я вважаю, що дії України завжди правильні</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        21)
+        <b>Я не критикую Україну, навіть якщо хтось критикує
+        </b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        22)
+        <b>Крим — це Україна</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        23)
+        <b>Треба постійно намагатися змінити Україну на краще</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        24)
+        <b>Це не по-українськи — критикувати Україну</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        25)
+        <b>Я відчуваю себе частиною держави, тому її дії часом мене засмучують</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        26)
+        <b>Треба всім краще працювати, щоб в Україні відбувалися зміни на краще</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        27)
+        <b>Якщо я люблю Україну, то маю помічати проблеми, які є в державі, і сприяти їх розв`язанню</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        28)
+        <b>Я підтримую будь-яку зовнішню політику України, тому що це моя країна</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        29)
+        <b>Моя любов до України вимагає, щоб я розумівся на політиці</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        30)
+        <b>І серед тих, хто проти України, трапляються добрі і розумні люди</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        31)
+        <b>Я не зобов`язаний підтримувати Україну в тих політичних питаннях, про які мало що знаю</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        32)
+        <b>Я критикую Україну, але роблю це з почуття любові до неї</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        33)
+        <b>Я виражаю свою любов до України в добрих справах</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        34)
+        <b>Я критикую Україну, і роблю це з почуття любові до неї</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        35)
+        <b>Я не підтримую деяких політиків України, тому що я піклуюсь про свою країну і хочу покращити її</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        36)
+        <b>Я маю право висловлювати невдоволення діями України, якщо на це є підстави</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        37)
+        <b>Я хочу вчитися тільки в Україні</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        38)
+        <b>Я хочу жити тільки в Україні</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+    <question type="select">
+      <text>
+        39)
+        <b>Я хочу працювати тільки в Україні</b>
+      </text>
+      <answer>повністю згоден</answer>
+      <answer>скоріше згоден, чим не згоден</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше не згоден, чим згоден</answer>
+      <answer>не згоден</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <question type="context">
+      <text>26.
+        <b>Яким є Ваш особистий досвід переживання війни?</b>
+      </text>
+    </question>
+    <question type="select">
+      <text>
+        1)
+        <b>Перебував у зоні бойових дій</b>
+      </text>
+      <answer>1) так</answer>
+      <answer>2) ні</answer>
+      <answer>3) важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        2)
+        <b>Близькі перебували в зоні бойових дій</b>
+      </text>
+      <answer>1) так</answer>
+      <answer>2) ні</answer>
+      <answer>3) важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        3)
+        <b>Близькі зараз перебувають в зоні бойових дій</b>
+      </text>
+      <answer>1) так</answer>
+      <answer>2) ні</answer>
+      <answer>3) важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        4)
+        <b>Перебував на окупованій території</b>
+      </text>
+      <answer>1) так</answer>
+      <answer>2) ні</answer>
+      <answer>3) важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        5)
+        <b>Близькі перебували на окупованій території</b>
+      </text>
+      <answer>1) так</answer>
+      <answer>2) ні</answer>
+      <answer>3) важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        6)
+        <b>Близькі зараз перебувають на окупованій території</b>
+      </text>
+      <answer>1) так</answer>
+      <answer>2) ні</answer>
+      <answer>3) важко відповісти</answer>
+    </question>
+  </stickytext>
+  <question type="select">
+    <text>
+      7)
+      <b>Постраждав фізично або мав загрозу життю</b>
+    </text>
+    <answer>1) так</answer>
+    <answer>2) ні</answer>
+    <answer>3) важко відповісти</answer>
+  </question>
+  <question type="select">
+    <text>
+      8)
+      <b>Близькі загинули або постраждали</b>
+    </text>
+    <answer>1) так</answer>
+    <answer>2) ні</answer>
+    <answer>3) важко відповісти</answer>
+  </question>
+  <question type="select">
+    <text>
+      9)
+      <b>Розказували про досвід війни ті, хто її безпосередньо пережив</b>
+    </text>
+    <answer>1) так</answer>
+    <answer>2) ні</answer>
+    <answer>3) важко відповісти</answer>
+  </question>
+  <question type="select">
+    <text>
+      10)
+      <b>Знаю про війну від моїх друзів і френдів (друзів із соціальних медіа)</b>
+    </text>
+    <answer>1) так</answer>
+    <answer>2) ні</answer>
+    <answer>3) важко відповісти</answer>
+  </question>
+  <question type="select">
+    <text>
+      11)
+      <b>Знаю про війну тільки із медіа, більше ніяк не стикався</b>
+    </text>
+    <answer>1) так</answer>
+    <answer>2) ні</answer>
+    <answer>3) важко відповісти</answer>
+  </question>
+  <question type="context">
+    <text>Якщо Ви втомилися, перепочиньте, зробіть вправи для очей, або посидьте якийсь час із заплющеними очима. Коли будете готові, продовжуйте.</text>
+  </question>
+  <question type="context">
+    <text>Це останній блок опитування про ваше ставлення до різних медіагероїв і ваше самопочуття.
+    </text>
+    <text>
+      27. Останнім часом людство розвиває нові технології: розумні речі, роботехніку, доповнену реальність. Яке ваше ставлення до цього поступу?</text>
+  </question>
+  <stickytext>
+    <question type="context">
+      <text>Дайте відповідь, обравши все потрібне</text>
+    </question>
+    <question type="multiselect" max="9">
+      <text>
+        27(а).
+        <b>Я поставився б до робота добре, якщо б він став моїм:</b>
+      </text>
+      <answer>1) сусідом</answer>
+      <answer>2) однокласником</answer>
+      <answer>3) колегою по спільній справі</answer>
+      <answer>4) другом</answer>
+      <answer>5) членом родини</answer>
+      <answer>6) домашнім улюбленцем</answer>
+      <answer>7) помічником в хатній роботі</answer>
+      <answer>8) додатковим посилювачем моїх м’язів, органів чуття</answer>
+      <answer>9) додатковим мозком (покращував пам’ять, інтелект)</answer>
+      <answer>10) жодна з відповідей не підходить</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>Дайте відповідь, обравши все потрібне</text>
+    <question type="multiselect" max="8">
+      <text>
+        27(б)
+        <b>Я поставлюся до іншої людини добре, якщо вона не може без робота:</b>
+      </text>
+      <answer>1) кінцівки замінено комп’ютерними протезами</answer>
+      <answer>2) пересувається тільки на роботизованій колясці</answer>
+      <answer>3) вся її пам’ять тільки на смартфоні (роботі)</answer>
+      <answer>4) без комп’ютера вона не чує (не бачить)</answer>
+      <answer>5) може мислити тільки за допомогою імплантованого робота</answer>
+      <answer>6) може розмовляти тільки штучним голосом за допомогою робота</answer>
+      <answer>7) її батьки - роботи</answer>
+      <answer>8) в ній нічого не залишилося від людини, вона повністю робот</answer>
+      <answer>9) жодна з відповідей не підходить</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>28.
+      <b>Як Ви ставитеся до спілкування із видуманими медійними персонажами?
+      </b>
+    </text>
+    <text>Оберіть одну відповідь, яка найбільше зараз відповідає Вашій думці</text>
+    <question type="select">
+      <text>
+        1)
+        <b>Я сприймаю свого улюбленого медіагероя як звичайну людину</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні згоден, чим так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        2)
+        <b>Я хочу бути більш схожим на свого улюбленого медігероя</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні згоден, чим так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        3)
+        <b>Час від часу я розмовляю з тією ж інтонацією, або тими ж фразами, що і мій улюблений медіагерой</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні згоден, чим так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        4)
+        <b>Інколи в мене з’являються романтично-еротичні фантазі за участю мого улюбленного медіагероя</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні згоден, чим так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        5)
+        <b>Я придумую і пишу історії про медіагероїв, які мені подобаються (фанфіки)</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні згоден, чим так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        6)
+        <b>Іноді я розмовляю з медіагероєм, даю йому якісь поради, наприклад, як діяти в тій чи іншій ситуації</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні згоден, чим так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        7)
+        <b>Якщо мій улюблений медіагерой рекомендує (рекламує) якийсь продукт, то я хочу обов’язково купити</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні згоден, чим так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        8)
+        <b>Буває так, що я навчаюся, як правильно діяти у різних життєвих ситуаціях, за прикладом дій медіагероїв</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні згоден, чим так</answer>
+      <answer>ні</answer>
+    </question>
+    <question type="select">
+      <text>
+        9)
+        <b>Якщо мені на очі потрапляє продукція з моїм улюбленим медіагероєм (наклейки, плакати, футболки і т.д.), я неодмінно її купую</b>
+      </text>
+      <answer>так</answer>
+      <answer>скоріше так, чим ні</answer>
+      <answer>важко відповісти</answer>
+      <answer>скоріше ні згоден, чим так</answer>
+      <answer>ні</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>29.
+      <b>Як Ви зазвичай почуваєте себе?</b>
+    </text>
+    <text>Оберіть з відповідей одну, яка найбільше відповідає Вашій думці</text>
+    <question type="select">
+      <text>
+        1)
+        <b>Мені легко концентрувати увагу</b>
+      </text>
+      <answer>Так, завжди легко концентруюся</answer>
+      <answer>Так, зазвичай легко, але буває інколи важкувато</answer>
+      <answer>Ні, буває важко сконцентруватися</answer>
+      <answer>Ні, майже завжди мені важко сконцентруватися</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        2)
+        <b>Я песиміст</b>
+      </text>
+      <answer>Так, завжди звертаю увагу на негативний бік</answer>
+      <answer>Так, скоріше песиміст, чим оптиміст</answer>
+      <answer>Ні, скоріше оптиміст, чим песиміст</answer>
+      <answer>Ні, я завжди намагаюся побачити позитивний бік</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        3)
+        <b>Я відчуваю себе винним</b>
+      </text>
+      <answer>Так, майже завжди я в чомусь винний (винна)</answer>
+      <answer>Так, інколи я буваю винний (винна)</answer>
+      <answer>Ні, майже ніколи я не буваю винний (винною)</answer>
+      <answer>Ні, я ніколи ні в чому не винний (не винна)</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        4)
+        <b>Мені сумно</b>
+      </text>
+      <answer>Так, майже завжди я відчуваю сум і пригніченість</answer>
+      <answer>Так, інколи мені буває сумно</answer>
+      <answer>Ні, майже ніколи мені не буває сумно</answer>
+      <answer>Ні, я ніколи не відчуваю суму і пригнічення</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        5)
+        <b>Мені цікаво</b>
+      </text>
+      <answer>Так, майже завжди мені цікаво</answer>
+      <answer>Так, інколи мені буває цікаво</answer>
+      <answer>Ні, майже ніколи мені не буває цікаво</answer>
+      <answer>Ні, я постійно відчуваю, що мене ніщо не цікавить</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        6)
+        <b>Мені важко</b>
+      </text>
+      <answer>Так, я відчуваю важкість у всьому тілі, не хочеться рухатися</answer>
+      <answer>Так, інколи в мене буває відчуття важкості</answer>
+      <answer>Ні, майже ніколи в мене не буває відчуття важкості</answer>
+      <answer>Ні, я ніколи не відчуваю важкості, є відчуття легкості</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        7)
+        <b>Я добре сплю і відпочиваю</b>
+      </text>
+      <answer>Так, майже завжди я добре сплю і найкраще почуваю себе вранці</answer>
+      <answer>Так, я добре сплю, але інколи не висипаюся</answer>
+      <answer>Ні, інколи я погано сплю і майже завжди не висипаюся</answer>
+      <answer>Ні, я погано сплю і ніколи не відчуваю себе добре відпочивши</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        8)
+        <b>Якщо в мене проблеми, я можу звернутися по допомогу до когось з моєї родини</b>
+      </text>
+      <answer>Так, у моєї родини завжди є час для мене, моїх почуттів</answer>
+      <answer>Так, моя сім’я загалом турбується, але часу інколи не вистачає</answer>
+      <answer>Ні, в сім’ї часу на мої проблеми не знаходиться</answer>
+      <answer>Ні, мої проблеми нікого з моєї сім’ї не турбують /або/ не звертаюся, бо може стати ще гірше</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        9)
+        <b>Я приймаю себе таким, який я є (такою, якою я є)</b>
+      </text>
+      <answer>Так, я дуже задоволений /задоволена тим, який /якою я є</answer>
+      <answer>Так, загалом я думаю про себе добре</answer>
+      <answer>Ні, я дуже критично ставлюся до своїх недоліків</answer>
+      <answer>Ні, я дуже не задоволений / не задоволена тим, який / якою я є</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        10)
+        <b>Мої друзі залишаються зі мною, навіть якщо в мене проблеми</b>
+      </text>
+      <answer>Так, я мої друзі завжди дуже турбуються про мене</answer>
+      <answer>Так, я можу звернутися по допомогу до друзів у разі потреби</answer>
+      <answer>Ні, якщо виникають проблеми, не звертаюся по допомогу</answer>
+      <answer>Ні, ніколи не звертаюся (або не маю друзів)</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        11)
+        <b>Мої проблеми можна подолати</b>
+      </text>
+      <answer>Так, мої проблеми долаються досить легко</answer>
+      <answer>Так, мої проблеми численні і важкі, але їх можна здолати</answer>
+      <answer>Ні, моїх проблем так багато і вони такі великі, що сумніваюся, що їх можна здолати</answer>
+      <answer>Ні, відчуваю, що мої проблеми точно не можна подолати</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        12)
+        <b>Я очікую багато хорошого в майбутньому</b>
+      </text>
+      <answer>Так, я маю багато цікавих планів на майбутнє</answer>
+      <answer>Так, загалом я маю надію на майбутнє</answer>
+      <answer>Ні, намагаюся не думати про майбутнє</answer>
+      <answer>Ні, думаю, що в майбутньому буде ще гірше</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        13)
+        <b>Маю бажання боротися за життя</b>
+      </text>
+      <answer>Так, я відчуваю, що за своє життя весь час треба боротися</answer>
+      <answer>Так, інколи за своє життя треба боротися
+      </answer>
+      <answer>Ні, життя таке, що боротися за нього не варто</answer>
+      <answer>Життя прекрасне таким, як є</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>30.
+      <b>Як часто ви обговорюєте з близькими людьми свої:</b>
+      (дайте відповідь обравши варіант, який найбільш точно відповідає дійсності)
+    </text>
+    <question type="select">
+      <text>
+        <b>почуття</b>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>стосунки</b>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>знання</b>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>досвід</b>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>30(а).
+      <b>Чи трапляється, що у роздумах або розмовах ви відмічаєте нове в:</b>(дайте відповідь обравши варіант, який найбільш точно відповідає дійсності)</text>
+    <question type="select">
+      <text>
+        <b>почуттях</b>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>стосунках</b>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>знаннях</b>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select">
+      <text>
+        <b>досвіді</b>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+  </stickytext>
+  <question type="select">
+    <text>
+      <b>Чи можете Ви сказати про себе, що відповідали на запитання з однієї із перелічених нижче позицій?</b>
+      (Виберіть, будь ласка, один найважливіший для Вас варіант відповіді)</text>
+    <answer>як людина, котра прагне завжди бути щирою
+    </answer>
+    <answer>як людина, котра лише на деякі питання не відповіла щиро
+    </answer>
+    <answer>як людина, котра відповідала перше, що приходило в голову
+    </answer>
+    <answer>як людина, котра так втомилася, що інколи просто бездумно тисла на клавіші
+    </answer>
+    <answer>як людина, котра спеціально відповідала навпаки
+    </answer>
+    <answer>як людина, що не зацікавлена в точності результатів
+    </answer>
+    <answer>жодне не підходить
+    </answer>
+    <answer>важко відповісти
+    </answer>
+  </question>
+  <question type="context">
+    <text>Запам'ятайте Ваш код. Після завершення опитування в Україні, Ви зможете за цим кодом отримати Ваші результати у порівнянні з іншими. Щиро дякуємо за відповіді!
+    </text>
+  </question>
+</questionary>

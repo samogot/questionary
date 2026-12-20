@@ -1,0 +1,70 @@
+﻿<questionary lang="ukr">
+
+    <!-- анкета для оцінювання ...
+     Розроблено на ...-->
+	<!--БЛОК 1. Інструкція-->
+	<question type="context">
+		<text>
+						<p>
+			Шановні батьки,  перед початком роботи по з'ясуванню впливу медіа саме на вашу дитину просимо надати деякі відповіді про неї.
+			</p>
+
+</text>
+	</question>
+	<question type="select">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про дитину</p>
+    </text>
+    <answer>Для збереження персональних даних, замість П.І.Б. дитини, напишіть її ідентифікатор 
+      <input placeholder="напишіть число"/>
+    </answer>
+    <answer>2.Вік вашої дитини (скільки років)
+      <input placeholder="напишіть число"/>
+    </answer>
+  </question>
+<question type="select">
+		<text>
+			<p>Стать дитини</p>
+		</text>
+		<answer>чол.</answer>
+		<answer>жін.</answer>
+	</question>
+	<question type="context">
+		<text>
+			<p><b>Інструкція</b></p>
+			<p>
+			Шановні батьки! Інформаційне середовище є частиною світу, в якому живуть сучасні діти. Далі будуть кілька питань, які стосуються інформаційної поведінки вашої дитини та її реакцій на медіаподії.  На запитання  можливі такі  відповіді  "так", "ні", "важко відповісти".
+			</p>
+						<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+<question type="select"><text><p>	1.     Чи є у вашої дитини окремий пристрій (смартфон, планшет), яким дитина самостійно користується без вашого нагляду? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	2.     Чи має дитина окрему кімнату (спальню), в якій може користуватися пристроєм поза вашим наглядом?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	3.     Якщо у вашої родини є телевізор, чи буває, що він працює як фон, коли дитина чимось займається (грається, їсть, займається домашніми справами тощо)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	4.     Чи може буває ваша дитина з вами в кімнаті, коли ви дивитеся телевізор, зокрема новини? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	5.     Чи користуєтеся ви батьківським контролем (технічними можливостями заблокувати певні сайти, щоб зробити їх недоступними для дитини)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	6.     Чи є у вашій родині правила перегляду телебачення/відео в інтернеті? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	7.     Скільки годин в середньому в будній день дитина проводить за екраном для навчання? (впишить число)	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	8.     Скільки годин в середньому за день дитина витрачає на розваги в контакті з екраном (телебачення+ смартфон/інтернет)? (впишить число)	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	9.     Чи скаржилася ваша дитина на те, що побачила на екрані таке, що її налякало або збентежило, що вона не хотіла би бачити? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	10. Сцени насильства? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	11. Еротичні сцени?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	12. Чи розказувала дитина вам про те, що побачене начебто стоїть перед очима, що неможливо забутися чи відволіктися на щось інше?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	13. Чи були у вашої дитини випадки, коли вона сильно засмутилася (плакала) через те, що демонструвалося на екрані?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	14. Чи було таке, що дитина боялася спати після того, що побачила на екрані?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	15. Чи регулюєте ви, що дивиться ваша дитина (підбираєте їй фільми, мультфільми, певні передачі)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	16. Чи користується ваша дитина соціальними мережами(наприклад, ТікТок, Інстаграм інші)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	17.  Чи бували в дитини конфлікти при спілкуванні з однолітками в соціальних мережах або онлайн-іграх?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	18. Чи ділиться з вами дитина своїми думками і емоціями щодо подій, які відбуваються у соцмережах?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	19. Чи бувало, що ваша дитина зазнавала нападів у мережі, залякувань або ставала мішенню для цькування?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	20. Чи бувало, що дитину в соціальних мережах виключали із спілкування (розфрендили, забанили)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	21. Чи дратується (нервує) ваша дитина, коли ви їй кажете відірватися від смартфона і зробити щось інше? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	22. Чи знаєте, чим полюбляє займатися ваша дитина, що переглядати, слухати?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	23. Чи змінилися уподобання і поведінка дитини щодо медіа після травматичних подій війни (протягом останнього часу), наприклад, щось подобалося дивитися, а тепер не приваблює?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+
+	<question type="context">
+		<text>
+<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+</questionary>

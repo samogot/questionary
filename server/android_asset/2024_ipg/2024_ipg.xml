@@ -1,0 +1,78 @@
+﻿<questionary lang="ukr">
+
+    <!-- Опитувальник тривалого горя для дітей (ipg) -->
+
+	<question type="context">
+		<text>
+			<p><b>Інструкція</b></p>
+			<p>
+Будь ласка, позначте відповідь, яка найкраще описує, як часто ви відчували кожну реакцію горя протягом останнього місяця. 
+			</p>
+						<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+
+	</question>
+	<question type="select">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про себе</p>
+    </text>
+    <answer>1.Ваш вік (скільки років)
+      <input placeholder="напишіть число"/>
+    </answer>
+    <answer>2.Ваш клас
+      <input placeholder="напишіть число"/>
+    </answer>
+  </question>
+  <question type="select">
+    <text>3.Стать</text>
+    <answer>чоловіча</answer>
+    <answer>жіноча</answer>
+  </question>
+  <question type="select">
+    <text>4.Місце проживання</text>
+    <answer>Київ</answer>
+    <answer>обласний центр</answer>
+    <answer>інше місто</answer>
+    <answer>селище міського типу</answer>
+    <answer>село</answer>
+  </question>
+	
+<stickytext><text><p><b>Протягом останнього місяця, як часто ви відчували таку  реакцію горя:</b></p></text>
+	<question type="select"><text><p>	Її/його смерть ніби розірвала все на шматки 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мені важко робити повсякденні справи, тому що я дуже багато думаю про нього/неї 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мене бентежать думки про нього/неї 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Від її/його смерті мені дуже важко – я вважаю, що вона несправедлива 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я хотів би бути з ним/нею 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я хочу відвідати місця, які пов'язані з ним/нею 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я злюся на її/його смерть 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я не можу повірити в її/його смерть 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Її/його смерть налякала і дуже засмутила мене 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мені важко довіряти іншим людям після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мені важко любити інших людей після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я дію або відчуваю так, як це робили він/вона 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я не хочу думати про те, що він/вона померли 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я не відчуваю інтересу до речей після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я чую її/його голос, який говорить до мене 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я бачу, ніби він/вона стоїть переді мною 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я відчуваю, ніби мене нічого не хвилює 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мені здається несправедливим, що я все ще живу, а він/вона мертві, я відчуваю провину за це 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я досі відчуваю злість через її/його смерть 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я заздрю людям, які нікого не втратили 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я думаю, що без нього/неї майбутнє не має сенсу 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я відчуваю себе дуже самотньою після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Моє життя може бути хорошим лише коли він/вона поруч 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Таке відчуття, ніби частина мене померла 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Таке відчуття, що її/його смерть все змінила 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я відчуваю себе менш безпечно після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я не контролюю те, що відбувається в моєму житті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я став гірше справлятися (у школі та з друзями) після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я тепер простіше злюся, нервую і лякаюсь 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я погано сплю, відколи він/вона померли	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+</stickytext>
+
+	<question type="context">
+		<text>
+<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+</questionary>

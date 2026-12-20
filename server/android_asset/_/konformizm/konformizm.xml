@@ -1,0 +1,54 @@
+﻿<questionary lang="ukr">
+<question type="context">
+<text><p>
+<b>Зіставте перелік запропонованих далі якостей з ВАШОЇ ОСОБОЮ  ТА ПОВЕДІНКОЮ. Оцініть їх за 9-бальною шкалою.</b>
+</p>
+<p>Натисніть ОК, щоб перейти на наступну сторінку </p>
+</text>
+</question>
+<stickytext>
+<text><p>Оцініть за 9-бальною шкалою: від -4 – зовсім нехарактерно до +4 – найбільш характерно.</p><p><b>Наскільки дана якість, Ви вважаєте, є характерною або є нехарактерною для ВАШОЇ ОСОБИ ТА ПОВЕДІНКИ?</b></p></text>
+<question type="scale" from="-4" to="4"><text><b>Бунтівний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Непересічний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Конформний (від конформізм,  той, хто підлаштовується)</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Традиційний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Старомодний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Вільний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Неконформний (від конформізм, той, хто не підлаштовується)</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Мораліcтичний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Слухняний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Нетрадиційний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Непередбачуваний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Непостійний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Шанобливий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Передбачуваний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Експериментуючий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Інноваційний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Індивідуалістичний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Шанований</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Законослухняний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Поступливий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Добрий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Милосердний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Безжальний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Цинічний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Твердохарактерний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>М'якохарактерний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Прощаючий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Жорсткий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Турботливий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Даючий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Нещадний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Лагідний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Жорстокосе́рдий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Нечутливий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>М’якосердий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Брутальний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Людяний</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Співчутливий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Байдужий</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Різкий</b> </text></question>
+</stickytext>
+</questionary>
+
+

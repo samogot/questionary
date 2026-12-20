@@ -1,0 +1,15 @@
+.apply {
+    margin: 1em 0px;
+}
+
+.ui-btn-inner {
+    white-space: inherit !important;
+}
+
+.ui-controlgroup .ui-checkbox label, .ui-controlgroup .ui-radio label, input.ui-input-text, textarea.ui-input-text {
+    font-size: inherit !important;
+}
+
+.load-key {
+    display: none;
+}

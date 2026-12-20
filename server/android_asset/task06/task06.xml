@@ -1,0 +1,494 @@
+﻿<questionary lang="ukr">
+
+<question type="select" id="try_1_level_1">
+    <text>
+        <p><b>Задача "Найм психолога"</b></p>
+        <p><b>Спроба 1</b></p>
+        <p>Кар’єра Івана в минулому інженера, винахідника, головного інженера сьогодні досягла рівня провідного акціонера і генерального директора виробничо-комерційного підприємства.</p>
+        <p>Зазвичай Іван радиться з дружиною щодо важливих питань свого успішного бізнесу, от і сьогоднішня вечірня розмова завернула на виробничі питання.</p>
+        <p>- І. От все думаю, кого ж з претендентів узяти штатним психологом?</p>
+        <p>- Д. А хто тобі найдужче сподобався?</p>
+        <p>- І. Сергій, - він іще відносно молодий, але класно розбирається в управлінських питаннях, компетентний, чудове резюме знає як так з людьми розмовляти, щоб вони робили те, що йому треба.</p>
+        <p>- Д А ти тоді навіщо своїй фірмі, якщо він такий ідеальний маніпулятор?</p>
+        <p>- І. Та й то правда. Ну іще наче непогано показалась мені така собі поважна "мамочка" Валентина, вона ніби наскрізь людину бачить і влучно слова підбирає, щоб заспокоїти, підтримати, допомогти подолати свої проблеми.</p>
+        <p>- Д Ага, психотерапевт, буде вас всіх лікувати. А в тебе половину виганяти треба.</p>
+        <p>- І. Ну то що, брати цю зручну білявку-відмінницю, Світлану, яка наче ні риба ні м'ясо, але що скажеш, те й зробить.</p>
+        <p>- Д. Тільки не Світлану, ти що хочеш спокій у сім'ї порушити?</p>
+        <p>- І. "Ну от і порадився", - подумав Іван "тепер не побіжить на фірму плітки збирати" і придумав, як прийняти власне рішення, визначився як йому бути.</p>
+        <p>Зробіть свій прогноз Як вчинив Іван.</p>
+    </text>
+    <answer goto="try_1_level_2_svitlana">Впевнено ухвалюю — Світлана!</answer>
+    <answer goto="try_1_level_2_valentyna">Впевнено ухвалюю — Валентина!</answer>
+    <answer goto="try_1_level_2_sergij">Впевнено ухвалюю — Сергій!</answer>
+    <answer goto="try_1_level_2_uncertain">Невпевнено ухвалюю одного з трьох претендентів (або Світлана, або Валентина, або Сергій)</answer>
+    <answer goto="try_1_level_2_noone">Нікого не взяв</answer>
+    <answer goto="try_1_level_2_other">Інше</answer>
+</question>
+
+<question type="select" id="try_1_level_2_svitlana">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 1 З 4</b></p></text>
+    <answer goto="try_1_failure">вислухай жінку і зроби навпаки</answer>
+    <answer goto="try_1_failure">хоч приємно на неї дивитись</answer>
+    <answer goto="try_1_failure">зручна, зробить, що скажеш</answer>
+    <answer goto="try_1_failure">Спокою і так нема, не потерплю шантаж, порушу спокій в родині</answer>
+    <answer goto="try_1_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_1_level_2_valentyna">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 1 З 4</b></p></text>
+    <answer goto="try_1_failure">хоч себе полікує , не створить додаткових проблем</answer>
+    <answer goto="try_1_failure">Вигнати робітника я і сам зможу, а психолог заспокоїть колектив</answer>
+    <answer goto="try_1_failure">менше всього дружина чинила спротив</answer>
+    <answer goto="try_1_failure">Найбільш респектабельний і  поважний вигляд має</answer>
+    <answer goto="try_1_failure">Вміло надає психологічну підтримку</answer>
+    <answer goto="try_1_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_1_level_2_sergij">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 1 З 4</b></p></text>
+    <answer goto="try_1_failure_sergij_level_2">Інтуїція підкаже, як його  контролювати</answer>
+    <answer goto="try_1_failure">Та хоч і мною хай маніпулює, послухай жінку і зроби навпаки</answer>
+    <answer goto="try_1_level_3_sergij">Взяв Сергія на випробувальний термін</answer>
+</question>
+
+<question type="select" id="try_1_level_3_sergij">
+    <text><p>Рухайтесь далі для уточнення</p><p><b>Спроба 1 З 4</b></p></text>
+    <answer goto="try_1_failure_sergij_level_3">Вирішив, "потім розберусь!" та розгорнув спостереження "Що переможе: КОРПАРАТИВНІ СТАНДАРТИ ЧИ АМБІЦІЇ Сергія" </answer>
+    <answer goto="success">Вирішив, заключу психологічний контракт з Сергієм на його професійний розвиток</answer>
+    <answer goto="try_1_failure">Вирішив, нехай ворожка кине на картах Таро </answer>
+</question>
+
+<question type="select" id="try_1_level_2_uncertain">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 1 З 4</b></p></text>
+    <answer goto="try_1_failure">Недостатньо  інформації  для вибору</answer>
+    <answer goto="try_1_failure">Не впевнено Світлана</answer>
+    <answer goto="try_1_failure">Не впевнено Валентина</answer>
+    <answer goto="try_1_level_2_sergij">Не впевнено Сергій</answer>
+    <answer goto="try_1_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_1_level_2_noone">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 1 З 4</b></p></text>
+    <answer goto="try_1_failure">обійдусь без психолога</answer>
+    <answer goto="try_1_failure">продовжиу пошуки</answer>
+    <answer goto="try_1_failure">буде чим дружині дорікнути</answer>
+</question>
+
+<question type="select" id="try_1_level_2_other">
+    <text><p>Ваша відповідь зводиться до?:</p><p><b>Спроба 1 З 4</b></p></text>
+    <answer goto="try_1_failure">Кинув жереб</answer>
+    <answer goto="try_1_failure">Пішов сам вчитися на психолога</answer>
+    <answer goto="try_1_failure">Відправив дружину вчитися на психолога</answer>
+    <answer goto="try_1_level_3_other">Висунув умову одному з 3-х</answer>
+    <answer goto="try_1_failure">Ні на що не схоже</answer>
+</question>
+
+<question type="select" id="try_1_level_3_other">
+    <text><p>Кому саме?</p><p><b>Спроба 1 З 4</b></p></text>
+    <answer goto="try_1_level_3_other_condition">Ухвалюю Світлана з умовою</answer>
+    <answer goto="try_1_level_3_other_condition">Ухвалюю Валентина з умовою</answer>
+    <answer goto="try_1_level_3_sergij">Ухвалюю Сергій з умово</answer>
+</question>
+
+<question type="text" id="try_1_level_3_other_condition">
+    <text><p>Напишіть умову</p><p><b>Спроба 1 З 4</b></p></text>
+    <input/>
+</question>
+
+<question type="select" id="try_1_failure">
+    <text><p><b>Спроба 1 З 4</b></p><p>Це не вірний розвязок</p></text>
+    <answer goto="try_2_level_1">Спробувати ще раз</answer>
+    <answer goto="after_problems">Завершити</answer>
+</question>
+
+<question type="select" id="try_1_failure_sergij_level_2">
+    <text><p><b>Спроба 1 З 4</b></p><p>Не інтуіцією тільки робиться бізнес. Треба дещо уточнити.</p></text>
+    <answer goto="try_2_level_2_sergij">Продовжити та спробувати ще раз</answer>
+    <answer goto="after_problems">Завершити</answer>
+</question>
+
+<question type="select" id="try_1_failure_sergij_level_3">
+    <text><p><b>Спроба 1 З 4</b></p><p>Це неповна відповідь. Треба дещо уточнити.</p></text>
+    <answer goto="try_2_level_2_sergij">Продовжити та спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+
+
+
+<question type="select" id="try_2_level_1">
+    <text>
+        <p><b>Задача "Найм психолога"</b></p>
+        <p><b>Спроба 2 З 4</b></p>
+        <p>Кар’єра Івана в минулому інженера, винахідника, головного інженера сьогодні досягла рівня провідного акціонера і генерального директора виробничо-комерційного підприємства.</p>
+        <p>Зазвичай Іван радиться з дружиною щодо важливих питань свого успішного бізнесу, от і сьогоднішня вечірня розмова завернула на виробничі питання.</p>
+        <p>- І. От все думаю, кого ж з претендентів узяти штатним психологом?</p>
+        <p>- Д. А хто тобі найдужче сподобався?</p>
+        <p>- І. Сергій, - він іще відносно молодий, але класно розбирається в управлінських питаннях, компетентний, чудове резюме знає як так з людьми розмовляти, щоб вони робили те, що йому треба.</p>
+        <p>- Д А ти тоді навіщо своїй фірмі, якщо він такий ідеальний маніпулятор?</p>
+        <p>- І. Та й то правда. Ну іще наче непогано показалась мені така собі поважна "мамочка" Валентина, вона ніби наскрізь людину бачить і влучно слова підбирає, щоб заспокоїти, підтримати, допомогти подолати свої проблеми.</p>
+        <p>- Д Ага, психотерапевт, буде вас всіх лікувати. А в тебе половину виганяти треба.</p>
+        <p>- І. Ну то що, брати цю зручну білявку-відмінницю, Світлану, яка наче ні риба ні м'ясо, але що скажеш, те й зробить.</p>
+        <p>- Д. Тільки не Світлану, ти що хочеш спокій у сім'ї порушити?</p>
+        <p>- І. "Ну от і порадився", - подумав Іван "тепер не побіжить на фірму плітки збирати" і придумав, як прийняти власне рішення, визначився як йому бути.</p>
+        <p>Зробіть свій прогноз Як вчинив Іван.</p>
+    </text>
+    <answer goto="try_2_level_2_svitlana">Впевнено ухвалюю — Світлана!</answer>
+    <answer goto="try_2_level_2_valentyna">Впевнено ухвалюю — Валентина!</answer>
+    <answer goto="try_2_level_2_sergij">Впевнено ухвалюю — Сергій!</answer>
+    <answer goto="try_2_level_2_uncertain">Невпевнено ухвалюю одного з трьох претендентів (або Світлана, або Валентина, або Сергій)</answer>
+    <answer goto="try_2_level_2_noone">Нікого не взяв</answer>
+    <answer goto="try_2_level_2_other">Інше</answer>
+</question>
+
+<question type="select" id="try_2_level_2_svitlana">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 2 З 4</b></p></text>
+    <answer goto="try_2_failure">вислухай жінку і зроби навпаки</answer>
+    <answer goto="try_2_failure">хоч приємно на неї дивитись</answer>
+    <answer goto="try_2_failure">зручна, зробить, що скажеш</answer>
+    <answer goto="try_2_failure">Спокою і так нема, не потерплю шантаж, порушу спокій в родині</answer>
+    <answer goto="try_2_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_2_level_2_valentyna">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 2 З 4</b></p></text>
+    <answer goto="try_2_failure">хоч себе полікує , не створить додаткових проблем</answer>
+    <answer goto="try_2_failure">Вигнати робітника я і сам зможу, а психолог заспокоїть колектив</answer>
+    <answer goto="try_2_failure">менше всього дружина чинила спротив</answer>
+    <answer goto="try_2_failure">Найбільш респектабельний і  поважний вигляд має</answer>
+    <answer goto="try_2_failure">Вміло надає психологічну підтримку</answer>
+    <answer goto="try_2_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_2_level_2_sergij">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 2 З 4</b></p></text>
+    <answer goto="try_2_failure_sergij_level_2">Інтуїція підкаже, як його  контролювати</answer>
+    <answer goto="try_2_failure">Та хоч і мною хай маніпулює, послухай жінку і зроби навпаки</answer>
+    <answer goto="try_2_level_3_sergij">Взяв Сергія на випробувальний термін</answer>
+</question>
+
+<question type="select" id="try_2_level_3_sergij">
+    <text><p>Рухайтесь далі для уточнення</p><p><b>Спроба 2 З 4</b></p></text>
+    <answer goto="try_2_failure_sergij_level_3">Вирішив, "потім розберусь!" та розгорнув спостереження "Що переможе: КОРПАРАТИВНІ СТАНДАРТИ ЧИ АМБІЦІЇ Сергія" </answer>
+    <answer goto="success">Вирішив, заключу психологічний контракт з Сергієм на його професійний розвиток</answer>
+    <answer goto="try_2_failure">Вирішив, нехай ворожка кине на картах Таро </answer>
+</question>
+
+<question type="select" id="try_2_level_2_uncertain">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 2 З 4</b></p></text>
+    <answer goto="try_2_failure">Недостатньо  інформації  для вибору</answer>
+    <answer goto="try_2_failure">Не впевнено Світлана</answer>
+    <answer goto="try_2_failure">Не впевнено Валентина</answer>
+    <answer goto="try_2_level_2_sergij">Не впевнено Сергій</answer>
+    <answer goto="try_2_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_2_level_2_noone">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 2 З 4</b></p></text>
+    <answer goto="try_2_failure">обійдусь без психолога</answer>
+    <answer goto="try_2_failure">продовжиу пошуки</answer>
+    <answer goto="try_2_failure">буде чим дружині дорікнути</answer>
+</question>
+
+<question type="select" id="try_2_level_2_other">
+    <text><p>Ваша відповідь зводиться до?:</p><p><b>Спроба 2 З 4</b></p></text>
+    <answer goto="try_2_failure">Кинув жереб</answer>
+    <answer goto="try_2_failure">Пішов сам вчитися на психолога</answer>
+    <answer goto="try_2_failure">Відправив дружину вчитися на психолога</answer>
+    <answer goto="try_2_level_3_other">Висунув умову одному з 3-х</answer>
+    <answer goto="try_2_failure">Ні на що не схоже</answer>
+</question>
+
+<question type="select" id="try_2_level_3_other">
+    <text><p>Кому саме?</p><p><b>Спроба 2 З 4</b></p></text>
+    <answer goto="try_2_level_3_other_condition">Ухвалюю Світлана з умовою</answer>
+    <answer goto="try_2_level_3_other_condition">Ухвалюю Валентина з умовою</answer>
+    <answer goto="try_2_level_3_sergij">Ухвалюю Сергій з умово</answer>
+</question>
+
+<question type="text" id="try_2_level_3_other_condition">
+    <text><p>Напишіть умову</p><p><b>Спроба 2 З 4</b></p></text>
+    <input/>
+</question>
+
+<question type="select" id="try_2_failure">
+    <text><p><b>Спроба 2 З 4</b></p><p>Це не вірний розвязок</p></text>
+    <answer goto="try_3_level_1">Спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+<question type="select" id="try_2_failure_sergij_level_2">
+    <text><p><b>Спроба 2 З 4</b></p><p>Не інтуіцією тільки робиться бізнес. Треба дещо уточнити.</p></text>
+    <answer goto="try_3_level_2_sergij">Продовжити та спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+<question type="select" id="try_2_failure_sergij_level_3">
+    <text><p><b>Спроба 2 З 4</b></p><p>Це неповна відповідь. Треба дещо уточнити.</p></text>
+    <answer goto="try_3_level_2_sergij">Продовжити та спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+
+
+
+<question type="select" id="try_3_level_1">
+    <text>
+        <p><b>Задача "Найм психолога"</b></p>
+        <p><b>Спроба 3</b></p>
+        <p>Кар’єра Івана в минулому інженера, винахідника, головного інженера сьогодні досягла рівня провідного акціонера і генерального директора виробничо-комерційного підприємства.</p>
+        <p>Зазвичай Іван радиться з дружиною щодо важливих питань свого успішного бізнесу, от і сьогоднішня вечірня розмова завернула на виробничі питання.</p>
+        <p>- І. От все думаю, кого ж з претендентів узяти штатним психологом?</p>
+        <p>- Д. А хто тобі найдужче сподобався?</p>
+        <p>- І. Сергій, - він іще відносно молодий, але класно розбирається в управлінських питаннях, компетентний, чудове резюме знає як так з людьми розмовляти, щоб вони робили те, що йому треба.</p>
+        <p>- Д А ти тоді навіщо своїй фірмі, якщо він такий ідеальний маніпулятор?</p>
+        <p>- І. Та й то правда. Ну іще наче непогано показалась мені така собі поважна "мамочка" Валентина, вона ніби наскрізь людину бачить і влучно слова підбирає, щоб заспокоїти, підтримати, допомогти подолати свої проблеми.</p>
+        <p>- Д Ага, психотерапевт, буде вас всіх лікувати. А в тебе половину виганяти треба.</p>
+        <p>- І. Ну то що, брати цю зручну білявку-відмінницю, Світлану, яка наче ні риба ні м'ясо, але що скажеш, те й зробить.</p>
+        <p>- Д. Тільки не Світлану, ти що хочеш спокій у сім'ї порушити?</p>
+        <p>- І. "Ну от і порадився", - подумав Іван "тепер не побіжить на фірму плітки збирати" і придумав, як прийняти власне рішення, визначився як йому бути.</p>
+        <p>Зробіть свій прогноз Як вчинив Іван.</p>
+    </text>
+    <answer goto="try_3_level_2_svitlana">Впевнено ухвалюю — Світлана!</answer>
+    <answer goto="try_3_level_2_valentyna">Впевнено ухвалюю — Валентина!</answer>
+    <answer goto="try_3_level_2_sergij">Впевнено ухвалюю — Сергій!</answer>
+    <answer goto="try_3_level_2_uncertain">Невпевнено ухвалюю одного з трьох претендентів (або Світлана, або Валентина, або Сергій)</answer>
+    <answer goto="try_3_level_2_noone">Нікого не взяв</answer>
+    <answer goto="try_3_level_2_other">Інше</answer>
+</question>
+
+<question type="select" id="try_3_level_2_svitlana">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 3 З 4</b></p></text>
+    <answer goto="try_3_failure">вислухай жінку і зроби навпаки</answer>
+    <answer goto="try_3_failure">хоч приємно на неї дивитись</answer>
+    <answer goto="try_3_failure">зручна, зробить, що скажеш</answer>
+    <answer goto="try_3_failure">Спокою і так нема, не потерплю шантаж, порушу спокій в родині</answer>
+    <answer goto="try_3_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_3_level_2_valentyna">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 3 З 4</b></p></text>
+    <answer goto="try_3_failure">хоч себе полікує , не створить додаткових проблем</answer>
+    <answer goto="try_3_failure">Вигнати робітника я і сам зможу, а психолог заспокоїть колектив</answer>
+    <answer goto="try_3_failure">менше всього дружина чинила спротив</answer>
+    <answer goto="try_3_failure">Найбільш респектабельний і  поважний вигляд має</answer>
+    <answer goto="try_3_failure">Вміло надає психологічну підтримку</answer>
+    <answer goto="try_3_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_3_level_2_sergij">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 3 З 4</b></p></text>
+    <answer goto="try_3_failure_sergij_level_2">Інтуїція підкаже, як його  контролювати</answer>
+    <answer goto="try_3_failure">Та хоч і мною хай маніпулює, послухай жінку і зроби навпаки</answer>
+    <answer goto="try_3_level_3_sergij">Взяв Сергія на випробувальний термін</answer>
+</question>
+
+<question type="select" id="try_3_level_3_sergij">
+    <text><p>Рухайтесь далі для уточнення</p><p><b>Спроба 3 З 4</b></p></text>
+    <answer goto="try_3_failure_sergij_level_3">Вирішив, "потім розберусь!" та розгорнув спостереження "Що переможе: КОРПАРАТИВНІ СТАНДАРТИ ЧИ АМБІЦІЇ Сергія" </answer>
+    <answer goto="success">Вирішив, заключу психологічний контракт з Сергієм на його професійний розвиток</answer>
+    <answer goto="try_3_failure">Вирішив, нехай ворожка кине на картах Таро </answer>
+</question>
+
+<question type="select" id="try_3_level_2_uncertain">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 3 З 4</b></p></text>
+    <answer goto="try_3_failure">Недостатньо  інформації  для вибору</answer>
+    <answer goto="try_3_failure">Не впевнено Світлана</answer>
+    <answer goto="try_3_failure">Не впевнено Валентина</answer>
+    <answer goto="try_3_level_2_sergij">Не впевнено Сергій</answer>
+    <answer goto="try_3_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_3_level_2_noone">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 3 З 4</b></p></text>
+    <answer goto="try_3_failure">обійдусь без психолога</answer>
+    <answer goto="try_3_failure">продовжиу пошуки</answer>
+    <answer goto="try_3_failure">буде чим дружині дорікнути</answer>
+</question>
+
+<question type="select" id="try_3_level_2_other">
+    <text><p>Ваша відповідь зводиться до?:</p><p><b>Спроба 3 З 4</b></p></text>
+    <answer goto="try_3_failure">Кинув жереб</answer>
+    <answer goto="try_3_failure">Пішов сам вчитися на психолога</answer>
+    <answer goto="try_3_failure">Відправив дружину вчитися на психолога</answer>
+    <answer goto="try_3_level_3_other">Висунув умову одному з 3-х</answer>
+    <answer goto="try_3_failure">Ні на що не схоже</answer>
+</question>
+
+<question type="select" id="try_3_level_3_other">
+    <text><p>Кому саме?</p><p><b>Спроба 3 З 4</b></p></text>
+    <answer goto="try_3_level_3_other_condition">Ухвалюю Світлана з умовою</answer>
+    <answer goto="try_3_level_3_other_condition">Ухвалюю Валентина з умовою</answer>
+    <answer goto="try_3_level_3_sergij">Ухвалюю Сергій з умово</answer>
+</question>
+
+<question type="text" id="try_3_level_3_other_condition">
+    <text><p>Напишіть умову</p><p><b>Спроба 3 З 4</b></p></text>
+    <input/>
+</question>
+
+<question type="select" id="try_3_failure">
+    <text><p><b>Спроба 3 З 4</b></p><p>Це не вірний розвязок</p></text>
+    <answer goto="try_4_level_1">Спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+<question type="select" id="try_3_failure_sergij_level_2">
+    <text><p><b>Спроба 3 З 4</b></p><p>Не інтуіцією тільки робиться бізнес. Треба дещо уточнити.</p></text>
+    <answer goto="try_4_level_2_sergij">Продовжити та спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+<question type="select" id="try_3_failure_sergij_level_3">
+    <text><p><b>Спроба 3 З 4</b></p><p>Це неповна відповідь. Треба дещо уточнити.</p></text>
+    <answer goto="try_4_level_2_sergij">Продовжити та спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+
+
+
+<question type="select" id="try_4_level_1">
+    <text>
+        <p><b>Задача "Найм психолога"</b></p>
+        <p><b>Спроба 4 З 4</b></p>
+        <p>Кар’єра Івана в минулому інженера, винахідника, головного інженера сьогодні досягла рівня провідного акціонера і генерального директора виробничо-комерційного підприємства.</p>
+        <p>Зазвичай Іван радиться з дружиною щодо важливих питань свого успішного бізнесу, от і сьогоднішня вечірня розмова завернула на виробничі питання.</p>
+        <p>- І. От все думаю, кого ж з претендентів узяти штатним психологом?</p>
+        <p>- Д. А хто тобі найдужче сподобався?</p>
+        <p>- І. Сергій, - він іще відносно молодий, але класно розбирається в управлінських питаннях, компетентний, чудове резюме знає як так з людьми розмовляти, щоб вони робили те, що йому треба.</p>
+        <p>- Д А ти тоді навіщо своїй фірмі, якщо він такий ідеальний маніпулятор?</p>
+        <p>- І. Та й то правда. Ну іще наче непогано показалась мені така собі поважна "мамочка" Валентина, вона ніби наскрізь людину бачить і влучно слова підбирає, щоб заспокоїти, підтримати, допомогти подолати свої проблеми.</p>
+        <p>- Д Ага, психотерапевт, буде вас всіх лікувати. А в тебе половину виганяти треба.</p>
+        <p>- І. Ну то що, брати цю зручну білявку-відмінницю, Світлану, яка наче ні риба ні м'ясо, але що скажеш, те й зробить.</p>
+        <p>- Д. Тільки не Світлану, ти що хочеш спокій у сім'ї порушити?</p>
+        <p>- І. "Ну от і порадився", - подумав Іван "тепер не побіжить на фірму плітки збирати" і придумав, як прийняти власне рішення, визначився як йому бути.</p>
+        <p>Зробіть свій прогноз Як вчинив Іван.</p>
+    </text>
+    <answer goto="try_4_level_2_svitlana">Впевнено ухвалюю — Світлана!</answer>
+    <answer goto="try_4_level_2_valentyna">Впевнено ухвалюю — Валентина!</answer>
+    <answer goto="try_4_level_2_sergij">Впевнено ухвалюю — Сергій!</answer>
+    <answer goto="try_4_level_2_uncertain">Невпевнено ухвалюю одного з трьох претендентів (або Світлана, або Валентина, або Сергій)</answer>
+    <answer goto="try_4_level_2_noone">Нікого не взяв</answer>
+    <answer goto="try_4_level_2_other">Інше</answer>
+</question>
+
+<question type="select" id="try_4_level_2_svitlana">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 4 З 4</b></p></text>
+    <answer goto="try_4_failure">вислухай жінку і зроби навпаки</answer>
+    <answer goto="try_4_failure">хоч приємно на неї дивитись</answer>
+    <answer goto="try_4_failure">зручна, зробить, що скажеш</answer>
+    <answer goto="try_4_failure">Спокою і так нема, не потерплю шантаж, порушу спокій в родині</answer>
+    <answer goto="try_4_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_4_level_2_valentyna">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 4 З 4</b></p></text>
+    <answer goto="try_4_failure">хоч себе полікує , не створить додаткових проблем</answer>
+    <answer goto="try_4_failure">Вигнати робітника я і сам зможу, а психолог заспокоїть колектив</answer>
+    <answer goto="try_4_failure">менше всього дружина чинила спротив</answer>
+    <answer goto="try_4_failure">Найбільш респектабельний і  поважний вигляд має</answer>
+    <answer goto="try_4_failure">Вміло надає психологічну підтримку</answer>
+    <answer goto="try_4_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_4_level_2_sergij">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 4 З 4</b></p></text>
+    <answer goto="try_4_failure_sergij_level_2">Інтуїція підкаже, як його  контролювати</answer>
+    <answer goto="try_4_failure">Та хоч і мною хай маніпулює, послухай жінку і зроби навпаки</answer>
+    <answer goto="try_4_level_3_sergij">Взяв Сергія на випробувальний термін</answer>
+</question>
+
+<question type="select" id="try_4_level_3_sergij">
+    <text><p>Рухайтесь далі для уточнення</p><p><b>Спроба 4 З 4</b></p></text>
+    <answer goto="try_4_failure_sergij_level_3">Вирішив, "потім розберусь!" та розгорнув спостереження "Що переможе: КОРПАРАТИВНІ СТАНДАРТИ ЧИ АМБІЦІЇ Сергія" </answer>
+    <answer goto="success">Вирішив, заключу психологічний контракт з Сергієм на його професійний розвиток</answer>
+    <answer goto="try_4_failure">Вирішив, нехай ворожка кине на картах Таро </answer>
+</question>
+
+<question type="select" id="try_4_level_2_uncertain">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 4 З 4</b></p></text>
+    <answer goto="try_4_failure">Недостатньо  інформації  для вибору</answer>
+    <answer goto="try_4_failure">Не впевнено Світлана</answer>
+    <answer goto="try_4_failure">Не впевнено Валентина</answer>
+    <answer goto="try_4_level_2_sergij">Не впевнено Сергій</answer>
+    <answer goto="try_4_failure">Інше</answer>
+</question>
+
+<question type="select" id="try_4_level_2_noone">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 4 З 4</b></p></text>
+    <answer goto="try_4_failure">обійдусь без психолога</answer>
+    <answer goto="try_4_failure">продовжиу пошуки</answer>
+    <answer goto="try_4_failure">буде чим дружині дорікнути</answer>
+</question>
+
+<question type="select" id="try_4_level_2_other">
+    <text><p>Ваша відповідь зводиться до?:</p><p><b>Спроба 4 З 4</b></p></text>
+    <answer goto="try_4_failure">Кинув жереб</answer>
+    <answer goto="try_4_failure">Пішов сам вчитися на психолога</answer>
+    <answer goto="try_4_failure">Відправив дружину вчитися на психолога</answer>
+    <answer goto="try_4_level_3_other">Висунув умову одному з 3-х</answer>
+    <answer goto="try_4_failure">Ні на що не схоже</answer>
+</question>
+
+<question type="select" id="try_4_level_3_other">
+    <text><p>Кому саме?</p><p><b>Спроба 4 З 4</b></p></text>
+    <answer goto="try_4_level_3_other_condition">Ухвалюю Світлана з умовою</answer>
+    <answer goto="try_4_level_3_other_condition">Ухвалюю Валентина з умовою</answer>
+    <answer goto="try_4_level_3_sergij">Ухвалюю Сергій з умово</answer>
+</question>
+
+<question type="text" id="try_4_level_3_other_condition">
+    <text><p>Напишіть умову</p><p><b>Спроба 4 З 4</b></p></text>
+    <input/>
+</question>
+
+<question type="select" id="try_4_failure">
+    <text><p><b>Спроба 4 З 4</b></p><p>Це не вірний розвязок</p></text>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+<question type="select" id="try_4_failure_sergij_level_2">
+    <text><p><b>Спроба 4 З 4</b></p><p>Не інтуіцією тільки робиться бізнес. Треба дещо уточнити.</p></text>
+    <answer goto="try_5_level_2_sergij">Продовжити та спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+<question type="select" id="try_4_failure_sergij_level_3">
+    <text><p><b>Спроба 4 З 4</b></p><p>Це неповна відповідь. Треба дещо уточнити.</p></text>
+    <answer goto="try_5_level_2_sergij">Продовжити та спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+
+
+
+<question type="select" id="try_5_level_2_sergij">
+    <text><p>Чому Іван би ухвалив рішення, яке Ви обстоюєте? На що найбільше схожі Ваші думки?</p><p><b>Спроба 5 (бонусна)</b></p></text>
+    <answer goto="try_5_failure">Інтуїція підкаже, як його  контролювати</answer>
+    <answer goto="try_5_failure">Та хоч і мною хай маніпулює, послухай жінку і зроби навпаки</answer>
+    <answer goto="try_5_level_3_sergij">Взяв Сергія на випробувальний термін</answer>
+</question>
+
+<question type="select" id="try_5_level_3_sergij">
+    <text><p>Рухайтесь далі для уточнення</p><p><b>Спроба 5 (бонусна)</b></p></text>
+    <answer goto="try_5_failure">Вирішив, "потім розберусь!" та розгорнув спостереження "Що переможе: КОРПАРАТИВНІ СТАНДАРТИ ЧИ АМБІЦІЇ Сергія" </answer>
+    <answer goto="success">Вирішив, заключу психологічний контракт з Сергієм на його професійний розвиток</answer>
+    <answer goto="try_5_failure">Вирішив, нехай ворожка кине на картах Таро </answer>
+</question>
+
+<question type="select" id="try_5_failure">
+    <text><p><b>Спроба 5</b></p><p>Це не вірний розвязок</p></text>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+
+
+
+<question type="context" id="success">
+    <text><p>Це вірний розвязок</p></text>
+</question>
+
+<question type="context" id="after_problems"><text><p>Дякуємо Вам за  участь!</p></text></question>
+
+</questionary>

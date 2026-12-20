@@ -1,0 +1,390 @@
+<questionary lang="ukr">
+
+<!--Шкала оцінки рівня реактивної та особистісної тривожності» Ч. Спілбергера - Ю. Ханіна (адаптація Кокуна)-->
+<!--Блок 1. Інструкція-->
+<question type="context"> 
+<text> 
+<p> <b>Інструкція</b> </p> 
+<p>Прочитайте уважно кожну з приведених нижче тверджень і оберіть відповідну цифру праворуч від кожного з тверджень залежно  від  того, як Ви себе почуваєте В ДАНИЙ МОМЕНТ.</p> 
+<p>Над питаннями довго не замислюйтесь, оскільки правильних чи неправильних відповідей немає”.</p>
+</text> 
+</question> 
+
+<!--Блок 2. Шкала самооцінки реактивної (ситуативної) тривожності-->
+<question type="select"> 
+<text> 
+<p>1. Я спокійний</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>2. Мені нічого не загрожує</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>3. Я знаходжуся в стані напруги</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>4. Я відчуваю жаль</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>5. Я почуваю себе вільно</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>6. Я засмучений</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>7. Мене хвилюють можливі невдачі</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>8. Я почуваю себе відпочившим</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>9. Я собою не вдоволений</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>10. Я відчуваю внутрішнє задоволення</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>11. Я впевнений у собі</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>12. Я нервую</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>13. Я не знаходжу собі місця</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>14. Я напружений</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>15. Я не почуваю  скутості, напруженості</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>16. Я задоволений</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>17. Я занепокоєний</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>18. Я занадто збуджений і мені не по собі</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>19. Мені радісно</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text>
+<p>20. Мені приємно</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+
+<!--Блок 3. Шкала самооцінки особистісної тривожності-->
+<question type="context"> 
+<text> 
+<p> <b>Інструкція</b> </p> 
+<p>Прочитайте уважно кожну з приведених нижче тверджень і оберіть відповідну цифру праворуч від кожного з тверджень залежно  від  того, як Ви себе почуваєте ЗАЗВИЧАЙ.</p> 
+<p>Над питаннями довго не замислюйтесь, оскільки правильних чи неправильних відповідей немає”.</p>
+</text> 
+</question> 
+<question type="select"> 
+<text> 
+<p>21. Я відчуваю задоволення</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>22. Я дуже швидко втомлююся</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>23. Я легко можу заплакати</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>24.  хотів би бути таким же щасливим, як і інші</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>25. Я програю від того, що недостатньо швидко приймаю рішення</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>26. Звичайно я почуваю себе бадьорим</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>27. Я спокійний, холоднокровний і зібраний</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>28. Очікувані труднощі звичайно дуже тривожать мене</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>29. Я занадто переживаю через дрібниці</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>30. Я цілком щасливий</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>31. Я приймаю все занадто близько до серця</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>32. Мені не вистачає впевненості в собі</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>33. Звичайно я почуваю себе в безпеці</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>34. Я намагаюся уникати критичних ситуацій і труднощів</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>35. У мене буває хандра</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>36. Я задоволений</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>37. Усякі дрібниці  відволікають і хвилюють мене</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>38. Я так сильно переживаю свої розчарування, що потім довго не можу про них забути</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>39. Я врівноважена людина</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+<question type="select"> 
+<text> 
+<p>40. Мене охоплює сильне занепокоєння, коли я думаю про свої справи і турботи</p> 
+</text> 
+<answer>1 - ні, це не так</answer> 
+<answer>2 - мабуть, так</answer> 
+<answer>3 - вірно</answer> 
+<answer>4 - цілком правильно</answer>
+</question> 
+
+<!-- Блок 3. Фінал  -->
+<question type="context">
+<text>
+<p> <b>Щиро дякуємо за вашу участь в дослідженні!</b> </p>
+</text>
+</question>
+</questionary>

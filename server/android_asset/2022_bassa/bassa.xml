@@ -1,0 +1,557 @@
+﻿<questionary lang="ukr">
+    <question type="context">
+    <text>
+      <p>
+        <b>Далі Вам пропонується зробити два вибора відповіді на кожне запитання: спочатку той варіант з трьох, який Вам найбільше підходить, а потім - той з двох, що найменше підходить.</b>
+      </p>
+      <p>Оцініть, наскільки наведені нижче твердження властиві Вам, маючи на увазі не лише сьогоднішній день, а й тривалий проміжок вашого життя.</p>
+    </text>
+  </question>
+
+    <stickytext>
+        <text><p>
+		Оцініть, наскільки наведені нижче твердження властиві Вам, маючи на увазі не лише сьогоднішній день, а й тривалий проміжок вашого життя.
+		</p></text>
+
+<question type="select" id="quest_max_min_1">
+<text><p><b>Найбільше задоволення я отримую:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>від схвалення моєї роботи</answer>
+<answer>від свідомості того, що робота зроблена добре</answer>
+<answer>від свідомості того, що мене оточують друзі.</answer>
+</question>
+<question type="select">
+<text><p><b>Найбільше задоволення я отримую:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>від схвалення моєї роботи</answer>
+<answer>від свідомості того, що робота зроблена добре</answer>
+<answer>від свідомості того, що мене оточують друзі.</answer>
+<script>
+    <load>quest_max_min_1</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_1");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_2">
+<text><p><b>Якби я грав у футбол (волейбол, баскетбол), то я хотів би бути:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>тренером, який розробляє тактику гри</answer>
+<answer>відомим гравцем</answer>
+<answer>обраним капітаном команди.</answer>
+</question>
+<question type="select">
+<text><p><b>Якби я грав у футбол (волейбол, баскетбол), то я хотів би бути:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>тренером, який розробляє тактику гри</answer>
+<answer>відомим гравцем</answer>
+<answer>обраним капітаном команди.</answer>
+<script>
+    <load>quest_max_min_2</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_2");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_3">
+<text><p><b>По - моєму, кращим педагогом є той, хто</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>проявляє інтерес до учнів і до кожного має індивідуальний підхід</answer>
+<answer>викликає інтерес до предмету, так що учні із задоволенням поглиблюють свої знання в цьому предметі</answer>
+<answer>створює в колективі таку атмосферу, при якій ніхто не боїться висловити свою думку.</answer>
+</question>
+<question type="select">
+<text><p><b>По - моєму, кращим педагогом є той, хто</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>проявляє інтерес до учнів і до кожного має індивідуальний підхід</answer>
+<answer>викликає інтерес до предмету, так що учні із задоволенням поглиблюють свої знання в цьому предметі</answer>
+<answer>створює в колективі таку атмосферу, при якій ніхто не боїться висловити свою думку.</answer>
+<script>
+    <load>quest_max_min_3</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_3");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_4">
+<text><p><b>Мені подобається, коли люди:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>радіють виконану роботу</answer>
+<answer>із задоволенням працюють в колективі</answer>
+<answer>прагнуть виконати свою роботу краще за інших.</answer>
+</question>
+<question type="select">
+<text><p><b>Мені подобається, коли люди:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>радіють виконану роботу</answer>
+<answer>із задоволенням працюють в колективі</answer>
+<answer>прагнуть виконати свою роботу краще за інших.</answer>
+<script>
+    <load>quest_max_min_4</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_4");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_5">
+<text><p><b>Я хотів би, щоб мої друзі:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>були чуйні і допомагали людям, коли для цього є можливість</answer>
+<answer>були вірні й віддані мені</answer>
+<answer>були розумними і цікавими людьми.</answer>
+</question>
+<question type="select">
+<text><p><b>Я хотів би, щоб мої друзі:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>були чуйні і допомагали людям, коли для цього є можливість</answer>
+<answer>були вірні й віддані мені</answer>
+<answer>були розумними і цікавими людьми.</answer>
+<script>
+    <load>quest_max_min_5</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_5");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_6">
+<text><p><b>Кращими друзями я вважаю тих:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>з ким складаються хороші взаємини</answer>
+<answer>на кого завжди можна покластися</answer>
+<answer>хто може багато чого досягти в житті.</answer>
+</question>
+<question type="select">
+<text><p><b>Кращими друзями я вважаю тих:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>з ким складаються хороші взаємини</answer>
+<answer>на кого завжди можна покластися</answer>
+<answer>хто може багато чого досягти в житті.</answer>
+<script>
+    <load>quest_max_min_6</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_6");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_7">
+<text><p><b>Найбільше я не люблю:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>коли у мене що - щось не виходить</answer>
+<answer>коли псуються стосунки з товаришами</answer>
+<answer>коли мене критикують.</answer>
+</question>
+<question type="select">
+<text><p><b>Найбільше я не люблю:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>коли у мене що - щось не виходить</answer>
+<answer>коли псуються стосунки з товаришами</answer>
+<answer>коли мене критикують.</answer>
+<script>
+    <load>quest_max_min_7</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_7");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_8">
+<text><p><b>По - моєму, найгірше, коли педагог:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>не приховує, що деякі учні йому не симпатичні, насміхається і жартує над ними</answer>
+<answer>викликає дух суперництва в колективі</answer>
+<answer>недостатньо добре знає предмет, який викладає.</answer>
+</question>
+<question type="select">
+<text><p><b>По - моєму, найгірше, коли педагог:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>не приховує, що деякі учні йому не симпатичні, насміхається і жартує над ними</answer>
+<answer>викликає дух суперництва в колективі</answer>
+<answer>недостатньо добре знає предмет, який викладає.</answer>
+<script>
+    <load>quest_max_min_8</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_8");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_9">
+<text><p><b>У дитинстві мені найбільше подобалося:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>проводити час з друзями</answer>
+<answer>відчуття виконаних справ</answer>
+<answer>коли мене за що - небудь хвалили.</answer>
+</question>
+<question type="select">
+<text><p><b>У дитинстві мені найбільше подобалося:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>проводити час з друзями</answer>
+<answer>відчуття виконаних справ</answer>
+<answer>коли мене за що - небудь хвалили.</answer>
+<script>
+    <load>quest_max_min_9</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_9");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_10">
+<text><p><b>Я б хотів бути схожим на тих, хто:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>домігся успіху в житті</answer>
+<answer>по - справжньому захоплений своєю справою</answer>
+<answer>відрізняється дружелюбністю і доброзичливістю.</answer>
+</question>
+<question type="select">
+<text><p><b>Я б хотів бути схожим на тих, хто:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>домігся успіху в житті</answer>
+<answer>по - справжньому захоплений своєю справою</answer>
+<answer>відрізняється дружелюбністю і доброзичливістю.</answer>
+<script>
+    <load>quest_max_min_10</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_10");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_11">
+<text><p><b>У першу чергу школа повинна:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>навчити вирішувати завдання, які ставить життя</answer>
+<answer>розвивати насамперед індивідуальні здібності учня</answer>
+<answer>виховувати якості, що допомагають взаємодіяти з людьми.</answer>
+</question>
+<question type="select">
+<text><p><b>У першу чергу школа повинна:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>навчити вирішувати завдання, які ставить життя</answer>
+<answer>розвивати насамперед індивідуальні здібності учня</answer>
+<answer>виховувати якості, що допомагають взаємодіяти з людьми.</answer>
+<script>
+    <load>quest_max_min_11</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_11");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_12">
+<text><p><b>Якби у мене було більше вільного часу, то найохочіше я використав би його:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>для спілкування з друзями</answer>
+<answer>для відпочинку і розваг</answer>
+<answer>для своїх улюблених справ і самоосвіти.</answer>
+</question>
+<question type="select">
+<text><p><b>Якби у мене було більше вільного часу, то найохочіше я використав би його:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>для спілкування з друзями</answer>
+<answer>для відпочинку і розваг</answer>
+<answer>для своїх улюблених справ і самоосвіти.</answer>
+<script>
+    <load>quest_max_min_12</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_12");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_13">
+<text><p><b>Найбільших успіхів я добиваюся, коли:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>працюю з людьми, які мені симпатичні</answer>
+<answer>у мене цікава робота</answer>
+<answer>мої зусилля добре винагороджуються.</answer>
+</question>
+<question type="select">
+<text><p><b>Найбільших успіхів я добиваюся, коли:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>працюю з людьми, які мені симпатичні</answer>
+<answer>у мене цікава робота</answer>
+<answer>мої зусилля добре винагороджуються.</answer>
+<script>
+    <load>quest_max_min_13</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_13");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_14">
+<text><p><b>Я люблю, коли:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>інші люди мене цінують</answer>
+<answer>відчуваю задоволення від добре виконаної роботи</answer>
+<answer>приємно проводжу час з друзями.</answer>
+</question>
+<question type="select">
+<text><p><b>Я люблю, коли:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>інші люди мене цінують</answer>
+<answer>відчуваю задоволення від добре виконаної роботи</answer>
+<answer>приємно проводжу час з друзями.</answer>
+<script>
+    <load>quest_max_min_14</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_14");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_15">
+<text><p><b>Якби про мене вирішили написати в газеті, мені б хотілося, щоб:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>розповіли про будь - якому цікавій справі, пов'язаному з навчанням, роботою, спортом і т.п., в якому мені довелося брати участь</answer>
+<answer>написали про мою діяльність</answer>
+<answer>обов'язково розповіли про колектив, в якому я працюю.</answer>
+</question>
+<question type="select">
+<text><p><b>Якби про мене вирішили написати в газеті, мені б хотілося, щоб:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>розповіли про будь - якому цікавій справі, пов'язаному з навчанням, роботою, спортом і т.п., в якому мені довелося брати участь</answer>
+<answer>написали про мою діяльність</answer>
+<answer>обов'язково розповіли про колектив, в якому я працюю.</answer>
+<script>
+    <load>quest_max_min_15</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_15");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_16">
+<text><p><b>Найкраще я вчуся, якщо викладач:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>має до мене індивідуальний підхід</answer>
+<answer>зуміє викликати у мене інтерес до предмета</answer>
+<answer>влаштовує колективні обговорення досліджуваних проблем.</answer>
+</question>
+<question type="select">
+<text><p><b>Найкраще я вчуся, якщо викладач:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>має до мене індивідуальний підхід</answer>
+<answer>зуміє викликати у мене інтерес до предмета</answer>
+<answer>влаштовує колективні обговорення досліджуваних проблем.</answer>
+<script>
+    <load>quest_max_min_16</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_16");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_17">
+<text><p><b>Для мене немає нічого гіршого, ніж</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>образа особистої гідності</answer>
+<answer>невдача при виконанні важливої справи</answer>
+<answer>втрата друзів.</answer>
+</question>
+<question type="select">
+<text><p><b>Для мене немає нічого гіршого, ніж</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>образа особистої гідності</answer>
+<answer>невдача при виконанні важливої справи</answer>
+<answer>втрата друзів.</answer>
+<script>
+    <load>quest_max_min_17</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_17");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_18">
+<text><p><b>Найбільше я ціную:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>успіх</answer>
+<answer>можливості доброї спільної роботи</answer>
+<answer>здоровий практичний розум і кмітливість.</answer>
+</question>
+<question type="select">
+<text><p><b>Найбільше я ціную:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>успіх</answer>
+<answer>можливості доброї спільної роботи</answer>
+<answer>здоровий практичний розум і кмітливість.</answer>
+<script>
+    <load>quest_max_min_18</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_18");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_19">
+<text><p><b>Я не люблю людей, які:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>вважають себе гірше інших</answer>
+<answer>часто сваряться і конфліктують</answer>
+<answer>заперечують проти всього нового.</answer>
+</question>
+<question type="select">
+<text><p><b>Я не люблю людей, які:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>вважають себе гірше інших</answer>
+<answer>часто сваряться і конфліктують</answer>
+<answer>заперечують проти всього нового.</answer>
+<script>
+    <load>quest_max_min_19</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_19");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_20">
+<text><p><b>Приємно, коли:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>працюєш над важливим для всіх справою</answer>
+<answer>маєш багато друзів</answer>
+<answer>викликаєш захоплення і всім подобаєшся.</answer>
+</question>
+<question type="select">
+<text><p><b>Приємно, коли:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>працюєш над важливим для всіх справою</answer>
+<answer>маєш багато друзів</answer>
+<answer>викликаєш захоплення і всім подобаєшся.</answer>
+<script>
+    <load>quest_max_min_20</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_20");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_21">
+<text><p><b>По - моєму, в першу чергу керівник повинен бути:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>доступним</answer>
+<answer>авторитетним</answer>
+<answer>вимогливим.</answer>
+</question>
+<question type="select">
+<text><p><b>По - моєму, в першу чергу керівник повинен бути:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>доступним</answer>
+<answer>авторитетним</answer>
+<answer>вимогливим.</answer>
+<script>
+    <load>quest_max_min_21</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_21");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_22">
+<text><p><b>У вільний час я залюбки прочитав би книги:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>про те, як заводити друзів і підтримувати добрі стосунки з людьми</answer>
+<answer>про життя знаменитих і цікавих людей</answer>
+<answer>про останні досягнення науки і техніки.</answer>
+</question>
+<question type="select">
+<text><p><b>У вільний час я залюбки прочитав би книги:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>про те, як заводити друзів і підтримувати добрі стосунки з людьми</answer>
+<answer>про життя знаменитих і цікавих людей</answer>
+<answer>про останні досягнення науки і техніки.</answer>
+<script>
+    <load>quest_max_min_22</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_22");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_23">
+<text><p><b>Якби у мене були здібності до музики, я вважав за краще б бути:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>диригентом</answer>
+<answer>композитором</answer>
+<answer>солістом.</answer>
+</question>
+<question type="select">
+<text><p><b>Якби у мене були здібності до музики, я вважав за краще б бути:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>диригентом</answer>
+<answer>композитором</answer>
+<answer>солістом.</answer>
+<script>
+    <load>quest_max_min_23</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_23");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_24">
+<text><p><b>Мені б хотілося:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>придумати цікавий конкурс</answer>
+<answer>перемогти в конкурсі</answer>
+<answer>організувати конкурс і керувати ним.</answer>
+</question>
+<question type="select">
+<text><p><b>Мені б хотілося:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>придумати цікавий конкурс</answer>
+<answer>перемогти в конкурсі</answer>
+<answer>організувати конкурс і керувати ним.</answer>
+<script>
+    <load>quest_max_min_24</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_24");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_25">
+<text><p><b>Для мене найважливіше знати:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>що я хочу зробити</answer>
+<answer>як досягти мети</answer>
+<answer>як організувати людей для досягнення мети.</answer>
+</question>
+<question type="select">
+<text><p><b>Для мене найважливіше знати:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>що я хочу зробити</answer>
+<answer>як досягти мети</answer>
+<answer>як організувати людей для досягнення мети.</answer>
+<script>
+    <load>quest_max_min_25</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_25");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_26">
+<text><p><b>Людина повинна прагнути до того, щоб:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>інші були задоволені ним</answer>
+<answer>головним чином виконати своє завдання</answer>
+<answer>його не потрібно було дорікати за виконану роботу.</answer>
+</question>
+<question type="select">
+<text><p><b>Людина повинна прагнути до того, щоб:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>інші були задоволені ним</answer>
+<answer>головним чином виконати своє завдання</answer>
+<answer>його не потрібно було дорікати за виконану роботу.</answer>
+<script>
+    <load>quest_max_min_26</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_26");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+<question type="select" id="quest_max_min_27">
+<text><p><b>Найкраще я відпочиваю у вільний час:</b></p><p>обираємо одну відповідь, яка <b>НАЙКРАЩЕ</b> виражає Вашу точку зору з даного питання</p></text>
+<answer>в спілкуванні з друзями</answer>
+<answer>переглядаючи розважальні фільми</answer>
+<answer>займаючись своєю улюбленою справою</answer>
+</question>
+<question type="select">
+<text><p><b>Найкраще я відпочиваю у вільний час:</b></p><p>обираємо одну відповідь, яка <b>НАЙМЕНШЕ ПІДХОДИТЬ</b>і найдалі відстоїть від Вашої точки зору</p></text>
+<answer>в спілкуванні з друзями</answer>
+<answer>переглядаючи розважальні фільми</answer>
+<answer>займаючись своєю улюбленою справою</answer>
+<script>
+    <load>quest_max_min_27</load>
+    <beforecreate>
+        max_answer = API.getQuestValue("quest_max_min_27");
+        API.removeAnsw(max_answer);
+    </beforecreate>
+</script>
+</question>
+
+    </stickytext>
+</questionary>

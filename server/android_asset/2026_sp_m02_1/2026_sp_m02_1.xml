@@ -1,0 +1,568 @@
+<questionary lang="ukr"
+ xmlns="https://questionary.iris-psy.org.ua/schema2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="https://questionary.iris-psy.org.ua/schema2 https://questionary.iris-psy.org.ua/questionary2.xsd">
+
+ <!-- перевір кодування  -->
+ <!-- шкали  -->
+	<question type="context">
+		<text>
+			<p><b>Даний інструмент є першою частиною закриття другого модулю навчальної дисципліни "Соціальна-психологія" </b></p>
+			<p><b>Мета</b>цієї частини подвійна а)  надати зразки класичних інструментів даного модуля ( тобто в ній немає прямих запитань на підтвердження знань чи умінь!), б) Забезпечити передумови успішного складання залікової частини. Тобто в першій частині достатньо розумово прокласифікувати які інструменти до якого концепту відносяться,  і повідомити про це в кінці опитування.</p>
+			<p>в такій роботі можна набрати від нуля до одного бала.  якщо ви наберете один бал то ціна залікового модульного Випробування буде складати п'ять балів.  За проходження цього Випробування до кінця,  ви отримуєте пів бала. якщо ви Правильно розпізнаєте належність кожного зразка витримайте ще пол пів бала,  якщо ви захочете отримати більше Або якщо ви не все розпізнали і не отримали ще пів бала,  ви можете їх заробити ознайомившися з усімами типами варіацій які використовуються в соціальній психології. </p>
+			<p>Серед цих класичних інструментів,  вам необхідно звернути увагу на два зразки шкал : Згоди і міри згоди, а також три повноцінні тести: шкала потреби в пізнанні (Cacioppo → Need for Cognition Scale),  тест когнітивного навантаження, Фредеріка (Shane Frederick Cognitive Reflection Test (CRT), модифікації ІАТ (тесту прихованих ставлень)</p>
+			<p>За бажанням ви можете ознайомитись з прикладами різних стимулів та реакцій тестувальної платформи за посиланням : https://questionary.iris-psy.org.ua/android_asset/run.html#2025_demo_ukr ;</p>
+			<p>Якщо не маєте запитань то натисніть ок.</p>
+			
+
+
+			
+		</text>
+	</question>
+
+	<question type="multiselect">
+		<text>
+			<p><b>Як Ви проводите зазвичай вільний час?</b> (Зазначте всі варіанти відповідей, що стосуються Вас)</p>
+		</text>
+		<answer>дивлюся телепередачі чи відеозаписи</answer>
+		<answer>займаюся спортом</answer>
+		<answer>граю в комп’ютерні ігри</answer>
+		<answer>користуюся інтернетом</answer>
+		<answer>читаю художні твори</answer>
+		<answer>читаю газети, журнали</answer>
+		<answer>слухаю музику</answer>
+		<answer>майструю, займаюся рукоділлям, творчістю</answer>
+		<answer>відпочиваю в сімейному колі</answer>
+		<answer>відвідую друзів, приймаю гостей</answer>
+		<answer>займаюся домашніми справами</answer>
+		<answer>ходжу в кіно</answer>
+		<answer>беру участь в громадській роботі</answer>
+		<answer>займаюся волонтерством (допомагаю інвалідам, хворим, одиноким)</answer>
+		<answer>займаюся в ансамблях (хорах, гуртках тощо)</answer>
+		<answer>відпочиваю на природі</answer>
+		<answer>вільного часу у мене практично не залишається</answer>
+		<answer>інше
+				
+			<input placeholder="напишіть, що саме"/>
+		</answer>
+	</question>
+	<question type="multiselect" max="2">
+		<text>
+			
+			<p><b>Ви можете підключитися до Інтернету зі свого смартфона / мобільного телефона, і якщо так, то яким чином?</b> (позначте ті варіанти, з якими погоджуєтеля)</p>
+		</text>
+		<answer>Я користуюся безкоштовним Wi-Fi (вдома або в школі, у кафе тощо)</answer>
+		<answer>Я використовую мобільний інтернет</answer>
+		<answer>Ні, мій телефон не підключається до Інтернету</answer>
+		<answer>Не знаю</answer>
+		<answer>У мене немає смартфона / мобільного телефона</answer>
+	</question>
+	
+
+ <!-- когн скл  -->
+
+<question type="context">			
+<text>
+<p>
+<b>Далі будуть питання про індивідуальні відмінності між людьми. Укажіть ступінь згоди чи незгоди з кожним із наведених нижче тверджень. Немає правильних відповідей.</b>
+</p>
+<p>Оцініть твердження за 9-ти бальною шкалою від -4 до +4. </p>
+</text>
+</question>
+<stickytext>
+<text>
+<p>Оцініть твердження за 9-ти бальною шкалою від -4 до +4, де: -4 – зовсім не згоден; -3 – не згоден; -2 – помірно не згоден; -1 – скоріше не згоден, ніж згоден; 0 – настільки ж згоден, наскільки й не згоден; +1 – скоріше згоден, ніж не згоден; +2 – помірно згоден; +3 – згоден; +4 – цілком згоден. </p>
+</text>
+<question type="scale" from="-4" to="4"><text><b>Мені дуже подобаються завдання, які передбачають пошук нових рішень проблем.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я вірю, що якщо я добре подумаю, то зможу досягти своїх цілей у житті.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я дуже оптимістично дивлюся на свої розумові здібності.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я б надав перевагу  інтелектуальному, складному й важливому завданню, ніж важливому, але такому, що не вимагає багато роздумів.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я схильний ставити цілі, яких можна досягти, лише витративши значні розумові зусилля.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Коли щось, що я читаю, мене бентежить, я просто відкладаю це і забуваю.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я пишаюся результатами своїх міркувань.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Зазвичай я не думаю про проблеми, які інші вважали важкими.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Зазвичай я відчуваю спокусу більше думати про завдання, ніж той мінімум, що вимагає робота.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Вивчення нових способів мислення мене не дуже збуджує.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я вагаюся щодо прийняття важливих рішень після роздумів про них.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Зазвичай я обговорюю проблеми, навіть якщо вони не стосуються мене особисто.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я вважаю за краще просто дозволяти подіям відбуватися, а не намагатися зрозуміти, чому вони саме такі.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Мені важко думати в нових і незнайомих ситуаціях.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Ідея покладатися на мислення, щоб досягти вершини, мене не приваблює.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Абстрактне мислення мене не приваблює.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я інтелектуал.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Мені особливо приємно виконати важливе завдання, яке вимагало багато міркувань та розумових зусиль.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я думаю лише стільки, скільки треба.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я погано міркую під тиском.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Мені подобаються завдання, які вимагають невеликого обдумування, після того, як навчився їх виконувати.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я вважаю за краще думати про невеликі щоденні проекти, ніж про довгострокові.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я вважаю за краще робити те, що вимагає мало обдумування, ніж те, що напевно кине виклик моїм розумовим здібностям.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я не отримую задоволення від важких і довгих годин роздумів. </b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я думаю насамперед тому, що я повинен.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я частіше розмовляю з іншими людьми про причини та можливі шляхи вирішення міжнародних проблем, ніж пліткую про статки відомих людей.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>У наші дні я бачу мало шансів добре працювати навіть на "інтелектуальній" роботі, якщо не знаєш правильних людей.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Найчастіше, більше роздумів, призводить лише до більшої кількості помилок.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Мені не подобається брати на себе відповідальність за вирішення ситуації, яка вимагає багато обдумування.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я ціную можливість виявити сильні та слабкі сторони моїх власних міркувань.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Після виконання завдання, яке вимагало великих розумових зусиль, я відчуваю радше полегшення, ніж задоволення.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Мислити – це задоволення не для мене.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я намагаюся передбачати й уникати ситуацій, в яких є ймовірність того, що доведеться напружувати мозок.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я не люблю відчувати відповідальність за те, що маю думати, що мені робити зі своїм життям. </b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я віддаю перевагу перегляду освітніх, а не розважальних програм.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Мені часто вдається вирішити складні проблеми, які я брався вирішувати.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я найкраще думаю тоді, коли люди навколо мене дуже розумні. </b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я не задоволений, якщо не думаю.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я вважаю за краще, щоб моє життя було наповнене головоломками, які потрібно  розгадати.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я б надав перевагу складним проблемам, а не простим.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Для мене краще просто знати відповідь, чим розуміти причини саме такої відповіді на проблему.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Коли я розбираюся з проблемою, для мене важливішим є те, як я бачу рішення, ніж те що думають і кажуть інші. </b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Мені достатньо, щоб щось працювало, і байдуже, як і чому це працює. </b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Незнання – це блаженство.</b> </text></question>
+<question type="scale" from="-4" to="4"><text><b>Я отримую задоволення, обмірковуючи проблему, навіть якщо результати моїх роздумів не впливатимуть на її розв’язання.</b> </text></question>
+</stickytext>
+
+ <!-- фредер  -->
+ 
+<question type="number" id="problem_1_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_2_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_1_try_1</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_1", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_1_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Спроба 2</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_2_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_1_try_2</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_2", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_1_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Спроба 3</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="problem_2_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_1_try_3</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_3", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_1_success">
+    <text>Це вірний розвязок</text>
+    <answer>Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+</question>
+
+<question type="number" id="problem_2_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Якщо для створення 5 віджетів 5 машин займає 5 хвилин, скільки часу знадобиться 100 машинам, щоб зробити 100 віджетів?</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_2_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_3_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_2_try_1</load>
+        <load>problem_2_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_2_try_1", "input1") == 5)
+                API.goto("problem_2_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_2_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Якщо для створення 5 віджетів 5 машин займає 5 хвилин, скільки часу знадобиться 100 машинам, щоб зробити 100 віджетів?</p><p>Спроба 2</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_2_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_3_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_2_try_2</load>
+        <load>problem_2_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_2_try_2", "input1") == 5)
+                API.goto("problem_2_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_2_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Якщо для створення 5 віджетів 5 машин займає 5 хвилин, скільки часу знадобиться 100 машинам, щоб зробити 100 віджетів?</p><p>Спроба 3</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_2_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="problem_3_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_2_try_3</load>
+        <load>problem_2_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_2_try_3", "input1") == 5)
+                API.goto("problem_2_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_2_success">
+    <text>Це вірний розвязок</text>
+    <answer>Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+</question>
+
+<question type="number" id="problem_3_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>В озері є ділянка лілій. З кожним днем пластир подвоюється. Якщо пляма покриє все озеро за 48 днів, скільки часу знадобиться, щоб пляма покрило половину озера?</p><p>Скільки днів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_3_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_4_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_3_try_1</load>
+        <load>problem_3_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_3_try_1", "input1") == 47)
+                API.goto("problem_3_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_3_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>В озері є ділянка лілій. З кожним днем пластир подвоюється. Якщо пляма покриє все озеро за 48 днів, скільки часу знадобиться, щоб пляма покрило половину озера?</p><p>Спроба 2</p><p>Скільки днів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_3_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_4_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_3_try_2</load>
+        <load>problem_3_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_3_try_2", "input1") == 47)
+                API.goto("problem_3_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_3_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>В озері є ділянка лілій. З кожним днем пластир подвоюється. Якщо пляма покриє все озеро за 48 днів, скільки часу знадобиться, щоб пляма покрило половину озера?</p><p>Спроба 3</p><p>Скільки днів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_3_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="problem_4_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_3_try_3</load>
+        <load>problem_3_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_3_try_3", "input1") == 47)
+                API.goto("problem_3_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_3_success">
+    <text>Це вірний розвязок</text>
+    <answer>Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+</question>
+
+<question type="number" id="problem_4_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>т4</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_4_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_4_try_1</load>
+        <load>problem_4_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_4_try_1", "input1") == 5)
+                API.goto("problem_4_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_4_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>т4</p><p>Спроба 2</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_4_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_4_try_2</load>
+        <load>problem_4_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_4_try_2", "input1") == 5)
+                API.goto("problem_4_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_4_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>т4</p><p>Спроба 3</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_4_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_4_try_3</load>
+        <load>problem_4_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_4_try_3", "input1") == 5)
+                API.goto("problem_4_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="context" id="problem_4_success">
+    <text>Це вірний розвязок</text>
+</question>
+
+<question type="context" id="after_problems"><text><p>Опитування</p></text></question>
+
+яяяяяяяяяяяя
+
+
+<question type="number" id="problem_1_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_2_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_1_try_1</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_1", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_1_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Спроба 2</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_2_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_1_try_2</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_2", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_1_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Спроба 3</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="problem_2_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_1_try_3</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_3", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_1_success">
+    <text>Це вірний розвязок</text>
+    <answer>Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+</question>
+
+<question type="number" id="problem_2_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Якщо для створення 5 віджетів 5 машин займає 5 хвилин, скільки часу знадобиться 100 машинам, щоб зробити 100 віджетів?</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_2_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_3_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_2_try_1</load>
+        <load>problem_2_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_2_try_1", "input1") == 5)
+                API.goto("problem_2_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_2_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Якщо для створення 5 віджетів 5 машин займає 5 хвилин, скільки часу знадобиться 100 машинам, щоб зробити 100 віджетів?</p><p>Спроба 2</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_2_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_3_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_2_try_2</load>
+        <load>problem_2_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_2_try_2", "input1") == 5)
+                API.goto("problem_2_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_2_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Якщо для створення 5 віджетів 5 машин займає 5 хвилин, скільки часу знадобиться 100 машинам, щоб зробити 100 віджетів?</p><p>Спроба 3</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_2_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="problem_3_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_2_try_3</load>
+        <load>problem_2_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_2_try_3", "input1") == 5)
+                API.goto("problem_2_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_2_success">
+    <text>Це вірний розвязок</text>
+    <answer>Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+</question>
+
+<question type="number" id="problem_3_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>В озері є ділянка лілій. З кожним днем пластир подвоюється. Якщо пляма покриє все озеро за 48 днів, скільки часу знадобиться, щоб пляма покрило половину озера?</p><p>Скільки днів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_3_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_4_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_3_try_1</load>
+        <load>problem_3_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_3_try_1", "input1") == 47)
+                API.goto("problem_3_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_3_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>В озері є ділянка лілій. З кожним днем пластир подвоюється. Якщо пляма покриє все озеро за 48 днів, скільки часу знадобиться, щоб пляма покрило половину озера?</p><p>Спроба 2</p><p>Скільки днів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_3_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="problem_4_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_3_try_2</load>
+        <load>problem_3_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_3_try_2", "input1") == 47)
+                API.goto("problem_3_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_3_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>В озері є ділянка лілій. З кожним днем пластир подвоюється. Якщо пляма покриє все озеро за 48 днів, скільки часу знадобиться, щоб пляма покрило половину озера?</p><p>Спроба 3</p><p>Скільки днів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_3_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="problem_4_try_1">Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_3_try_3</load>
+        <load>problem_3_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_3_try_3", "input1") == 47)
+                API.goto("problem_3_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_3_success">
+    <text>Це вірний розвязок</text>
+    <answer>Перейти до наступної задачі</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+</question>
+
+<question type="number" id="problem_4_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>т4</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_4_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_4_try_1</load>
+        <load>problem_4_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_4_try_1", "input1") == 5)
+                API.goto("problem_4_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_4_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>т4</p><p>Спроба 2</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_4_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_4_try_2</load>
+        <load>problem_4_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_4_try_2", "input1") == 5)
+                API.goto("problem_4_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_4_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>т4</p><p>Спроба 3</p><p>Скільки хвилин?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_4_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="after_problems">Повернутись до опитування</answer>
+    <script>
+        <load>problem_4_try_3</load>
+        <load>problem_4_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_4_try_3", "input1") == 5)
+                API.goto("problem_4_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="context" id="problem_4_success">
+    <text>Це вірний розвязок</text>
+</question>
+
+<question type="context" id="after_problems"><text><p>Опитування</p></text></question>
+
+ <!-- іат -->
+
+	<question type="context" id="iat1">
+		<text>
+			
+			<p><b></b></p>
+			<p><b>У наступному етапі  вашого власного самодослідження для встановлення перспектив професійного самоздійснення вам буде представлено набір елементів (слів чи зображень), які треба посортувати за категоріями.</b></p>
+			<p>Це завдання вимагає діяти якомога швидше, допускаючи при цьому якомога менше помилок. Якщо виконувати завдання заповільно або допускати забагато помилок, доведеться повторювати його виконання. </p>
+			<p>Етап сортнування зазвичай займає 3-7 хвилин. </p>
+			<p><b>Нижче розташовано список, що містить назви категорій і елементи, які належать до кожної з них. Роздивіться їх уважно</b></p>			
+			
+			<table id="axises">
+				<tr>
+					<th>Категорія</th>
+					<th>Елемент</th>
+				</tr>
+			</table>
+		</text>
+		<script>
+			<beforecreate>
+				API.fillAxisReview(1, 2, 10, 11, '#axises');
+			</beforecreate>
+		</script>
+	</question>
+	<question type="context">
+		<text>
+			<h2>Майте на увазі!</h2>
+			<ul>
+				<li>Назви категорій у верхніх кутах екрану підкажуть Вам для яких слів чи зображень яку клавішу треба натискати.</li>
+				<li>Кожне слово чи зображення відноситься тільки до однієї категорії. Тому їх досить просто сортувати.</li>
+				<li>Діяти треба якомога швидше.</li>
+				<li>Будьте готові, що зробите кілька помилок через високу швидкість. Це нормально.</li>
+				<li>Для найкращого результату не відволікайтеся і зосередьтеся.</li>
+				<li>Тримайте мишу двома руками кнопками до себе. Поставте великі пальці правої та лівої руки на праву і ліву кнопки миші (див. зображення).</li></ul>
+		</text>
+	</question>
+	<question type="iat">
+		<beforecreate>
+			id_attr_1 = 1;
+			id_attr_2 = 2;
+			id_targ_1 = 10;
+			id_targ_2 = 11;
+		</beforecreate>
+	</question>
+	<question type="context">
+		<text>Дякуємо за співпрацю у  модулі 2-1!</text>
+	</question>
+</questionary>

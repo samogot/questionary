@@ -1,0 +1,21 @@
+<questionary lang="ukr" xmlns="https://questionary.iris-psy.org.ua/schema2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://questionary.iris-psy.org.ua/schema2 https://questionary.iris-psy.org.ua/questionary2.xsd">
+	<!-- перевір кодування  -->
+	
+	<question type="multiselect" max="4">
+		<text>
+			<p>	Відмітьте, наскільки ви володієте цим терміном соціальної психології, обравши потрібні варіанти відповіді (не більше 4-х)	</p>
+			<ul>
+				<li>
+					<b>	actor–observer bias (помилка спостерігача)	</b>
+				</li>
+			</ul>
+		</text>
+		<answer>інтуітивно розумію </answer>
+		<answer>знаю людину, в якої можу запитати</answer>
+		<answer>знаю, як коректно дослідити через ші</answer>
+		<answer>знаю автора терміну, історію виникнення</answer>
+		<answer>можу самостійно сформулювати визначення</answer>
+		<answer>використовую у власному професійному дискурсі  </answer>
+		<answer>ставлю в план вивчення</answer>
+	</question>
+</questionary>

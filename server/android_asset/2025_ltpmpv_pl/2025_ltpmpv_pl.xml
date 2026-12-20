@@ -1,0 +1,595 @@
+<questionary lang="ukr" xmlns="https://questionary.iris-psy.org.ua/schema2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://questionary.iris-psy.org.ua/schema2 https://questionary.iris-psy.org.ua/questionary2.xsd">
+	<!-- перевір кодування utf-8 -->
+	<!--ВСТУП-->
+	<!--правильно 01 -->
+	<question type="context">
+		<text>
+			<p>Drogi przyjacielu/przyjaciółko!</p>
+			<p>Dziękujemy za zgodę na udział w badaniu.</p>
+			<p>Badanie będzie składało się z trzech bloków – ankiety wprowadzającej, oceny zdjęć i ankiety końcowej.</p>
+			<p>Rozpoczynasz pierwszy blok badania.</p>
+			<p>Zostanie Ci zadane kilka pytań dotyczących Ciebie i Twoich stresujących sytuacji w ciągu ostatniego miesiąca, a także Twojego stanu emocjonalnego w tej chwili.</p>
+			<p>Trzy zdjęcia z małymi postaciami, które zobaczysz później, pomogą Ci ocenić Twój obecny stan.</p>
+			<p>(W ten sposób będziesz wykorzystywać te postaci w drugim bloku, aby ocenić jaki wpływ miało oglądane zdjęcie na Twój stan).</p>
+			<p>Możesz zadać prowadzącemu pytania, jeśli czegoś nie rozumiesz w kwestionariuszu. Jeśli rozumiesz te instrukcje, naciśnij „OK”.</p>
+		</text>
+	</question>
+	<!--БЛОК 2. Демографічна довідка-->
+	<question type="select">
+		<text>
+			<p>Na początek zaznacz odpowiedzi na kilka pytań wprowadzających:</p>
+			<p>Twoja płeć</p>
+		</text>
+		<answer>mężczyzna</answer>
+		<answer>kobieta</answer>
+		<answer>inna</answer>
+		<answer>nie chcę odpowiadać</answer>
+	</question>
+	<question type="scale" from="14" to="90">
+		<text>
+			<p>
+				<b>Twój wiek</b>
+			</p>
+			<p>Podaj wiek</p>
+			<p>
+				<i>14 oznacza – 14 i mniej, dowolna inna liczba – Twój wiek, ile pełnych masz lat. Jeśli masz ponad 89 lat, wybierz 90.</i>
+			</p>
+		</text>
+	</question>
+	<question type="select">
+		<text>
+			<p>Proszę wybrać odpowiednią odpowiedź:</p>
+			<p>Twój poziom wykształcenia</p>
+		</text>
+		<answer>niepełne średnie</answer>
+		<answer>średnie</answer>
+		<answer>w trakcie wyższego</answer>
+		<answer>wyższe</answer>
+		<answer>stopień naukowy</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Jeżeli jesteś studentem, wpisz cyframi, na którym roku studiów jesteś:</p>
+		</text>
+		<subquestion type="select">
+			<answer>nie jestem studentem</answer>
+			<answer>student studiów licencjackich </answer>
+			<answer>student studiów jednolitych magisterskich</answer>
+			<answer>student studiów doktoranckich</answer>
+		</subquestion>
+		<subquestion type="number">
+			<input placeholder="napisz rok studiów"/>
+		</subquestion>
+	</question>
+	<question>
+		<text>
+			<p>Twoje aktualne miejsce zamieszkania (w Polsce)</p>
+		</text>
+		<subquestion type="select">
+			<answer>wieś</answer>
+			<answer>miasto do 50 tys.</answer>
+			<answer>miasto od 50 tys.do 100 tys.</answer>
+			<answer>miasto od 100 tys.do 500 tys.</answer>
+			<answer>miasto powyżej 500 tys.</answer>
+			<answer>stolica</answer>
+		</subquestion>
+		<subquestion type="text">
+			<text>
+				<p>Wpisz nazwę miejscowości, w której obecnie mieszkasz w Polsce</p>
+			</text>
+			<input placeholder="napisz"/>
+		</subquestion>
+	</question>
+	<question>
+		<text>
+			<p>Jeśli pochodzisz z Ukrainy, prosimy o podanie miejsca zamieszkania na Ukrainie.</p>
+		</text>
+		<subquestion type="select">
+			<answer>stolica</answer>
+			<answer>duże miasto (powyżej 50 tys.)</answer>
+			<answer>małe miasto (poniżej 50 tys.)</answer>
+			<answer>wieś</answer>
+			<answer>mieszkam w innym kraju</answer>
+		</subquestion>
+		<subquestion type="text">
+			<text>
+				<p>Wpisz nazwę swojej miejscowości w Ukrainie</p>
+			</text>
+			<input placeholder="napisz"/>
+		</subquestion>
+	</question>
+	<question type="select">
+		<text>
+			<p>Jeżeli pochodzisz z Ukrainy, wybierz region, w którym wcześniej mieszkałeś.</p>
+			<p>Jeśli nie mieszkałeś/aś w Ukrainie, wybierz ostatnią odpowiedź na liście.</p>
+		</text>
+		<answer>1. Autonomiczna Republika Krymu</answer>
+		<answer>2. Obwód winnicki</answer>
+		<answer>3. Obwód wołyński</answer>
+		<answer>4. Obwód dniepropietrowski</answer>
+		<answer>5. Obwód doniecki</answer>
+		<answer>6. Obwód żytomierski</answer>
+		<answer>7. Obwód zakarpacki</answer>
+		<answer>8. Obwód zaporoski</answer>
+		<answer>9. Obwód iwanofrankowski</answer>
+		<answer>10. Obwód kijowski</answer>
+		<answer>11. Obwód kirowohradzki</answer>
+		<answer>12. Obwód ługański</answer>
+		<answer>13. Obwód lwowski</answer>
+		<answer>14. Obwód mikołajowski</answer>
+		<answer>15. Obwód odeski</answer>
+		<answer>16. Obwód połtawski</answer>
+		<answer>17. Obwód rówieński</answer>
+		<answer>18. Obwód sumski</answer>
+		<answer>19. Obwód tarnopolski</answer>
+		<answer>20. Obwód charkowski</answer>
+		<answer>21. Obwód chersoński</answer>
+		<answer>22. Obwód chmielnicki</answer>
+		<answer>23. Obwód czerkaski</answer>
+		<answer>24. Obwód czerniowiecki</answer>
+		<answer>25. Obwód czernihowski</answer>
+		<answer>mieszkam w innym kraju</answer>
+	</question>
+	<question type="select">
+		<text>Zawód</text>
+		<answer>pracownik przemysłu</answer>
+		<answer>pracownik rolny</answer>
+		<answer>pracownik sektora usługowego</answer>
+		<answer>urzędnik państwowy</answer>
+		<answer>pracownik oświaty</answer>
+		<answer>pracownik nauki, kultury, służby zdrowia</answer>
+		<answer>student, uczeń</answer>
+		<answer>przedsiębiorca</answer>
+		<answer>żołnierz (ABW, AW, SKW,inny)</answer>
+		<answer>emeryt</answer>
+		<answer>obecnie nie pracuję</answer>
+		<answer>gospodyni domowa/opiekunka (opiekun)</answer>
+		<answer>Inny<input placeholder="napisz"/>
+		</answer>
+	</question>
+	<!--БЛОК 3. Скринінг ПТСР - 5 питань Primary Care PTSD Screen for DSM-5 (PC-PTSD-5) і одне 6 питання сформульоване і додане мною -->
+	<question type="select">
+		<text>
+			<p>Poniższe pytania dotyczą Twojego stanu psychicznego.</p>
+			<p>Oto problemy i dolegliwości, które czasami pojawiają się w odpowiedzi na stresujące doświadczenia życiowe.</p>
+			<p>Proszę wskazać, czy  problem ten Cię dotyczył<b>w ciągu ostatniego miesiąca.</b>.</p>
+			<p>1.<b>Czy śniły Ci się koszmary senne związane z wydarzeniami, których doświadczyłeś/aś lub o których myślałeś/aś, nawet gdy tego nie chciałeś/aś?</b>
+			</p>
+		</text>
+		<answer>tak</answer>
+		<answer>nie</answer>
+		<answer>trudno powiedzieć</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Proszę wskazać, czy  problem ten Cię dotyczył w ciągu ostatniego miesiąca.</p>
+			<p>2.<b>Czy starałeś/aś się nie myśleć o wydarzeniu(ach), którego(ych) doświadczyłeś(aś) lub zrobiłeś(aś) wszystko, co możliwe, aby unikać sytuacji, które mogłyby Ci o nim(ich) przypominać?</b>
+			</p>
+		</text>
+		<answer>tak</answer>
+		<answer>nie</answer>
+		<answer>trudno odpowiedzieć</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Proszę wskazać, czy  problem ten Cię dotyczył w ciągu ostatniego miesiąca.</p>
+			<p>3.<b>Czy cały czas byłeś/aś czujny/a, nie mogłeś/aś się zrelaksować, byłeś/aś ostrożny/a lub łatwo się przestraszałeś/aś?</b>
+			</p>
+		</text>
+		<answer>tak</answer>
+		<answer>nie</answer>
+		<answer>trudno odpowiedzieć</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Proszę wskazać, czy  problem ten Cię dotyczył w ciągu ostatniego miesiąca.</p>
+			<p>4.<b>Czy czułeś/aś się otępiały/a lub odizolowany/a od ludzi, zajęć lub otoczenia?</b>
+			</p>
+		</text>
+		<answer>tak</answer>
+		<answer>nie</answer>
+		<answer>trudno odpowiedzieć</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Proszę wskazać, czy  problem ten Cię dotyczył w ciągu ostatniego miesiąca.</p>
+			<p>
+				<b>5.Czy czułeś/aś się winny lub nie mogłeś/aś przestać obwiniać siebie lub innych za zdarzenia, których doświadczyłeś/aś, lub za jakiekolwiek problemy, które te zdarzenia wywołały?</b>
+			</p>
+		</text>
+		<answer>tak</answer>
+		<answer>nie</answer>
+		<answer>trudno odpowiedzieć</answer>
+	</question>
+	<!--БЛОК 4. Оцінка важкості симптомів ПТСР - 5 питань кластера В (інтрузії) з PCL-C, що використано як індекс ПТСР в соціологічному репрезентативному опитуванні ІС в жлвтні 2023 р. -->
+	<question type="select" id="ptsd_1">
+		<text>
+			<p>Kolejne pytania dotyczą również Twojego stanu psychicznego. Przedstawiono tu problemy i dolegliwości, które czasami pojawiają się w odpowiedzi na stresujące doświadczenia życiowe.</p>
+			<p>Proszę wybrać odpowiednią odpowiedź, aby wskazać, JAK bardzo dany problem dokuczał Ci w ciągu ostatniego miesiąca.</p>
+			<p>1.<b>Powtarzały się niepokojące wspomnienia, myśli lub wyobrażenia związane ze stresującym doświadczeniem z przeszłości.</b>
+			</p>
+		</text>
+		<answer>Nigdy</answer>
+		<answer>Prawie nigdy</answer>
+		<answer>Czasami</answer>
+		<answer>Dość często</answer>
+		<answer>Bardzo często</answer>
+		<answer>Trudno powiedzieć</answer>
+	</question>
+	<question type="select" id="ptsd_2">
+		<text>
+			<p>Proszę wybrać właściwą odpowiedź, która wskaże, JAK bardzo dany problem dokuczał Panu/Pani w ciągu ostatniego miesiąca.</p>
+			<p>2.<b>Powtarzały się niepokojące sny o stresujących doświadczeniach z przeszłości.</b>
+			</p>
+		</text>
+		<answer>Nigdy</answer>
+		<answer>Prawie nigdy</answer>
+		<answer>Czasami</answer>
+		<answer>Dość często</answer>
+		<answer>Bardzo często</answer>
+		<answer>Trudna odpowiedź</answer>
+	</question>
+	<question type="select" id="ptsd_3">
+		<text>
+			<p>Proszę wybrać właściwą odpowiedź, która wskaże, JAK bardzo dany problem dokuczał Panu/Pani w ciągu ostatniego miesiąca.</p>
+			<p>3.<b>Pojawiały się nagłe uczucia, jakby stresujące wydarzenie miało miejsce ponownie (lub zachowywałeś/aś  się tak, jakbyś ponownie to przeżywał/a).</b>
+			</p>
+		</text>
+		<answer>Nigdy</answer>
+		<answer>Prawie nigdy</answer>
+		<answer>Czasami</answer>
+		<answer>Dość często</answer>
+		<answer>Bardzo często</answer>
+		<answer>Trudna odpowiedź</answer>
+	</question>
+	<question type="select" id="ptsd_4">
+		<text>
+			<p>Proszę wybrać właściwą odpowiedź, która wskaże, JAK bardzo dany problem dokuczał Panu/Pani w ciągu ostatniego miesiąca.</p>
+			<p>4.<b>Poczułeś/aś  się bardzo zdenerwowany/a, gdy coś przypomniało ci stresujące zdarzenie z przeszłości.</b>
+			</p>
+		</text>
+		<answer>Nigdy</answer>
+		<answer>Prawie nigdy</answer>
+		<answer>Czasami</answer>
+		<answer>Dość często</answer>
+		<answer>Bardzo często</answer>
+		<answer>Trudna odpowiedź</answer>
+	</question>
+	<question type="select" id="ptsd_5">
+		<text>
+			<p>Proszę wybrać właściwą odpowiedź, która wskaże, JAK bardzo dany problem dokuczał Panu/Pani w ciągu ostatniego miesiąca.</p>
+			<p>5.<b>Wystąpiły reakcje fizjologiczne (np. kołatanie serca, problemy z oddychaniem lub pocenie się), gdy coś przypomniało Ci stresujące doświadczenie z przeszłości.</b>
+			</p>
+		</text>
+		<answer>Nigdy</answer>
+		<answer>Prawie nigdy</answer>
+		<answer>Czasami</answer>
+		<answer>Dość często</answer>
+		<answer>Bardzo często</answer>
+		<answer>Trudna odpowiedź</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Proszę wybrać właściwą odpowiedź, która wskaże, JAK bardzo dany problem dokuczał Panu/Pani w ciągu ostatniego miesiąca.</p>
+			<p>6.<b>Czułeś/aś  się całkowicie wyczerpany/a i bezwartościowy/a, niezdolny/a do odzyskania sił i poczucia bycia użytecznym.</b>
+			</p>
+		</text>
+		<answer>Nigdy</answer>
+		<answer>Prawie nigdy</answer>
+		<answer>Czasami</answer>
+		<answer>Dość często</answer>
+		<answer>Bardzo często</answer>
+		<answer>Trudno powiedzieć</answer>
+	</question>
+	<!--БЛОК 5. Оцінка mediatrauma - 5 питань з IMES для підлітків -->
+	<question type="context">
+		<text>
+			<p>Czasami zdarza się, że to, co widzisz na ekranie – smartfona, komputera lub telewizora – wzbudza w Tobie emocje. Będzie kilka pytań na ten temat. Oceń, jak często to się zdarzało, w 5-stopniowej skali, gdzie 1 oznacza nigdy lub bardzo rzadko, a 5 – bardzo często. Im wyższa wartość, tym częściej zdarzyło Ci się to w ciągu ostatniego miesiąca.</p>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5" id="media_1">
+		<text>
+			<p>Jak często to się zdarzało:</p>
+			<p>
+				<b>Kiedy oglądam film, mam wrażenie, że dzieje się to naprawdę.</b>
+			</p>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5" id="media_2">
+		<text>
+			<p>Jak często to się zdarzało:</p>
+			<p>
+				<b>Kiedy nie oglądam już filmu, a wydaje mi się, że dalej jest przed moimi oczami</b>
+			</p>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5" id="media_3">
+		<text>
+			<p>Jak często to się zdarzało:</p>
+			<p>
+				<b>Kiedy nie słucham już dźwięku, ale wydaje mi się, że dalej odtwarza się on w mojej głowie</b>
+			</p>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5" id="media_4">
+		<text>
+			<p>Jak często to się zdarzało:</p>
+			<p>
+				<b>Bardzo przeżywam lub smucę się z powodu tego, co widzę na ekranie w filmie.</b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5" id="media_5">
+		<text>
+			<p>Jak często to się zdarzało:</p>
+			<p>
+				<b>Nie chcę myśleć o tym, co widziałem/am, ale dalej chodzi mi to po głowie.</b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5">
+		<text>
+			<p>Jak często to się zdarzało:</p>
+			<p>
+				<b>Przyśniło mi się to, co widziałem/am na ekranie.</b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5">
+		<text>
+			<p>Jak często, to co widziałeś/aś w mediach w ciągu ostatniego miesiąca:</p>
+			<p>
+				<b>bardzo zasmucało </b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5">
+		<text>
+			<p>Jak często, to co widziałeś/aś w mediach w ciągu ostatniego miesiąca:</p>
+			<p>
+				<b>było straszne, przerażające lub niepokojące</b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5">
+		<text>
+			<p>Jak często, to co widziałeś/aś w mediach w ciągu ostatniego miesiąca:</p>
+			<p>
+				<b>wzmacniało poczucie bezradności lub beznadziejności </b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5">
+		<text>
+			<p>Jak często, to co widziałeś/aś w mediach w ciągu ostatniego miesiąca:</p>
+			<p>
+				<b>wywołało gniew, wściekłość</b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5">
+		<text>
+			<p>Jak często, to co widziałeś/aś w mediach w ciągu ostatniego miesiąca:</p>
+			<p>
+				<b>wywołało wstyd, było żenujące</b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5">
+		<text>
+			<p>Jak często, to co widziałeś/aś w mediach w ciągu ostatniego miesiącah:</p>
+			<p>
+				<b>wywołało współczucie, było kogoś szkoda </b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<question type="scale" from="1" to="5">
+		<text>
+			<p>Jak często, to co widziałeś/aś w mediach w ciągu ostatniego miesiąca:</p>
+			<p>
+				<b>cieszyło, było miłe</b>
+			</p>
+			<p/>
+			<p/>
+		</text>
+	</question>
+	<!--БЛОК 6. Інструкції. Знайомство з процедурою і самооцінювання стану SAM -->
+	<question type="context">
+		<text>
+			<p>Dziękuję za odpowiedzi.</p>
+			<p>Ostatnia część tego kwestionariusza przygotuje Cię do kolejnego bloku badania.</p>
+			<p>Zapraszamy do zapoznania się z zasadami oceny zdjęć, które zostaną zaprezentowane w kolejnym, drugim bloku.</p>
+			<p>Na początku na krótko – przez 7 sekund – zostanie wyświetlone zdjęcie.</p>
+			<p>Następnie zostaniesz poproszony o konsekwentną ocenę wpływu każdego zdjęcia na Twój stan za pomocą trzech skal graficznych z postaciami. Następnie poprosimy Cię o komentarze do zdjęcia, o to, jak je rozumiesz, jakie pytania Ci się nasuwają na jego temat. Później zostanie przedstawiony tytuł  i krótka historia zdjęcia.</p>
+			<p>Ocena graficzna będzie wyglądać następująco. Na ekranie zostaną wyświetlone obrazy postaci, które reprezentują przeciwne bieguny stanów psychicznych. Obrazy postaci różnią się od siebie i są ułożone w taki sposób, że tworzą skalę od jednego bieguna do drugiego. Użyjesz ich, aby ocenić swoje samopoczucie po obejrzeniu każdego zdjęcia.</p>
+			<p>Nie ma odpowiedzi dobrych ani złych, liczy się Twoja ocena.</p>
+			<p>Będą trzy zestawy postaci do oceny każdego zdjęcia.</p>
+			<p>Przyjrzyjmy się im. Gotowy/a? Kliknij OK.</p>
+		</text>
+	</question>
+	<!--БЛОК 6. Самооцінювання стану SAM -->
+	<question type="select">
+		<text>
+			<p>Pierwszy zestaw to skala<b> „NIESZCZĘŚLIWY-SZCZĘŚLIWY”</b>, co jest wyrażane przez obraz zmarszczonych brwi na jednym biegunie skali i uśmiech na drugim. Uśmiech to uczucie szczęścia, na drugim biegunie – uczucie nieszczęścia.</p>
+			<p>Jeśli czujesz się osobą szczęśliwą, zadowoloną, pełną nadziei, możesz to wyrazić, wybierając odpowiednią postać z uśmiechem.</p>
+			<p>Przeciwny koniec skali odzwierciedla to, jak czujesz się całkowicie nieszczęśliwy, rozdrażniony, niezadowolony, melancholijny lub zrozpaczony, albo strasznie znudzony. Możesz wskazać, że jesteś całkowicie nieszczęśliwy, wybierając postać ze zmarszczonymi brwiami.</p>
+			<p>Postacie pozwalają opisać pośrednie uczucia przyjemności. Jeśli czujesz się całkowicie neutralny – ani radość, ani smutek (ani szczęśliwy, ani nieszczęśliwy) – wybierz postać znajdującą się w środku zestawu.</p>
+			<p>Do celów szkoleniowych<b>proszę oceń teraz swój stan</b>, zanim zaczniesz oglądać zdjęcia.</p>
+			<p>Po wybraniu żądanej figury zostanie ona podświetlona. Gdy upewnisz się, że odpowiednia postać jest podświetlona, ​​naciśnij przycisk OK.</p>
+			<p>Pamiętaj, że po naciśnięciu przycisku OK nie będziesz mógł wrócić i zmienić swojego wyboru. Nie używaj przycisku „Wstecz” (Back Space ani innej kombinacji klawiszy), ponieważ program go nie obsługuje. Będziesz musiał ponownie wejść do testu, klikając link „Kontynuuj kwestionariusz”.</p>
+			<p>	Jeśli rozumiesz instrukcje,<b> wybierz postać, która odpowiada Twojemu aktualnemu stanowi emocjonalnemu: od „jest mi nieprzyjemnie, jestem niezadowolony/a, zły/a” do „jest mi przyjemnie, jestem szczęśliwy/a, zachwycony/a”</b>	i naciśnij OK.</p>
+		</text>
+		<answer>
+			<image width="100">sam_p_1.png		</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_2.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_3.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_4.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_5.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_6.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_7.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_8.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_p_9.png</image>
+		</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Drugi zestaw to skala<b> „SPOKÓJ-POBUDZENIE”</b>, co jest wyrażane przez obraz postaci z różną ilością energii w środku. Na jednym biegunie skali – uczucie spokoju, na drugim – wybuchowe napięcie.</p>
+			<p>Spójrz, na jednym końcu skali znajduje się stan, w którym odczuwasz podniecenie, ekscytację, szaleństwo, nerwowość, napięcie, niepokój.</p>
+			<p>Jeśli odczuwasz bardzo silne wzburzenie, wybierz skrajną postać po prawej stronie w rzędzie, która jest narysowana tak, jakby „eksplodowała od środka”.</p>
+			<p>Na drugim końcu skali znajduje się stan, w którym odczuwasz się całkowicie zrelaksowany, brak pobudzenia, spokój, ospałość, otępiałość, zmęczenie, wyczerpanie, senność, brak entuzjazmu.</p>
+			<p>Możesz wskazać, że czujesz się całkowicie spokojny, wybierając skrajną postać po lewej stronie. Podobnie jak w przypadku skali „nieszczęśliwy-szczęśliwy”, możesz wskazać poziomy pośrednie, wybierając dowolną z pozostałych postaci. Jeśli nie jesteś ani całkowicie podekscytowany, ani całkowicie spokojny, wybierz postać pośrodku linii.</p>
+			<p>W drugim bloku badania, za pomocą rysunków, ocenisz swój stan po obejrzeniu zdjęcia.</p>
+			<p>A teraz<b> oceń swój obecny stan</b>, przed rozpoczęciem przeglądania zdjęć.</p>
+			<p>	Po dokonaniu wyboru postać zostanie ona podświetlona. Gdy upewnisz się, że odpowiednia postać jest podświetlona, naciśnij przycisk OK.</p>
+			<p>	Nie używaj przycisku „Wstecz”.</p>
+			<p>	Jeśli zrozumiałeś/aś instrukcję, <b>	wybierz postać, który odpowiada Twojemu aktualnemu stanowi: od „Jestem spokojny/a, zrelaksowany/a, śpiący/a” do „Jestem zdenerwowany/a, aktywny/a, czujny/a”</b>	i kliknij OK.</p>
+				
+			
+		</text>
+		<answer>
+			<image width="100">sam_a_1.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_2.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_3.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_4.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_5.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_6.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_7.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_8.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_a_9.png</image>
+		</answer>
+	</question>
+	<question type="select">
+		<text>
+			<p>Trzeci zestaw to skala<b> „BEZRADNY – WPŁYWOWY”</b>, co jest odzwierciedlone w obrazie rozmiarów sylwetki. Na jednym końcu skali znajduje się poczucie całkowitej kontroli nad sytuacją (duża postać), a na drugim – poczucie całkowitego braku kontroli (mała postać).</p>
+			<p>Spójrz, na jednym końcu skali postaci odzwierciedlają uczucia, które pojawiają się, gdy jesteś całkowicie kontrolowany/a, jesteś pod wpływem, opieką, czujesz uległość, ktoś tobą kieruje, jesteś prowadzony/a. To jest biegun, który odpowiada poczuciu bezradności, braku kontroli. Jest to przedstawione za pomocą małej postaci</p>
+			<p>Na drugim końcu tej skali znajduje się stan dominacji, kiedy miałeś/aś całkowitą kontrolę, czułeś/aś wpływowy/a, ważny/a, dominujący/a, autonomiczny/a. Ten stan charakteryzuje się całkowitą kontrolą, kiedy czujesz, że kontrolujesz sytuację, masz na nią wpływ. Możesz wskazać, że czujesz swoją dominację, wybierając największą postać.</p>
+			<p>Wybieraj większe postacie, gdy czujesz się ważny/a i wpływowy/a, a mniejsze, gdy czujesz, że jesteś kontrolowany/a i bez wpływu.</p>
+			<p>W drugim bloku badania ocenisz wpływ zdjęcia za pomocą postaci, które odzwierciedlą Twój stan po obejrzeniu zdjęcia.</p>
+			<p>A teraz<b>ocena obecnego stanu</b>, zanim zaczniesz oglądać zdjęcia.</p>
+			<p>Po dokonaniu wyboru postać zostanie podświetlona. Gdy będziesz pewien, że odpowiednia postać jest podświetlona, ​​naciśnij przycisk OK.</p>
+			<p>	Nie używaj przycisku Wstecz.</p>
+			<p>	Jeśli rozumiesz instrukcje,<b>wybierz postać, który odpowiada Twojemu obecnemu stanowi: od „to nie jest pod moją kontrolą, nie mam na to wpływu” do „wszystko jest pod kontrolą, mam na to wpływ”</b>	i naciśnij OK.</p>
+		</text>
+		<answer>
+			<image width="100">sam_d_1.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_2.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_3.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_4.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_5.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_6.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_7.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_8.png</image>
+		</answer>
+		<answer>
+			<image width="100">sam_d_9.png</image>
+		</answer>
+	</question>
+	<question type="context">
+		<text>
+			<p>Pierwszy blok badań został ukończony.</p>
+			<p>Na następnym etapie do oceny będą używane te same skale. Aby odpowiedzieć na pytanie o Twój stan emocjonalny, musisz wybrać nie postać, ale numer pod nią – od 1 do 9.</p>
+			<p>Prowadzący wyjaśni Ci szczegółowo, co będzie się działo w kolejnym bloku badania. Proszę pokazać mu ten komunikat kiedy wyświetli się na ekranie.</p>
+			<p>
+				<span id="extra_text"/>
+			</p>
+			<p>
+				<b>Bardzo dziękuję, przyjacielu/przyjaciółko, za udział w badaniu!</b>
+			</p>
+		</text>
+		<!--ФОРМУЛА умовного переходу. ЗАХИСТ ВІД РЕТРАВМАТИЗАЦІЇ. If Q 009=5 or Q 010=5 or Q 011=5 or Q 012=5 or Q 013=5 goto Якщо обираються відповіді "Дуже часто" в попередніх 5 запитаннях, то оцінка фотографій не пропонується. Перехід до блоку медіаспоживання. -->
+		<scripts>
+			<load>ptsd_1</load>
+			<load>ptsd_2</load>
+			<load>ptsd_3</load>
+			<load>ptsd_4</load>
+			<load>ptsd_5</load>
+			<load>media_1</load>
+			<load>media_2</load>
+			<load>media_3</load>
+			<load>media_4</load>
+			<load>media_5</load>
+			<beforecreate>
+				var ptsd_1 = API.getQuestValue('ptsd_1');
+				var ptsd_2 = API.getQuestValue('ptsd_2');
+				var ptsd_3 = API.getQuestValue('ptsd_3');
+				var ptsd_4 = API.getQuestValue('ptsd_4');
+				var ptsd_5 = API.getQuestValue('ptsd_5');
+				var media_1 = API.getQuestValue('media_1');
+				var media_2 = API.getQuestValue('media_2');
+				var media_3 = API.getQuestValue('media_3');
+				var media_4 = API.getQuestValue('media_4');
+				var media_5 = API.getQuestValue('media_5');
+				var $et = $('#extra_text');
+				if (ptsd_1==5 || ptsd_2==5 || ptsd_3==5 || ptsd_4==5 || ptsd_5==5) { 
+					$et.text('Poinformuj prezentera, że ​​JESTEŚ GOTOWY DO PRZEJŚCIA DO PODSTAWOWEJ RZECZYWISTOŚCI WIRTUALNEJ lub wyświetl ten komunikat systemowy. Jeśli wypełniłeś/aś ankietę zdalnie, możesz przesłać zrzut ekranu w dogodny dla siebie sposób.');
+				} else if (media_1*1 + media_2*1 + media_3*1 + media_4*1 + media_5*1 >15) {
+					$et.text('Poinformuj prezentera, że ​​JESTEŚ GOTOWY DO PRZEJŚCIA DO NEUTRALNEJ RZECZYWISTOŚCI WIRTUALNEJ lub wyświetl ten komunikat systemowy. Jeśli wypełniłeś ankietę zdalnie, możesz przesłać zrzut ekranu w dogodny dla siebie sposób.');
+				}
+			</beforecreate>
+		</scripts>
+	</question>
+</questionary>																																													

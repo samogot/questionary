@@ -1,0 +1,54 @@
+﻿<questionary lang="ukr">
+
+
+<question type="number" id="problem_1_try_1"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+    <script>
+        <load>problem_1_try_1</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_1", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_1_try_2"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Спроба 2 з 3</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_2_failure">
+    <text>Це не вірний розвязок</text>
+    <answer>Спробувати ще раз</answer>
+    <answer goto="after_problems">Меню</answer>
+    <script>
+        <load>problem_1_try_2</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_2", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="number" id="problem_1_try_3"><text><p>Ознайомтесь з завданням і дайте відповідь</p><p>Бита і м’яч коштують 1,10 доларів США. Бита коштує на $1,00 дорожче, ніж м’яч. Скільки коштує м'яч?</p><p>Спроба 3 з 3</p><p>Скільки центів?</p></text><input placeholder="напишіть число"/></question>
+<question type="select" id="problem_1_try_1_failure">
+    <text>Це не вірний розвязок</text>
+    <answer goto="after_problems">Меню</answer>
+    <script>
+        <load>problem_1_try_3</load>
+        <load>problem_1_success</load>
+        <beforecreate>
+            if (API.getQuestValue("problem_1_try_3", "input1") == 5)
+                API.goto("problem_1_success");
+        </beforecreate>
+    </script>
+</question>
+<question type="select" id="problem_1_success">
+    <text>Це вірний розвязок</text>
+    <answer goto="after_problems">Меню</answer>
+</question>
+
+
+<question type="context" id="after_problems"><text><p>Дякуємо Вам за  участь!</p></text></question>
+
+</questionary>
+

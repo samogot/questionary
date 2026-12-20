@@ -1,0 +1,299 @@
+﻿<questionary lang="ukr">
+    <question type="context">
+        <text>
+            <p>Ви на сторінці опитувальника академічної саморегуляції.</p>
+            <p>Опитувальник містить 4 блоки по вісім запитань в кожному – всього 32 запитання. Оцініть кожне з цих запитань за 4-бальною шкалою (&quot;не важливо – дуже важливо&quot;).</p>
+            <p>Запрошуємо відповісти на запитання опитувальника академічної саморегуляції.</p>
+            <hr/>
+            <p>Автори опитувальника – Ryan, R.M., &amp; Connell, J.P. (1986). Автор адаптації – Яцюк М. В. (Практична психологія і соціальна робота. – 2008. – № 4. – С. 45-47).</p>
+        </text>
+    </question>
+    <question type="context">
+        <text>
+            <p>Блок 1. Чому я виконую самостійну роботу з навчальних предметів?</p>
+            <p>1. Я хотів би, щоб викладач думав, що я хороший студент.</p>
+            <p>2. Я не хочу мати неприємності через невиконання завдань.</p>
+            <p>3. Мене це втішає (подобається).</p>
+            <p>4. Я погано себе почуваю, коли не виконую те, що маю зробити.</p>
+            <p>5. Я намагаюсь зрозуміти предмет.</p>
+            <p>6. Тому, що я повинен це зробити.</p>
+            <p>7. Мені подобається працювати над заданими завданнями.</p>
+            <p>8. Для мене важливо їх виконувати.</p>
+        </text>
+    </question>
+    <stickytext>
+        <text><p><b>Чому я виконую самостійну роботу з навчальних предметів?</b></p></text>
+        <question type="select">
+            <text>Я хотів би, щоб викладач думав, що я хороший студент.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Я не хочу мати неприємності через невиконання завдань.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мене це втішає (подобається).</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Я погано себе почуваю, коли не виконую те, що маю зробити.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Я намагаюсь зрозуміти предмет.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Тому, що я повинен це зробити.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мені подобається працювати над заданими завданнями.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Для мене важливо їх виконувати.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+    </stickytext>
+    <question type="context">
+        <text>
+            <p>Блок 2. Чому я включаюся в аудиторну роботу?</p>
+            <p>9. Для того, щоб викладач не зірвався на мене (не накричав).</p>
+            <p>10. Я хотів би, щоб викладач думав, що я хороший студент.</p>
+            <p>11. Я хочу пізнавати щось нове.</p>
+            <p>12. Мені буде соромно, якщо я не буду включатися у роботу.</p>
+            <p>13. Мене це захоплює.</p>
+            <p>14. Робота в аудиторії - норма.</p>
+            <p>15. Мені подобається працювати на парах.</p>
+            <p>16. Мені важливо включатися і працювати під час пар.</p>
+        </text>
+    </question>
+    <stickytext>
+        <text><p><b>Чому я включаюся в аудиторну роботу?</b></p></text>
+        <question type="select">
+            <text>Для того, щоб викладач не зірвався на мене (не накричав).</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Я хотів би, щоб викладач думав, що я хороший студент.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Я хочу пізнавати щось нове.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мені буде соромно, якщо я не буду включатися у роботу.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мене це захоплює.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Робота в аудиторії - норма.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мені подобається працювати на парах.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мені важливо включатися і працювати під час пар.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+    </stickytext>
+    <question type="context">
+        <text>
+            <p>Блок 3. Чому я намагаюся дати відповідь на поставлені викладачем складні запитання?</p>
+            <p>17. Я хотів би, щоб мої одногрупники сприймали мене як розумну людину.</p>
+            <p>18. Мені соромно, якщо я не намагаюся відповісти.</p>
+            <p>19. Мені подобається відповідати на складні запитання.</p>
+            <p>20. Від мене це очікують інші.</p>
+            <p>21. Для того, щоб зрозуміти: я правий чи ні.</p>
+            <p>22. Мене втішають правильні відповіді на складні запитання.</p>
+            <p>23. Для мене важливо пробувати відповідати на складні запитання на парі.</p>
+            <p>24. Мені хотілося б, щоб викладач мене похвалив.</p>
+        </text>
+    </question>
+    <stickytext>
+        <text><p><b>Чому я намагаюся дати відповідь на поставлені викладачем складні запитання?</b></p></text>
+        <question type="select">
+            <text>Я хотів би, щоб мої одногрупники сприймали мене як розумну людину.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мені соромно, якщо я не намагаюся відповісти.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мені подобається відповідати на складні запитання.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Від мене це очікують інші.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Для того, щоб зрозуміти: я правий чи ні.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мене втішають правильні відповіді на складні запитання.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Для мене важливо пробувати відповідати на складні запитання на парі.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мені хотілося б, щоб викладач мене похвалив.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+    </stickytext>
+    <question type="context">
+        <text>
+            <p>Блок 4. Чому я намагаюся бути успішним у навчанні?</p>
+            <p>25. Це те, що від мене очікують інші.</p>
+            <p>26. Щоб викладачі сприймали мене як гарного студента.</p>
+            <p>27. Мені подобається успішно навчатися.</p>
+            <p>28. Я не хочу мати неприємності через погане навчання.</p>
+            <p>29. Мені буде зле, якщо я буду не встигати.</p>
+            <p>30. Це для мене важливо.</p>
+            <p>31. Я буду пишатися собою, якщо буду встигати у навчанні.</p>
+            <p>32. Я можу отримати винагороду за успішне навчання.</p>
+        </text>
+    </question>
+    <stickytext>
+        <text><p><b>Чому я намагаюся бути успішним у навчанні?</b></p></text>
+        <question type="select">
+            <text>Це те, що від мене очікують інші.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Щоб викладачі сприймали мене як гарного студента.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мені подобається успішно навчатися.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Я не хочу мати неприємності через погане навчання.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Мені буде зле, якщо я буду не встигати.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Це для мене важливо.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Я буду пишатися собою, якщо буду встигати у навчанні.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+        <question type="select">
+            <text>Я можу отримати винагороду за успішне навчання.</text>
+            <answer>Не важливо</answer>
+            <answer>Не дуже важливо</answer>
+            <answer>Важливо</answer>
+            <answer>Дуже важливо</answer>
+        </question>
+    </stickytext>
+</questionary>

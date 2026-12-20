@@ -1,0 +1,51 @@
+﻿<questionary lang="ukr">
+
+    <!-- CRIES шкала впливу стресової життєвої події -->
+
+	<question type="context">
+		<text>
+			<p><b>Інструкція</b></p>
+			<p>
+			Шановні участники! Нижче наведено список коментарів людей після стресової життєвої події. Будь ласка, відзначте кожен пункт, показуючи, як часто ці коментарі були вірними для вас протягом останніх семи днів. Якщо вони не відбулися протягом цього часу, будь ласка, поставте позначку «Ніколи». 
+			</p>
+						<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+	<question type="select">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про себе</p>
+    </text>
+		<answer>Ім'я</answer>
+    <answer>2.Вік (скільки років)
+      <input placeholder="напишіть число"/>
+    </answer>
+  </question>
+<question type="select">
+		<text>
+			<p>Стать</p>
+		</text>
+		<answer>чол.</answer>
+		<answer>жін.</answer>
+	</question>
+<question type="select"><text><p>	Чи думаєш ти про подію, навіть коли не хочеться?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи намагаєшся ти стерти подію зі своєї пам'яті?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи є у тебе труднощі з увагою або концентрацією?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи є у тебе хвилі сильних почуттів з приводу події?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи ти легше лякаєшся або більше нервуєш, ніж до того як подія відбулася?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи тримаєшся ти подалі від нагадувань про подію (наприклад, місць або ситуацій)	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи намагаєшся ти не говорити про подію?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи спадають тобі на думку образи, пов'язані з подією?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи сторонні речі змушують тебе думати про подію?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи намагаєшся ти не думати про подію?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи легко ти дратуєшся?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи ти уважний і пильний, навіть коли в цьому немає очевидної потреби?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+<question type="select"><text><p>	Чи є в тебе проблеми зі сном?	</p></text><answer>Ніколи.</answer><answer>Рідко.</answer><answer>часто.</answer></question>
+
+	    
+
+	<question type="context">
+		<text>
+<p><b>Дякуємо за співпрацю.</b></p>
+</text>
+	</question>
+</questionary>

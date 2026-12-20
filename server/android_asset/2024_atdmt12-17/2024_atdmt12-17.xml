@@ -1,0 +1,1292 @@
+﻿<questionary lang="ukr"
+             xmlns="https://questionary.iris-psy.org.ua/schema2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://questionary.iris-psy.org.ua/schema2 https://questionary.iris-psy.org.ua/questionary2.xsd">
+ <!-- Комплект для дітей 12-18 років -->
+
+	<question type="context">
+		<text>
+			<p><b>Вітаємо в системі, друже!</b></p>
+			<p>Зробио разом спільну справу - розберемося, як почувають себе українці твого віку, щоб науковці допомогли дорослим краще зрозуміти і врахувати, що найбільше потрібно зараз.</p>
+			<p>Батьки дали згоду на твою участь, але важливо, щоб ми  врахували і твої бажання, це добровільна участь. Ти можеш відмовитися продовжувати в будь-який момент.</p>
+<p>Уцьому опитувальнику буде кілька блоків запитань.Правильних чи неправильних відповідей немає. Важлива саме твоя думка і твої відповіді. </p>			
+			<p>Більшість запитань мають запропоновані варіанти відповідей, з яких ти можеш обрати ту, що найкраще відповідає твоїм думкам. Натискаєш курсором на відповідь і переходиш на наступне запитання. Система записує відповід у цей час.</p>
+			<p>Ти можеш зробити перерву в будь-який момент і продовжити з останнього запитання, на яке була ана відповідь. Якщо зникла електрика чи інтернет, твої відповіді збережуться. За своїм паролем ти зможеш зайти за посиланням "продовжити анкету" і відповідати далі.</p>
+<p>Маємо попередити, що запитання будуть стосуватися твого досвіду переживання війни, твої думки і переживання. Запитання можуть викликати спогади і емоції. Це нормально. Ти можеш зупинитися в будь-який момент, зробити переву, випити води, глибоко подихати, зробити звичні вправи, відпочити і продовжити.</p>
+<p>Ми передбачили переви на відпочинок між блоками питань, щоб втома не заважала уважно прочитати і відповісти так, як ти насправді думаєш.Більшість людей витрачають на відповіді такий час, що за урок встигають відповісти. Але якщо тобі потрібно більше часу, це нормально, можеш відповідати стільки часу, скільки тобі потрібно. Це не контрольна робота і не тест на знання - важлива саме твоя думка.
+</p> 
+<p>Якщо ти себе почуваєш недобре, краще відкласти анкету. Проте проблеми від відкладання можуть не зникнути, тоді треба поговорити з батьками чи шкільним психологом, друзями, які надуть підтримку.</p>			
+<p>Ми дійсно дуже потребуємо твоїх щирих відповідей, щоб краще налаштувати в країні підтримку дітей різного віку і підлітків. Тому дуже дякуємо за співпрацю!
+</p>			
+	<p>Усі дані будуть зберігатися в Інституті соціальної та політичної психології Національної академії педагогічних наук України і Міністерстві освіти і науки України, жодні персональні дані не збираються. Використовуватися дані будуть лише з науковою метою в узагальненому вигляді. За своїм персональним паролем ти зможеш побачити свої результати, коли опитування завершиться, ми повідомимо про це за вказаною електронною адресою. З нами можна зв'язатися mediapsylab2017@gmail.com.</p> 
+<p><b>Якщо ти проходиш опитування для підготовки до консультації з  психологом і передумав  надавати доступ до твоїх персональних даних, не тисни ок!!!</b></p>
+<p><b>Якщо ти проходиш опитування для підготовки до консультації з  психологом і погоджуєшся  надавати доступ до твоїх персональних даних,  тисни ок!!!</b></p>
+      <p><b>Якщо ти зрозумів, даєш згоду готовий продовжувати опитувальник , натисни ОК</b></p>
+									
+									<p><b>Для підтвердження, що ти погоджуєшся добровільно взяти участь в опитуванні, і для продовження, натисни ОК</b></p></text>
+	</question>
+	<question type="select">
+    <text>
+      <p>Просимо вказати про себе деякі дані: твоя стать
+	  </p>
+    </text>
+    <answer>чоловік</answer>
+    <answer>жінка</answer>
+	<answer>інше</answer>
+	<answer>не хочу повідомляти</answer>
+     </question>
+
+<question type="scale" from="1" to="17">
+    <text>
+      <p><b>Скільки тобі років? Обери потрібне число і натисни на нього</b></p>
+      </text>
+  </question>
+
+<question type="select">
+    <text>
+      <p>ЧИ траплялися з тобою неприємні події?
+	  </p>
+    </text>
+    <answer>ні, не траплялися</answer>
+    <answer>траплялися, але не дуже страшні</answer>
+	<answer>траплялися страшні події</answer>
+	   </question>
+
+  <question type="select">
+    <text>
+      <p>ЧИ засмучували тебе якісь події?
+	  </p>
+    </text>
+    <answer>ні, не засмучували</answer>
+    <answer>засмучували, але не дуже сильно</answer>
+	<answer>засмучували сильно</answer>
+	   </question>
+  
+  <!--WHO-5 WELL-BEING INDEX  для дітей з 10 років -->
+
+  <question type="scale" from="1" to="5">
+    <text>
+      <p><b>Як ти почуваєш себе протягом останніх двох тижнів?</b></p>
+	 <p>Оціни за 5-бальною шкалою, наскільки це відповідає тобі: 1 - зовсім не так, 5 - повністю так.
+	  </p> 
+	  <p><b>відчуваю бадьорість і гарний настрій</b></p>
+      </text>
+  </question>
+
+  <question type="scale" from="1" to="5">
+    <text>
+      <p><b>Як ти почуваєш себе протягом останніх двох тижнів?</b></p>
+	 <p>Оціни за 5-бальною шкалою, наскільки це відповідає тобі: 1 - зовсім не так, 5 - повністю так. Чим вище бал, тим краще було самопочуття:
+	  </p> 
+	  <p><b>відчуваю спокій і розслабленість</b></p>
+      </text>
+  </question>
+  
+  <question type="scale" from="1" to="5">
+    <text>
+      <p><b>Як ти почуваєш себе протягом останніх двох тижнів?</b></p>
+	 <p>Оціни за 5-бальною шкалою, наскільки це відповідає тобі: 1 - зовсім не так, 5 - повністю так.
+	  </p> 
+	  <p><b>відчуваю спокій і розслабленість</b></p>
+      </text>
+  </question>
+  
+  <question type="scale" from="1" to="5">
+    <text>
+      <p><b>Як ти почуваєш себе протягом останніх двох тижнів?</b></p>
+	 <p>Оціни за 5-бальною шкалою, наскільки це відповідає тобі: 1 - зовсім не так, 5 - повністю так.
+	  </p> 
+	  <p><b>відчуваю себе активно і енергійно</b></p>
+      </text>
+  </question>
+  
+  <question type="scale" from="1" to="5">
+    <text>
+      <p><b>Як ти почуваєш себе протягом останніх двох тижнів?</b></p>
+	 <p>Оціни за 5-бальною шкалою, наскільки це відповідає тобі: 1 - зовсім не так, 5 - повністю так.
+	  </p> 
+	  <p><b>прокидаюся з відчуттям, що добре відпочив/відпочила</b></p>
+      </text>
+  </question>
+  
+  <question type="scale" from="1" to="5">
+    <text>
+      <p><b>Як ти почуваєш себе протягом останніх двох тижнів?</b></p>
+	 <p>Оціни за 5-бальною шкалою, наскільки це відповідає тобі: 1 - зовсім не так, 5 - повністю так.
+	  </p> 
+	  <p><b>моє життя кожен день було наповнене чимось цікавим</b></p>
+      </text>
+  </question>
+  
+  
+  
+ <!--TSCC для підлітків (події)  -->
+   <question type="context">
+		<text>
+   <p>Далі система перерахує події, які можуть засмучувати, і треба вибрати, чи таке траплялося з тобою.</p>
+  </text>
+  </question>
+	<question type="select"><text><p>
+</p></text>
+	<answer>Автомобільна катастрофа</answer>
+	<answer>Пожежа</answer>
+	<answer>Стихійне лихо</answer>
+	<answer>Серйозне фізичне захворювання чи ушкодження</answer>
+	<answer>Тривале перебування в лікарні або повторні госпіталізації</answer>
+	<answer>Фізичне насильство проти тебе</answer>
+	<answer>Сексуальне домагання або насильство проти тебе</answer>
+	<answer>Смерть близької людини</answer>
+	<answer>Розлучення батьків</answer>
+	<answer>Конфлікти і скандали в родині</answer>
+	<answer>Інше крім перерахованого, що сильно зазсмутило</answer>
+	<answer>Нічого з перерахованого</answer></question>
+<!--IPG Опитувальник пролонгованого горя -->
+<question type="select"><text><p>Війна може приносити в наше життя значні втрати і горе. Чи можеш ти про себе сказати, що ти горюєш за втратою когось для тебе важливого, хто загинув?
+</p></text><answer>Так</answer>
+<answer goto="tmqq">Ні</answer></question>
+
+<question type="select">
+		<text>
+   <p>Горювання в кожного відбувається посвоєму. Якщо пройшло зовсім мало часу, то горе може бути дуже гострим. З часом гострота зменшується. Але інколи буває, що горювання триває дуже довго і сильно. 
+    Якщо ти хочеш проаналізувати, яким є твоє горювання, ми можемо разом це зробити.Якщо не хочеш, це теж нормально. Обери варіант, який тобі краще, і ми рушимо далі. 
+   </p>
+  </text>
+  <answer>Хочу, прошло вже більше місяця </answer>
+  <answer goto="tmqq">Зараз не хочу</answer> 
+  </question>
+
+<stickytext><text><p><b>Протягом останнього місяця, як часто тобі відчувалася така реакція горя:</b></p></text>
+	<question type="select"><text><p>Відчуття, ніби її/його смерть наче розірвала все на шматки 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мені важко робити повсякденні справи, тому що я дуже багато думаю про нього/неї 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мене бентежать думки про нього/неї 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Від її/його смерті мені дуже важко – я вважаю, що вона несправедлива 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я хотів би бути з ним/нею 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я хочу відвідати місця, які пов'язані з ним/нею 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я злюся на її/його смерть 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я не можу повірити в її/його смерть 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Її/його смерть налякала і дуже засмутила мене 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мені важко довіряти іншим людям після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мені важко любити інших людей після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я дію або відчуваю так, як це робили він/вона 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я не хочу думати про те, що він/вона померли 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я не відчуваю інтересу до речей після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я чую її/його голос, який говорить до мене 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я бачу, ніби він/вона стоїть переді мною 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я відчуваю, ніби мене нічого не хвилює 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Мені здається несправедливим, що я все ще живу, а він/вона мертві, я відчуваю провину за це 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я досі відчуваю злість через її/його смерть 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я заздрю людям, які нікого не втратили 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я думаю, що без нього/неї майбутнє не має сенсу 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я відчуваю себе дуже самотньою людиною після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Моє життя може бути хорошим лише коли він/вона поруч 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Таке відчуття, ніби частина мене померла 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Таке відчуття, що її/його смерть все змінила 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я відчуваю себе менш безпечно після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я не контролюю те, що відбувається в моєму житті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я став гірше справлятися (у школі та з друзями) після її/його смерті 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я тепер простіше злюся, нервую і лякаюсь 	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+<question type="select"><text><p>	Я погано сплю, відколи він/вона померли	</p></text><answer>Майже ніколи </answer><answer>Іноді</answer><answer>Завжди </answer></question>
+</stickytext>
+<question type="context">
+		<text>
+   <p>Дорогий друже, дякуємо за відповіді! Якщо ти досить часто обирав відповідь "завжди", хоча пройшло більше місяця після втрати, варто звернутися за порадою до психолога, зателефонувати на лінію довіри. Участь у цьому опитуванні теж може підказати тобі, на що варто звернути увагу. Корисно буде пройти опитування до самого кінця. Ти можеш робити переви в будь-який момент на стільки, скільки тобі потрібно. Повернутися до опитування можна натиснувши ОК або скористатися посиланням "продовжити анкету" за своїм паролем.</p>
+  </text>
+  </question>
+  
+<!--TMQQ-11 Опитувальник якості травматичної пам’яті-->
+ <!--БЛОК 1. Інструкція-->
+ <question type="context" id="tmqq">
+ <text>
+ <p><b>Інструкція</b></p>
+ <p>Це анкета далі -  про твої спогади про якусь пережиту тобою страшну подію, або таку, що тебе сильно засмутила. Ми хотіли б знати, як виглядають ці спогади. Давай проаналізуємо їх разом.
+ </p>
+ <p>Будь ласка, прочитай кожне речення та скажи, наскільки ти згодний з кожним із них. Не занурюйся в спогади, відповідай якомога швидше.
+ Обирай потрібну тобі відповідь.</p> 
+ </text>
+ </question>
+ 
+ 
+ <question type="select">
+ <text>
+ <p>Мої спогади про страшну подію - це переважно картинки чи образи.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Мені здається, я не можу передати словами цю страшну подію.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Коли згадую про те, що сталося, іноді чую в голові те, що я чув під час страшної події.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Коли я згадую страшну подію, мені здається, ніби це відбувається прямо зараз.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Коли я думаю про страшну подію, іноді відчуваю запахи, які відчував тоді, коли це сталося.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Я можу дуже легко говорити про те, що сталося.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Я пам’ятаю страшну подію як кілька миттєвостей, і кожна мить – це картина в моїй голові.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Мої спогади про страшну подію схожі на фільм, який повторюється знову і знову.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Мої спогади про страшну подію дуже чіткі та детальні.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Згадувати те, що сталося під час страшної події, — це як переглядати її фото у мене в голові.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+ 
+ <question type="select">
+ <text>
+ <p>Коли згадую про те, що сталося, я відчуваю, що моє тіло знаходиться в тому ж положенні, що і під час тієї події.</p>
+ </text>
+ <answer>Зовсім НЕ згоден</answer>
+ <answer>Трохи НЕ згоден</answer>
+ <answer>Трохи згоден</answer>
+ <answer>Повністю згоден</answer>
+ </question>
+
+
+
+<!--TSCC для підлітків (реакції)  -->
+<question type="context" id="tsccr">
+ <text>
+ <p><b>Інструкція</b></p>
+ <p>Анкета далі -  про твої реакції, які можуть бути пов'язані з пережитими подіями.
+ Давай проаналізуємо, наскільки часто таке з тобою трапляється протягом останнього місяця.
+ </p>
+ <p>Обирай потрібну тобі відповідь.</p> 
+ </text>
+ </question>
+ <stickytext>
+ <text>
+ <p>Як часто таке буває?</p></text>
+ 
+<question type="select"><text><p>	Погані сни або кошмари	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страх, що може статися щось погане 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страшні картини самі виникають у моїй голові	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання говорити брудні слова	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Прикидаюсь кимось іншим	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Занадто багато сперечаюсь	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Почуття самотності	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Занадто часто торкаюся своїх інтимних місць	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Почуваюся засмученим або нещасним	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Згадування того, що сталося, і що мені не подобається	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Подумки уникаю, намагаюсь не думати	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Згадування страшних речей 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання кричати та ламати речі	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Плач	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Раптом лякаюся і не знаю чому	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Злюся і не можу заспокоїтися	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Думки про секс	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття запаморочення	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Хочеться накричати на людей	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання завдати собі шкоди 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання завдати болю іншим людям	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Думки про торкання до інтимних місць інших людей	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Думаю про секс, коли цього не хочу	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страх перед чоловіками	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страх перед жінками	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Миюся, тому що почуваюся брудним всередині 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Почуваюся дурним або поганим	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття, ніби я зробив щось не так 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття, ніби все несправжнє	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Забуваю, не можу згадати якісь речі	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття, що я не в своєму тілі 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Я нервую і мене трясе зсередини	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття страху	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Недовіра до людей, тому що вони можуть захотіти сексу	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Не можу перестати думати про те погане, що зі мною сталося  	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Участь у бійках	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуваю злість	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Вдаю, що я десь в іншому місці	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Боязнь темряви	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Лякаюся або засмучуюся, коли думаю про секс	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Тривожуся про щось	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття, що я нікому не подобаюся	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Згадування речей, які я не хочу згадувати	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Сексуальні відчуття в моєму тілі	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Мій розум стає пустопорожнім	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Відчуття ненависті до людей 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Не можу припинити думати про секс	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Намагаюся не мати жодних почуттів	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Почуття скаженої люті	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Страх, що хтось мене вб'є	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання, щоб нічого поганого ніколи не траплялося 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Бажання вбити себе	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Засмучуюся, коли люди говорять про секс 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+<question type="select"><text><p>	Фантазую, занурююсь у мрії 	</p></text><answer>ніколи</answer><answer>іноді</answer><answer>багато разів або майже весь час</answer></question>
+
+</stickytext>
+
+
+<!--Опитувальник «Дитячі посттравматичні когніції» (версія з 10 пунктів)-->
+	<!--БЛОК 1. Введіть інструкцію-->
+	<question type="context">
+		<text>
+			
+			<p>Інколи буває, що пережите змінює думки про самого себе і навколишній світ. 
+			Ми хотіли б дізнатися, які думки та почуття у тебе виникають після пережитої раніше події. Нижче наведено список тверджень. Будь ласка, уважно прочитай кожне твердження і дай відповідь, наскільки ти з ним погоджуєшся.  Тут немає правильних чи неправильних відповідей, важлива саме твоя думка.</p>
+		</text>
+	</question>
+
+
+	<question type="select">
+        <text><p>Мої реакції після пережитої події означають, що я змінився на краще.</p></text>
+        <answer>Зовсім НЕ погоджуюся</answer>
+        <answer>Скоріше НЕ погоджуюся</answer>
+        <answer>Скоріше погоджуюся</answer>
+        <answer>Повністю погоджуюся</answer>
+    </question>
+	<!-- Питання 2 -->
+    <question type="select">
+        <text><p>Я довіряю людям.</p></text>
+        <answer>Зовсім НЕ погоджуюся</answer>
+        <answer>Скоріше НЕ погоджуюся</answer>
+        <answer>Скоріше погоджуюся</answer>
+        <answer>Повністю погоджуюся</answer>
+    </question>
+	<!-- Питання 3 -->
+    <question type="select">
+        <text><p>Мої реакції після тієї події означають, що зі мною все нормально.</p></text>
+        <answer>Зовсім НЕ погоджуюся</answer>
+        <answer>Скоріше НЕ погоджуюся</answer>
+        <answer>Скоріше погоджуюся</answer>
+        <answer>Повністю погоджуюся</answer>
+    </question>
+	<!-- Питання 4 -->
+    <question type="select">
+        <text><p>Я хороша людина.</p></text>
+        <answer>Зовсім НЕ погоджуюся</answer>
+        <answer>Скоріше НЕ погоджуюся</answer>
+        <answer>Скоріше погоджуюся</answer>
+        <answer>Повністю погоджуюся</answer>
+    </question>
+	<!-- Питання 5 -->
+    <question type="select">
+        <text><p>Я можу впоратися, коли стає важко.</p></text>
+        <answer>Зовсім НЕ погоджуюся</answer>
+        <answer>Скоріше НЕ погоджуюся</answer>
+        <answer>Скоріше погоджуюся</answer>
+        <answer>Повністю погоджуюся</answer>
+    </question>
+	<!-- Питання 6 -->
+    <question type="select">
+        <text><p>Раніше я був щасливою людиною, а тепер я завжди сумний.</p></text>
+        <answer>Зовсім НЕ погоджуюся</answer>
+        <answer>Скоріше НЕ погоджуюся</answer>
+        <answer>Скоріше погоджуюся</answer>
+        <answer>Повністю погоджуюся</answer>
+    </question>
+	<!-- Питання 7 -->
+    <question type="select">
+        <text><p>Добре завжди трапляється.</p></text>
+        <answer>Зовсім НЕ погоджуюся</answer>
+        <answer>Скоріше НЕ погоджуюся</answer>
+        <answer>Скоріше погоджуюся</answer>
+        <answer>Повністю погоджуюся</answer>
+    </question>
+	<!-- Питання 8 -->
+    <question type="select">
+        <text><p>Я більше ніколи не зможу мати нормальні почуття.</p></text>
+        <answer>Зовсім НЕ погоджуюся</answer>
+        <answer>Скоріше НЕ погоджуюся</answer>
+        <answer>Скоріше погоджуюся</answer>
+        <answer>Повністю погоджуюся</answer>
+    </question>
+	<!-- Питання 9 -->
+    <question type="select">
+        <text><p>Ніяка подія не зруйнує моє життя.</p></text>
+        <answer>Зовсім НЕ погоджуюся</answer>
+        <answer>Скоріше НЕ погоджуюся</answer>
+        <answer>Скоріше погоджуюся</answer>
+        <answer>Повністю погоджуюся</answer>
+    </question>
+
+<question type="context">
+		<text>
+			
+			<p>Ми зробили половину роботи. Якщо накопичилася втома, варто зробити переву, відпочити. Щоб продовжити після переви, натисни ОК</p>
+		</text>
+	</question>
+			
+		
+<!--CPSS-5-20  для підлітків (симптоми) -->
+ <question type="context">
+<text>
+<p>Ми вдячні, що ти продовжуєш роботу. Далі будуть запитання, які трохи схожі на попередні, але насправді однакових немає. Давай проаналізуємо тепер твої стани, які можуть бути пов'язані з пережитими подіями. Після пережитого люди можуть перебувати у різних станах. Правильних чи неправильних відповідей немає. Важливо, що переживаєш саме ти. </p> 
+<p> Прочитай опис, що наведено далі і познач, наскільки часто ти так себе почував(почувала) протягом ОСТАННІХ ДВОХ ТИЖНІВ?</p>
+<p> Якщо «зовсім не було такого або було лише один раз» – обери 1, якщо «раз на тиждень або рідше/час від часу» – постав 2, «2-4 рази на тиждень/наполовину» – постав 3,  «5 або більше разів на тиждень/майже завжди» – постав 4. Якщо важко відповісти – 5.</p>
+</text>
+</question>		
+	<stickytext>
+    <text>
+      <p><i>Протягом ОСТАННІХ ДВОХ ТИЖНІВ</i></p>
+    </text>
+	
+	<question type="select">
+<text>
+<p><b>Раптово виникали тривожні думки або небажані картинки в голові, пов’язані з пережитим. </b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question> 
+
+<question type="select">
+<text>
+<p><b>Були  погані сни або кошмари</b> </p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+<question type="select">
+<text>
+<p><b> Були спогади або відчуття, ніби та подія відбувається знову.</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p><b>Засмучуєшся, коли пригадуєш, що сталося</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+<question type="select">
+<text>
+<p><b> Маєш незвичні відчуття в тілі, коли пригадуєш, що сталося</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+<question type="select">
+<text>
+<p><b>Стараєшся не думати про те, що сталося, нічого не відчувати з цього приводу</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+<question type="select">
+<text>
+<p><b>Намагаєшся триматися подалі від занять, людей або місць, що нагадують про травмівну подію</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p> <b>Не можеш пригадати важливу частину тієї події</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p><b>Відчуваєш менше інтересу до того, що було цікавим раніше. </b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p><b>Почуваєшся відсторонено з близькими людьми.</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p><b>Не можеш переживати сильні емоції</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p><b>Думаєш, що твої плани або мрії ніколи не стануть реальністю</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p><b>Важко засинаєш або погано спиш.</b> </p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p><b>Дратуєшся, гніваєшся</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p><b>Маєш проблеми з концентрацією уваги. </b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer></question>
+<question type="select"><text>
+<p><b>Проявляєш надмірну обережність.</b></p></text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+
+
+<question type="select">
+<text>
+<p><b>Відчуваєш постійну знервованість, легко лякаєшся</b></p>
+</text>
+<answer>1 – зовсім не було такого або було лише один раз</answer>
+<answer>2 – раз на тиждень або рідше</answer>
+<answer>3 – 2-4 рази на тиждень</answer>
+<answer>4 – п'ять або більше разів на тижден, майже завжди</answer>
+<answer>5 – важко відповісти</answer>
+</question>
+</stickytext>
+
+<!--MTD  для підлітків (події)  -->
+<question type="context" id="mt">
+		<text>
+			
+			<p>
+			Інформаційне середовище є частиною світу, в якомуми живемо, тому події, які ми бачимо на екрані теж на нас можуть впливати.
+			Далі будуть кілька питань, які стосуються твоєї інформаційної поведінки  реакцій на медіаподії.  На запитання  можливі такі  відповіді  "так", "ні", "важко відповісти". Обери потрібне.
+			</p>
+						</text>
+	</question>
+<question type="select"><text><p>	Чи є у тебе окремий пристрій (смартфон, планшет), яким  самостійно користуєшся без батьківського нагляду? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи маєш окрему кімнату (спальню), в якій можеш  користуватися пристроєм поза чиїмсь наглядом?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Якщо у вашої родини є телевізор, чи буває, що він працює як фон, коли ти чимось займаєшся (учишся,
+граєш, їси, займається домашніми справами тощо)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи буваєш у кімнаті з батьками, коли вони  дивляться телевізор, зокрема новини? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи слідкуєш сама/сама за новинами? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи є у вашій родині правила перегляду телебачення/відео в інтернеті? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи було, що побачене на екрані налякало або збентежило, що не хотілось би бачити? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи траплялося переглядати сцени насильства? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи траплялося переглядати еротичні сцени?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>	Чи бувало, що побачене начебто стоїть перед очима, що неможливо забутися чи відволіктися на щось інше?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи були  випадки, коли те, що демонструвалося на екрані, сильно засмутило (аж до плачу)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи було таке, що після побаченого на екрані було страшно засинати?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи підбираєш ти наперед, що будеш дивитися (які фільми, мультфільми, певні передачі)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи користуєшся соціальними мережами (наприклад, маєш акаунт в ТікТок, Інстаграм інших)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи бували в тебе конфлікти при спілкуванні з однолітками в соціальних мережах або онлайн-іграх?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи ділишся з батьками своїми думками і емоціями щодо подій, які відбуваються у соцмережах?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи бувало, що ти зазнавав/зазнавала  нападів у мережі, залякувань або цькування?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи бувало, що тебе в  соціальних мережах виключали із спілкування (розфрендили, забанили)?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи дратуєшся (нервуєш), коли тобі батьки кажуть відірватися від смартфона і зробити щось інше? 	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи знаєш, чим полюбляють займатися в мережах твої батьки, що переглядати, слухати?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="select"><text><p>Чи змінилися твої уподобання і поведінка щодо медіа після початку війни (протягом останнього часу), наприклад, щось подобалося дивитися, а тепер не приваблює?	</p></text><answer>так</answer><answer>ні</answer><answer>важко відповісти.</answer></question>
+<question type="scale" from="0" to="24">
+    <text>
+      <p>Скільки годин в середньому в будній день ти проводиш за екраном для навчання? Обери потрібне число годин
+	  </p>
+	       </text>
+  </question><question type="scale" from="0" to="24">
+    <text>
+      <p>Скільки годин в середньому за день витрачаєш  на розваги з екраном (телебачення+ смартфон/інтернет).  Обери потрібне число годин
+	  </p>
+	       </text>
+  </question>
+	
+		
+  
+   <!--IMES для підлітків -->
+	
+	<question type="context">
+		<text>
+<p>Інколи буває, що схвилювало побачене  на екрані - смартфону, комп'ютера або  телевізора. Буде кілька питань про це. Оціни частоту за 5-бальною шкалою, де 1 - не було, або дуже рідко, а 5 - дуже часто. Чим більша цифра, тим частіше таке з тобою траплялося. 
+</p>
+</text>
+	</question>
+	
+<question type="scale" from="1" to="5">
+<text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Коли дивлюся відео, то здається, що це реально прямо тут відбувається зі мною</b></p></text>
+  
+  </question>
+
+<question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Коли вже не дивлюся відео, а воно ніби стоїть перед очима</b></p></text>
+    </question>  
+	
+	<question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Сильно переживаю чи засмучуюся через побачене на екрані у відео</b></p><p></p><p></p></text>
+  </question> 
+  
+  <question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Не хочу думати про побачене, але воно крутиться в голові</b></p><p></p><p></p></text>
+  
+  </question>
+  
+  <question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Мені снилося побачене на екрані</b></p><p></p><p></p></text>
+  
+  </question>
+  
+  <question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані засмучувало сильно
+  </b></p><p></p><p></p></text>
+    </question>
+  
+  <question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані лякало, мені було страшно
+  </b></p><p></p><p></p></text>
+  
+  </question>
+  
+  <question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані викликало сором,  було стидно</b></p><p></p><p></p></text>
+    </question>
+  
+  <question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані викликало співчуття, було когось жаль </b></p><p></p><p></p></text>
+    </question>
+  
+  <question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало таке:
+  </p>
+  <p><b>Побачене на екрані радувало, було приємно</b></p><p></p><p></p></text>
+  
+  </question>
+  
+ 
+  <question type="scale" from="1" to="5"><text><p>Як часто з тобою бувало, що в тебе після перегляду
+  </p>
+  <p><b>боліла голова, спина або шлунок, чи було важко дихати?
+  </b></p><p></p><p></p></text>
+    </question>
+	    
+<question type="scale" from="1" to="5"><text><p>Як часто тобі , що в тебе після перегляду</p>
+  <p><b>було весело?  </b></p><p></p><p></p></text>
+  
+  </question>
+	
+<question type="scale" from="1" to="5"><text><p>Як часто тобі взагалі протягом останнього тижня 
+</p>
+  <p><b>було дуже цікаво?  </b></p><p></p><p></p></text>
+  
+  </question> 
+
+<question type="scale" from="1" to="5"><text><p>Як часто бувало протягом останнього тижня, що в тебе
+ </p>
+  <p><b>боліла голова, спина або шлунок, чи було важко дихати?
+  </b></p><p></p><p></p></text>
+    </question>
+	    
+<question type="scale" from="1" to="5"><text><p>Як часто тобі взагалі протягом останнього тижня </p>
+  <p><b>було весело і радісно?  </b></p><p></p><p></p></text>
+  
+  </question>
+	
+<question type="scale" from="1" to="5"><text><p>Як часто тобі взагалі протягом останнього тижня </p>
+  <p><b>було дуже цікаво?  </b></p><p></p><p></p></text> 
+</question>
+<!--shv Шкала вітальності для підлітків -->
+<question type="context">
+    <text>
+      <p>
+        <b>Далі кілька питань – про те,  як ти себе почуваш зазвичай останнім часом.
+        </b>
+      </p>
+      <p>Якщо відчувається втома, варто зробити котоку переву, зарядку для очей. Коли відчуєш готовність продовжити, натисни "ОК"</p>
+    </text>
+  </question>
+
+  <stickytext>
+    <text>
+      <p><b>Як ти зазвичай почуваєш себе?</b></p>
+    <p>Обери з відповідей одну, яка найбільше відповідає</p> </text>
+    <question type="select">
+      <text>
+         <p><b>Мені легко концентрувати увагу.</b></p>
+      </text>
+      <answer>Так, завжди легко концентруюся</answer>
+      <answer>Так, зазвичай легко, але буває інколи важкувато</answer>
+      <answer>Ні, буває важко сконцентруватися</answer>
+      <answer>Ні, майже завжди мені важко сконцентруватися</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        
+        <p><b>Я песиміст.</b></p>
+      </text>
+      <answer>Так, завжди звертаю увагу на негативний бік</answer>
+      <answer>Так, скоріше песиміст, чим оптиміст</answer>
+      <answer>Ні, скоріше оптиміст, чим песиміст</answer>
+      <answer>Ні, я завжди намагаюся побачити позитивний бік</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        
+        <p><b>Я відчуваю себе винним.</b></p>
+      </text>
+      <answer>Так, майже завжди я в чомусь винний (винна)</answer>
+      <answer>Так, інколи я буваю винний (винна)</answer>
+      <answer>Ні, майже ніколи я не буваю винний (винною)</answer>
+      <answer>Ні, я ніколи ні в чому не винний (не винна)</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        
+        <p><b>Мені сумно.</b></p>
+      </text>
+      <answer>Так, майже завжди я відчуваю сум і пригніченість</answer>
+      <answer>Так, інколи мені буває сумно</answer>
+      <answer>Ні, майже ніколи мені не буває сумно</answer>
+      <answer>Ні, я ніколи не відчуваю суму і пригнічення</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        
+        <p><b>Мені цікаво.</b></p>
+      </text>
+      <answer>Так, майже завжди мені цікаво</answer>
+      <answer>Так, інколи мені буває цікаво</answer>
+      <answer>Ні, майже ніколи мені не буває цікаво</answer>
+      <answer>Ні, я постійно відчуваю, що мене ніщо не цікавить</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+       
+        <p><b>Мені важко.</b></p>
+      </text>
+      <answer>Так, я відчуваю важкість у всьому тілі, не хочеться рухатися
+      </answer>
+      <answer>Так, інколи в мене буває відчуття важкості</answer>
+      <answer>Ні, майже ніколи в мене не буває відчуття важкості</answer>
+      <answer>Ні, я ніколи не відчуваю важкості, є відчуття легкості</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+         <p><b>Я добре сплю і відпочиваю.</b></p>
+      </text>
+      <answer>Так, майже завжди я добре сплю і найкраще почуваю себе вранці
+      </answer>
+      <answer>Так, я добре сплю, але інколи не висипаюся</answer>
+      <answer>Ні, інколи я погано сплю і майже завжди не висипаюся</answer>
+      <answer>Ні, я погано сплю і ніколи не відчуваю себе добре відпочивши
+      </answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        
+        <p><b>Якщо в мене проблеми, я можу звернутися по допомогу до когось з моєї
+          родини.
+        </b></p>
+      </text>
+      <answer>Так, у моєї родини завжди є час для мене, моїх почуттів</answer>
+      <answer>Так, моя сім’я загалом турбується, але часу інколи не вистачає
+      </answer>
+      <answer>Ні, в сім’ї часу на мої проблеми не знаходиться</answer>
+      <answer>Ні, мої проблеми нікого з моєї сім’ї не турбують /або/ не
+        звертаюся, бо може стати ще гірше
+      </answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        
+        <p><b>Я приймаю себе таким, який я є (такою, якою я є).</b></p>
+      </text>
+      <answer>Так, я дуже задоволений /задоволена тим, який /якою я є</answer>
+      <answer>Так, загалом я думаю про себе добре</answer>
+      <answer>Ні, я дуже критично ставлюся до своїх недоліків</answer>
+      <answer>Ні, я дуже не задоволений / не задоволена тим, який / якою я є
+      </answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+                <p><b>Мої друзі залишаються зі мною, навіть якщо в мене проблеми.</b></p>
+      </text>
+      <answer>Так, я мої друзі завжди дуже турбуються про мене</answer>
+      <answer>Так, я можу звернутися по допомогу до друзів у разі потреби
+      </answer>
+      <answer>Ні, якщо виникають проблеми, не звертаюся по допомогу</answer>
+      <answer>Ні, ніколи не звертаюся (або не маю друзів)</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        
+        <p><b>Мої проблеми можна подолати.</b></p>
+      </text>
+      <answer>Так, мої проблеми долаються досить легко</answer>
+      <answer>Так, мої проблеми численні і важкі, але їх можна здолати</answer>
+      <answer>Ні, моїх проблем так багато і вони такі великі, що сумніваюся, що
+        їх можна здолати
+      </answer>
+      <answer>Ні, відчуваю, що мої проблеми точно не можна подолати</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        
+        <p><b>Я очікую багато хорошого в майбутньому.</b></p>
+      </text>
+      <answer>Так, я маю багато цікавих планів на майбутнє</answer>
+      <answer>Так, загалом я маю надію на майбутнє</answer>
+      <answer>Ні, намагаюся не думати про майбутнє</answer>
+      <answer>Ні, думаю, що в майбутньому буде ще гірше</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select">
+      <text>
+        
+        <p><b>Маю бажання боротися за життя.</b></p>
+      </text>
+      <answer>Так, я відчуваю, що за своє життя весь час треба боротися</answer>
+      <answer>Ні, життя таке, що боротися за нього не варто</answer>
+      <answer>Ні, життя іде само собою, не потребує боротьби</answer>
+      <answer>Життя прекрасне таким, як є</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+  </stickytext>
+  
+<!--Опитувальник стратегії опанування -->
+<!--БЛОК 4. Діапазон стратегій-->
+	<question type="context">
+		<text>
+			<p><b>Інструкція завершального етапу опитування. Залишилося всього два блоки запитань.</b></p>
+			<p>У кожного в житті бувають стреси і розчарування. Важливо, як ми справляємося із цим. Є багато різних способів
+			подолати труднощі і стреси. Запитання допоможуть проаналізувати, що тобі добре вдається, а які стратегії ще мало використовуються і знаходяться у резерві. 
+			</p>
+			<p>Правильних чи неправильних відповідей немає.
+			Оціни, наскільки часто ти користуєшя саме таким способом, коли щось засмучує.
+			</p>
+			<p>Відповідай за 7 бальною шкалою  (1 = дуже мало використовую, майже ніколи , 4	= щось середнє, 7 - дуже часто виористовую, майже завжди).</p>
+			<p><b>Якщо ти втомився, варто зробити коротку переву, вже залишилося небагато роботи. Якщо є готовність продовжувати, натисни ОК</b></p>
+			</text>
+	</question>	
+
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Дивлюся телевізор чи передачі в інтернеті щоб відволіктися.</b></p>
+			</text>
+       </question>	
+
+	<question type="scale" from="1" to="7">
+            <text>
+               <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Граюв ком’ютерні ігри, щоб відволіктися.</b></p>
+			</text>
+       </question>
+
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+				<p><b>Читаю книжки, щоб відволіктися.</b></p>
+			</text>
+       </question>	
+	
+
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Займаюя спортом, даю собі фізичне навантаження, щоб справитися з емоціями.</b></p>
+			</text>
+       </question>	
+	   
+	   <question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Розказую про те, що відчуваєш, про свою проблему, спілкуюся з тими, хто може емоційно підтримати, допомогти впоратися з почуттями.</b></p>
+			</text>
+       </question>	
+	   
+	   <question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Негайно висловлюю свої почуття щодо ситуації, не тримаю в собі.</b></p>
+			</text>
+       </question>
+	   
+	   <question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Звинувачую інших або роблю щось, щоб відплатити, помститися винним у ситуації.</b></p>
+			</text>
+       </question>
+	   <question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Намагаюся триматися подалі від того, що змушує засмутитися.</b></p>
+			</text>
+       </question>
+
+	   <question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Намагаюся викинути це з голови, ніби нічого не відбулося.</b></p>
+			</text>
+       </question>	   
+	
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Не думаю про проблему, зосереджуюся на бажанні, щоб усе було добре.</b></p>
+			</text>
+       </question>	
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Думаю про те, що треба зробити, обдумуюи варіанти, планую, як вирішити проблему.</b></p>
+			</text>
+        </question>
+
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Ролю щось для вирішення проблеми, вчиняю дії, щоб змінити  ситуацію, себе або оточення.</b></p>
+			</text>
+        </question>
+
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Намагаюся зрозуміти краще смисл того, що відбулося, визначити значення події для себе чи для інших.</b></p>
+			</text>
+        </question>
+		
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>>
+            <p><b>Намагаюся думати про ситуацію більш позитивно, звертати увагу на її позитивні сторони, на хороше в житті.</b></p>
+			</text>
+       </question>
+
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Кажу собі, що можу впоратися з усім, що трапиться.</b></p>
+			</text>
+       </question>
+    
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Кажу собі таке: що б не сталося – все на краще.</b></p>
+			</text>
+       </question>
+   
+	
+	<question type="scale" from="1" to="7">
+            <text>
+                <p>Оціни наскільки ти користуєшся таким способом за 7-бальною шкалою від 1 - ніколи
+				до 7 - завжди.</p>
+            <p><b>Спілкуюся з кимось, хто може допомогти вирішити проблему, дати пораду. Залучаю інших людей для пошуку вирішення проблеми.</b></p>
+			</text>
+       </question>	
+	   	   
+
+
+<!--Опитувальник PTGI-C-R-->
+<question type="context">
+<text>
+<p><b>Останній блок запитань - про зміни. Пояснимо, як відповідати про зміни.
+</b></p>
+<p>Деякі речі у твоєму житті зараз можуть відрізнятися від тих, які були до
+початку війни, а деякі речі ні. Наприклад, якщо ти хлопчик (чи дівчинка), то ти
+був хлопчиком (або дівчинкою) і до війни, і залишаєшся хлопцем (або
+дівчиною) і зараз. Тобто, нічого не змінилося, і ти скажеш правду, якщо даси
+відповідь «Без змін». Якщо ж сказати «Я зараз більший на зріст, ніж був», то це які зміни? 
+Відповідай «Без змін», якщо ти
+такий же високий, як до війни, «Трішки», якщо ти трішки вищий, ніж тоді,
+«Більше, ніж трішки», якщо ти помітно виріс, і «Багато», якщо ти зараз набагато
+вищий, ніж був до війни.</p>
+<p>Далі наводяться запитання, про різні зміни, які могли відбутися з тобою від
+початку війни до сьогодні. Як ти відчуваєш себе, чи відбулися в тобі такі зміни?
+Якщо так, то наскільки ти змінився? Немає правильних чи неправильних
+відповідей.Просто вибери одну з відповідей.</p>
+</text>
+</question>
+<question type="select">
+<text>
+<p>Я дізнався, наскільки люди можуть бути добрими і готовими
+допомогти.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+<question type="select">
+<text>
+<p>Тепер я краще, ніж раніше, справляюся з великими проблемами.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+<question type="select">
+<text>
+<p>Я краще, ніж раніше, знаю, що для мене насправді важливо.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+<question type="select">
+<text>
+<p>Я краще, ніж раніше розумію дії Бога.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+<question type="select">
+<text>
+<p>Я почуваюся ближчим до інших людей (друзів або родини), ніж
+раніше.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+<question type="select">
+<text>
+<p>Я став більше цінувати кожен день і насолоджуватися ним.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+<question type="select">
+<text>
+<p>У мене є шанс зробити те, чого я не міг раніше.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+<question type="select">
+<text>
+<p>Моя віра стала сильнішою.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+<question type="select">
+<text>
+<p>Я можу впоратися з більшим, ніж я думав.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+<question type="select">
+<text>
+<p>У мене з'явилися нові ідеї щодо того, як все має бути.</p>
+</text>
+<answer>без змін</answer>
+<answer>трішки</answer>
+<answer>більше, ніж трішки</answer>
+<answer>багато</answer>
+</question>
+  
+
+<question type="scale" from="1" to="5"><text><p>Ми майже завершили.
+  </p>
+  <p><b>Наскільки тобі сподобалося брати участь і відповідати на запитання? Чим більше число, тим більше сподобалося.
+  </b></p><p></p><p></p></text>
+   </question>
+
+
+<question type="context">
+		<text>
+			<p><b>Ми насправді дуже вдячні за твої відповіді! Це допоможе багатьом дітям і батькам здолати все погане, що могло трапитися в умовах війни, і бути щасливішими.
+			</b></p>
+			<p>	Якщо хочеш, розкажи батькам про свої враження і поділись своїми думками і результатами свого аналізу в ході відповідей на запитання. Ми дякуємо за допомогу в проведенні дослідження. 
+			</p><p> Допомагаючи іншим ми відчуваєм у собі більше сили і дійсно разом  можемо здолати все. Щиро бажаємо тобі стійкості і завзяття!</p>
+			<p>За своїм персональним паролем ти зможеш побачити свої результати на фоні всіх інших учасників, коли опитування завершиться. 	Ми повідомимо про це за вказаною електронною адресою. З нами можна зв'язатися mediapsylab2017@gmail.com.</p>
+						<p><b>Дякуємо за співпрацю!			</b></p>
+</text>
+	</question>
+
+	</questionary>
+	
+	

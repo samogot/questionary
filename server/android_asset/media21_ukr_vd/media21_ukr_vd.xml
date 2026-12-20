@@ -1,0 +1,3275 @@
+<questionary lang="ukr" xmlns="http://questionary.iris-psy.org.ua/schema"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://questionary.iris-psy.org.ua/schema https://questionary.iris-psy.org.ua/questionary.xsd">
+  <question type="context">
+    <text>
+      <p>
+       <b>Шановний друже!</b>
+      </p>
+      <p>Пропонуємо взяти участь у дослідженні особливостей інформаційної поведінки і потреб учителів у сучасних умовах життя</p>
+      <p>Просимо відповісти на різні питання про Ваші звичні дії, відчуття і ставлення, не особливо замислюючись, із запропонованих варіантів відповіді оберіть перше, що спадає на думку, і натисніть на потрібне</p>
+      <p>Анкета анонімна, зібрані дані буде використано лише в узагальненому вигляді</p>
+      <p>Наперед вдячні Вам за допомогу!</p>
+    </text>
+  </question>
+
+  <question type="context">
+    <text>
+      <p>
+        <b>Далі кілька питань – про Вас особисто, як Ви себе почуваєте зараз.
+        </b>
+      </p>
+      <p>Коли будете готові продовжити, натисніть "ОК"</p>
+    </text>
+  </question>
+
+  <question type="select" id="Q00100">
+    <text>
+      <p>1.
+        <b>Ваша область мешкання в теперішній час</b>
+    </text>
+    <answer>Донецька</answer>
+    <answer>Луганська</answer>
+    <answer>Область
+      <input placeholder="название Области"/>
+    </answer>
+  </question>
+
+  <question type="select" id="Q00200">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про себе:</p>
+    </text>
+    <answer>2.<b>Рік народження</b>
+      <input placeholder="напишіть число, наприклад, 1955"/>
+    </answer>
+  </question>
+  <question type="select" id="Q003">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про себе:</p>
+    <p>3.<b>Стать</b></p>
+    </text>
+    <answer>чоловік</answer>
+    <answer>жінка</answer>
+    <answer>не хочу вказувати</answer>
+  </question>
+  
+  <question type="select" id="Q00400">
+    <text>
+         <p>Повідомте, будь ласка, деякі дані про себе:</p>
+   <p>4.<b>Національність</b></p>
+    </text>
+    <answer>українець/українка</answer>
+    <answer>росіянин/росіянка</answer>
+    <answer>інша
+<input placeholder="напишіть"/></answer>
+  </question>
+
+<question type="select" id="Q00500">
+    <text>
+    <p>Повідомте, будь ласка, деякі дані про себе:</p>
+    <p>5.<b>Ваше місце мешкання в теперішній час</b></text>
+    <answer>місто
+       <input placeholder="напишіть назву"/>
+    </answer>
+    <answer>село або селище міського типу
+       <input placeholder="напишіть назву"/>
+    </answer>
+  </question>
+  
+<question type="select" id="Q00600">
+    <text>
+      <p>6.<b>Чи є Ви вимушеним переселенцем з іншого населенного пункту Донбасу з тимчасово окупованої території?</b></p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+  </question>
+
+
+  <question type="select" id="Q00700">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про свою педагогічну діяльність:</p>
+   <p>7.<b>Ваш стаж педагогічної діяльності</b></p>
+    </text>
+    <answer>повних років
+      <input placeholder="напишіть число"/>
+    </answer>
+  </question>
+
+  <question type="select" id="Q00800">
+    <text>
+      <p>Повідомте, будь ласка, деякі дані про свою педагогічну діяльність:</p>
+   <p>8.<b>У яких класах ви викладаєте зараз?</b></p>
+    </text>
+    <answer>1-4 класи</answer>
+    <answer>5-12 класи</answer>
+  </question>
+  
+  <question type="multiselect" id="Q00900">
+    <text>
+          <p>Повідомте, будь ласка, деякі дані про свою педагогічну діяльність:</p>
+   <p>9.<b>Які предмети ви викладаєте?</b></p>
+      <p>(оберіть усе потрібне)</p>
+    </text>
+    <answer>українська мова і література</answer>
+    <answer>математика (алгебра, геометрія)</answer>
+    <answer>інформатика</answer>
+    <answer>біологія</answer>
+    <answer>історія</answer>
+    <answer>географія</answer>
+    <answer>фізика</answer>
+    <answer>хімія</answer>
+    <answer>іноземна мова</answer>
+    <answer>інші 
+      <input placeholder="(напишіть, які саме)"/>
+    </answer>
+  </question>
+
+  <question type="multiselect" id="Q01000">
+    <text>
+          <p>Повідомте, будь ласка, деякі дані про свою педагогічну діяльність:</p>
+   <p>10.<b>До якої освітньої галузі ви себе відносите?</b></p>
+      <p>(оберіть усе потрібне)</p>
+    </text>
+    <answer>мовно-літературна</answer>
+    <answer>математична</answer>
+    <answer>природнича</answer>
+    <answer>технологічна</answer>
+    <answer>інформатична</answer>
+    <answer>соціальна і здоров'язбережувальна</answer>
+    <answer>громадянська та історична</answer>
+    <answer>мистецька</answer>
+    <answer>до жодної</answer>
+    <answer>інше 
+      <input placeholder="(напишіть, що саме)"/>
+    </answer>
+  </question>
+
+  <question type="context">
+    <text>
+      <p>Далі кілька питань – про Вас особисто, як Ви себе почуваєте зараз</p>
+      <p>Коли будете готові продовжити, натисніть "ОК" </p>
+    </text>
+  </question>
+
+  <stickytext>
+    <text>
+      <p>
+        <b>Як ви зазвичай почуваєте себе?</b>
+      </p>
+      <p>Оберіть з відповідей одну, яка найбільше відповідає вашим відчуттям</p>
+    </text>
+    <question type="select" id="Q01101">
+      <text>
+        <p>
+          11.1)
+          <b>Мені легко концентрувати увагу</b>
+        </p>
+      </text>
+      <answer>Так, завжди легко концентруюся</answer>
+      <answer>Так, зазвичай легко, але буває інколи важкувато</answer>
+      <answer>Ні, буває важко сконцентруватися</answer>
+      <answer>Ні, майже завжди мені важко сконцентруватися</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01102">
+      <text>
+        <p>
+          11.2)
+          <b>Я песиміст</b>
+        </p>
+      </text>
+      <answer>Так, завжди звертаю увагу на негативний бік</answer>
+      <answer>Так, скоріше песиміст, ніж оптиміст</answer>
+      <answer>Ні, скоріше оптиміст, ніж песиміст</answer>
+      <answer>Ні, я завжди намагаюся побачити позитивний бік</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01103">
+      <text>
+        <p>
+          11.3)
+          <b>Я відчуваю себе винним</b>
+        </p>
+      </text>
+      <answer>Так, майже завжди я в чомусь винний (винна)</answer>
+      <answer>Так, інколи я буваю винний (винна)</answer>
+      <answer>Ні, майже ніколи я не буваю винний (винною)</answer>
+      <answer>Ні, я ніколи ні в чому не винний (не винна)</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01104">
+      <text>
+        <p>
+          11.4)
+          <b>Мені сумно</b>
+        </p>
+      </text>
+      <answer>Так, майже завжди я відчуваю сум і пригніченість</answer>
+      <answer>Так, інколи мені буває сумно</answer>
+      <answer>Ні, майже ніколи мені не буває сумно</answer>
+      <answer>Ні, я ніколи не відчуваю суму і пригнічення</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01105">
+      <text>
+        <p>
+          11.5)
+          <b>Мені цікаво</b>
+        </p>
+      </text>
+      <answer>Так, майже завжди мені цікаво</answer>
+      <answer>Так, інколи мені буває цікаво</answer>
+      <answer>Ні, майже ніколи мені не буває цікаво</answer>
+      <answer>Ні, я постійно відчуваю, що мене ніщо не цікавить</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01106">
+      <text>
+        <p>
+          11.6)
+          <b>Мені важко</b>
+        </p>
+      </text>
+      <answer>Так, я відчуваю важкість у всьому тілі, не хочеться рухатися
+      </answer>
+      <answer>Так, інколи в мене буває відчуття важкості</answer>
+      <answer>Ні, майже ніколи в мене не буває відчуття важкості</answer>
+      <answer>Ні, я ніколи не відчуваю важкості, є відчуття легкості</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01107">
+      <text>
+        <p>
+          11.7)
+          <b>Я добре сплю і відпочиваю</b>
+        </p>
+      </text>
+      <answer>Так, майже завжди я добре сплю і найкраще почуваюся вранці
+      </answer>
+      <answer>Так, я добре сплю, але інколи не висипаюся</answer>
+      <answer>Ні, інколи я погано сплю і майже завжди не висипаюся</answer>
+      <answer>Ні, я погано сплю і ніколи не відчуваю себе добре відпочилим (відпочилою)
+      </answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01108">
+      <text>
+        <p>
+          11.8)
+          <b>Якщо в мене проблеми, я можу звернутися по допомогу до когось із моєї
+            родини
+          </b>
+        </p>
+      </text>
+      <answer>Так, у моєї родини завжди є час для мене, моїх почуттів</answer>
+      <answer>Так, моя сім’я загалом турбується, але часу інколи не вистачає
+      </answer>
+      <answer>Ні, у сім’ї часу на мої проблеми немає</answer>
+      <answer>Ні, мої проблеми нікого з моєї сім’ї не турбують /або/ не
+        звертаюся, бо може стати ще гірше
+      </answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01109">
+      <text>
+        <p>
+          11.9)
+          <b>Я приймаю себе таким, який я є (такою, якою я є)</b>
+        </p>
+      </text>
+      <answer>Так, я дуже задоволений (задоволена) тим, який я є (якою я є)</answer>
+      <answer>Так, загалом я думаю про себе добре</answer>
+      <answer>Ні, я дуже критично ставлюся до своїх недоліків</answer>
+      <answer>Ні, я дуже незадоволений (незадоволена) тим, який (якою) я є
+      </answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01110">
+      <text>
+        <p>
+          11.10)
+          <b>Мої друзі залишаються зі мною, навіть якщо в мене проблеми</b>
+        </p>
+      </text>
+      <answer>Так, я мої друзі завжди дуже турбуються про мене</answer>
+      <answer>Так, я можу звернутися по допомогу до друзів у разі потреби
+      </answer>
+      <answer>Ні, якщо виникають проблеми, не звертаюся по допомогу</answer>
+      <answer>Ні, ніколи не звертаюся (або не маю друзів)</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01111">
+      <text>
+        <p>
+          11.11)
+          <b>Мої проблеми можна подолати</b>
+        </p>
+      </text>
+      <answer>Так, мої проблеми долаються доволі легко</answer>
+      <answer>Так, мої проблеми численні і важкі, але їх можна здолати</answer>
+      <answer>Ні, моїх проблем так багато і вони такі великі, що сумніваюся, що
+        їх можна подолати
+      </answer>
+      <answer>Ні, відчуваю, що мої проблеми точно не можна подолати</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01112">
+      <text>
+        <p>
+          11.12)
+          <b>Я очікую багато хорошого в майбутньому</b>
+        </p>
+      </text>
+      <answer>Так, я маю багато цікавих планів на майбутнє</answer>
+      <answer>Так, загалом я маю надію на майбутнє</answer>
+      <answer>Ні, намагаюся не думати про майбутнє</answer>
+      <answer>Ні, думаю, що в майбутньому буде ще гірше</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+    <question type="select" id="Q01113">
+      <text>
+        <p>
+          11.13)
+          <b>Маю бажання боротися за життя</b>
+        </p>
+      </text>
+      <answer>Так, я відчуваю, що за своє життя постійно треба боротися</answer>
+      <answer>Ні, життя таке, що боротися за нього не варто</answer>
+      <answer>Ні, життя іде само собою, не потребує боротьби</answer>
+      <answer>Життя прекрасне таке, як є</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+  </stickytext>
+  <question type="context">
+    <text>
+      <p>
+        <b>Ваше ставлення до життя загалом, як воно вами відчувається саме сьогодні?
+        </b>
+      </p>
+      <p>Коли будете готові продовжити, натисніть "ОК"</p>
+    </text>
+  </question>
+  <stickytext>
+    <text>
+      <p>Оберіть з відповідей одну, яка найбільше відповідає вашим відчуттям</p>
+    </text>
+    <question type="select" id="Q01201">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.1)
+          <b>Я роблю добро людям</b>
+        </p>
+      </text>
+      <answer>так, із задоволенням</answer>
+      <answer>так, час від часу</answer>
+      <answer>не роблю, але планую</answer>
+      <answer>не планую</answer>
+    </question>
+    <question type="select" id="Q01202">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.2)
+          <b>Я спілкуюся з людьми</b>
+        </p>
+      </text>
+      <answer>так, із задоволенням</answer>
+      <answer>так, час від часу</answer>
+      <answer>не роблю, але планую</answer>
+      <answer>не планую</answer>
+    </question>
+    <question type="select" id="Q01203">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.3)
+          <b>Я дбаю про своє тіло</b>
+        </p>
+      </text>
+      <answer>так, із задоволенням</answer>
+      <answer>так, час від часу</answer>
+      <answer>не роблю, але планую</answer>
+      <answer>не планую</answer>
+    </question>
+    <question type="select" id="Q01204">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.4)
+          <b>Я спостерігаю за навколишнім життям (природою, людьми)</b>
+        </p>
+      </text>
+      <answer>так, із задоволенням</answer>
+      <answer>так, час від часу</answer>
+      <answer>не роблю, але планую</answer>
+      <answer>не планую</answer>
+    </question>
+    <question type="select" id="Q01205">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.5)
+          <b>Я здобуваю нові знання</b>
+        </p>
+      </text>
+      <answer>так, із задоволенням</answer>
+      <answer>так, час від часу</answer>
+      <answer>не роблю, але планую</answer>
+      <answer>не планую</answer>
+    </question>
+    <question type="select" id="Q01206">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.6)
+          <b>Я ставлю перед собою мету, яку хочу досягти</b>
+        </p>
+      </text>
+      <answer>так, із задоволенням</answer>
+      <answer>так, час від часу</answer>
+      <answer>не роблю, але планую</answer>
+      <answer>не планую</answer>
+    </question>
+    <question type="select" id="Q01207">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.7)
+          <b>Я маю свою формулу (правило) життєвої стійкості в подоланні негараздів</b>
+        </p>
+      </text>
+      <answer>так, маю</answer>
+      <answer>шукаю</answer>
+      <answer>планую шукати</answer>
+      <answer>не планую</answer>
+    </question>
+    <question type="select" id="Q01208">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.8)
+          <b>Я виробив (виробила) у собі позитивне ставлення до життя</b>
+        </p>
+      </text>
+      <answer>так, маю</answer>
+      <answer>шукаю</answer>
+      <answer>планую шукати</answer>
+      <answer>не планую</answer>
+    </question>
+    <question type="select" id="Q01209">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.9)
+          <b>Я навчився (навчилася) сприймати себе таким (такою), яким (якою) є</b>
+        </p>
+      </text>
+      <answer>так, навчився (навчилася)</answer>
+      <answer>навчаюся</answer>
+      <answer>планую навчатися</answer>
+      <answer>не планую</answer>
+    </question>
+    <question type="select" id="Q01210">
+      <text>
+        <p>Оберіть одну відповідь</p>
+        <p>12.10)
+          <b>Я знайшов (знайшла) сенс життя</b>
+        </p>
+      </text>
+      <answer>так, маю</answer>
+      <answer>шукаю</answer>
+      <answer>планую шукати</answer>
+      <answer>не планую</answer>
+    </question>
+  </stickytext>
+
+    <question type="multiselect" id="Q01300" max="2">
+      <text>
+        <p>13.
+          <b>Які почуття ви переживаєте, коли думаєте про майбутнє країни?</b>
+        </p>
+        <p>(оберіть не більше 2-х варіантів відповіді)</p>
+      </text>
+      <answer>надію</answer>
+      <answer>оптимізм</answer>
+      <answer>впевненість у майбутньому</answer>
+      <answer>песимізм</answer>
+      <answer>тривогу</answer>
+      <answer>страх</answer>
+      <answer>інше
+        <input placeholder="напишіть"/>
+      </answer>
+      <answer>важко відповісти</answer>
+    </question>
+    
+<question type="multiselect" id="Q01400">
+      <text>
+        <p>14.
+          <b>Які почуття викликають у вас події, що відбуваються зараз в Україні?</b>
+        </p>
+        <p>(позначте все необхідне)</p>
+      </text>
+      <answer>гнів, злість</answer>
+      <answer>гордість</answer>
+      <answer>горе</answer>
+      <answer>надію, оптимізм</answer>
+      <answer>ненависть</answer>
+      <answer>образу</answer>
+      <answer>відчай, песимізм</answer>
+      <answer>радість</answer>
+      <answer>співчуття</answer>
+      <answer>страх</answer>
+      <answer>тривогу</answer>
+      <answer>впевненість у майбутньому</answer>
+      <answer>інше
+        <input placeholder="напишіть"/>
+      </answer>
+      <answer>важко відповісти</answer>
+    </question>
+    <question type="multiselect" id="Q01500">
+      <text>
+        <p>15.
+          <b>Які почуття ви переживаєте, коли думаєте про події, що відбуваються у місті (селі), громаді, де ви мешкаєте?</b>
+        </p>
+        <p>(позначте все необхідне)</p>
+      </text>
+      <answer>гнів, злість</answer>
+      <answer>гордість</answer>
+      <answer>горе</answer>
+      <answer>надію, оптимізм</answer>
+      <answer>ненависть</answer>
+      <answer>образу</answer>
+      <answer>відчай, песимізм</answer>
+      <answer>радість</answer>
+      <answer>співчуття</answer>
+      <answer>страх</answer>
+      <answer>тривогу</answer>
+      <answer>впевненість у майбутньому</answer>
+      <answer>інше
+        <input placeholder="напишіть"/>
+      </answer>
+      <answer>важко відповісти</answer>
+    </question>
+    <question type="multiselect" id="Q01600">
+      <text>
+        <p>16.
+          <b>Які почуття ви переживаєте, коли думаєте про події, що відбуваються у вашому закладі освіти?</b>
+        </p>
+        <p>(позначте все необхідне)</p>
+      </text>
+      <answer>гнів, злість</answer>
+      <answer>гордість</answer>
+      <answer>горе</answer>
+      <answer>надію, оптимізм</answer>
+      <answer>ненависть</answer>
+      <answer>образу</answer>
+      <answer>відчай, песимізм</answer>
+      <answer>радість</answer>
+      <answer>співчуття</answer>
+      <answer>страх</answer>
+      <answer>тривогу</answer>
+      <answer>впевненість у майбутньому</answer>
+      <answer>інше
+        <input placeholder="напишіть"/>
+      </answer>
+      <answer>важко відповісти</answer>
+    </question>
+  </stickytext>
+
+  <stickytext>
+    <text>
+      <p>
+        <b>Якою мірою вас особисто напружують стосунки і конфлікти з нижченаведеного переліку</b>
+      </p>
+      <p>Оцініть у балах, де 0 – зовсім не напружують, 5 – дуже напружують)</p>
+    </text>
+    <question type="scale" from="0" to="5">
+      <text>
+        <p>17.1
+          <b>з керівництвом освітньою галуззю</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <p>17.2
+          <b>з керівництвом закладу освіти</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <p>17.3
+          <b>з колегами, педагогічним колективом</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <p>17.4
+          <b>з учнями, групами учнів</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <p>17.5
+          <b>з батьками учнів</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <p>17.6
+          <b>з місцевою владою</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <p>17.7
+          <b>міжперсональні стосунки поза роботою</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" from="0" to="5">
+      <text>
+        <p>17.8
+          <b>інше</b>
+        </p>
+      </text>
+      <input placeholder="напишіть"/>
+    </question>
+  </stickytext>
+
+
+   <question type="context">
+  <text>
+   <p>Наступні кілька питань - про Ваш досвід МЕДІАОСВІТИ (навчаннямедіаграмотності, безпечній і розвивальній взаємодії з різними медіа, аналізу медіатекстів тощо) </p>
+   <p>Перехід на наступний екран - натиснути клавішу "ОК"</p>
+  </text>
+
+  </question>
+   <question type="multiselect" id="Q01800" max="6">
+    <text>
+    <p>
+    <b>Чи викладаєте ви в школі МЕДІАОСВІТУ, наприклад, якийсь медіаосвітній курс? </b>
+    </p>
+    </text>
+      <answer>Ні, ще не вивкладав (не викладала)</answer>
+      <answer>Так, викладала (викладав) курс "МЕДІАКУЛЬТУРА" для старшокласників</answer>
+      <answer>Так, викладала (викладав) інший курс 
+         <input placeholder="напишіть, який саме"/>
+      </answer>
+      <answer>Проводила (проводив) окремі уроки медіаграмотності</answer>
+      <answer>Веду гурток або студію медіаосвітнього напряму (напишіть, наякий саме) 
+         <input placeholder="гуртки"/>
+      </answer>
+      <answer>Проводжу позакласні медіаосвітні заходи (виховні години тощо)</answer>
+      <answer>Не знаю досі, що таке медіаосвіта і медіаграмотність</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+
+   <question type="multiselect" id="Q01900" max="6">
+    <text>
+    <p>
+    <b>Чи навчалися ви здійснювати МЕДІАОСВІТУ? </b>
+    </p>
+    </text>
+      <answer>Ні, ще не навчався (не навчалася)</answer>
+      <answer>Проходила (проходив) безкоштовні дистанційні курси онлайн (на платформі Prometheus, EdEra) 
+         <input placeholder="курси"/>
+      </answer>
+      <answer>Проходила (проходив) курси онлайн (на платформі "Дія") 
+         <input placeholder="курси"/>
+      </answer>
+      <answer>Проходила (проходив) курси онлайн на інших платформах Cursera  тощо) 
+         <input placeholder="курси"/>
+      </answer>
+      <answer>Проходила (проходив) навчання у межах медіаосвітніх проектів
+         <input placeholder="проекти"/></answer>
+      <answer>Беру участь у тематичних конференціях і вебінарах</answer>
+      <answer>Беру участь у навчально-методичних заходах у межах всеукраїнського експерименту з медіаосвіти</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+      
+    <question type="select" id="Q02000">
+      <text>
+        <p>20.
+          <b>Чи практикуєте Ви медіадієту (проведення часу без гаджетів, зокремабез смартфону)? </b>
+        </p>
+      </text>
+      <answer>Так, часто</answer>
+      <answer>Так, іноді</answer>
+      <answer>Не знав, що так можна</answer>
+      <answer goto="Q02200">Не роблю медіапаузу, я постійно онлайн</answer>
+      <answer goto="Q02200">Важко відповісти</answer>
+    </question>
+
+    <question type="select" id="Q02100">
+      <text>
+        <p>21.
+          <b>Якщо Ви практикуєте медіадієту, зазначте скільки часу зазвичай триваєВаша медіапауза? </b>
+        </p>
+      </text>
+      <answer>Добу або й кілька діб</answer>
+      <answer>Годину або кілька годин</answer>
+      <answer>Моя медіапауза вимірюється хвилинами</answer>
+      <answer>Як вийде</answer>
+      <answer>Важко відповісти</answer>
+    </question>
+
+    <question type="context" id="Q02200">
+      <text>
+        <p>Наступні кілька питань - про те, що Ви зазвичай робите, щоб відпочити, відновитися. </p>
+        <p>Перехід на наступний екран - натиснути клавішу "ОК".</p>
+      </text>
+    </question>
+
+  <question type="select" id="Q02201">
+      <text>
+        <p>22.1 Як часто Ви зазвичай ось так відпочиваєте?</p>
+        <p>
+          <b>Проводжу час з друзями на прогулянці, спортмайданчику</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>інколи</answer>
+      <answer>часто</answer>
+   </question>
+
+  <question type="select" id="Q02202">
+      <text>
+        <p>22.2 Як часто Ви зазвичай ось так відпочиваєте?</p>
+        <p>
+          <b>Граю з друзями в онлайн-ігри</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>інколи</answer>
+      <answer>часто</answer>
+   </question>
+
+   <question type="select" id="Q02203">
+     <text>
+        <p>22.3 Як часто Ви зазвичай ось так відпочиваєте?</p>
+        <p>
+          <b>Спілкуюся з друзями в соцмережах</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>інколи</answer>
+      <answer>часто</answer>
+   </question>
+
+  <question type="select" id="Q02204">
+      <text>
+        <p>22.4 Як часто Ви зазвичай ось так відпочиваєте?</p>
+        <p>
+          <b>Усамітнююся і читаю книги</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>інколи</answer>
+      <answer>часто</answer>
+   </question>
+
+<question type="select" id="Q02204">
+      <text>
+        <p>22.4 Як часто Ви зазвичай ось так відпочиваєте?</p>
+        <p>
+          <b>Гуляю на вулиці наодинці або займаюся фізичними вправами на повітрі </b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>інколи</answer>
+      <answer>часто</answer>
+   </question>
+
+
+<question type="select" id="Q02205">
+      <text>
+        <p>22.5 Як часто Ви зазвичай ось так відпочиваєте?</p>
+        <p>
+          <b>Спілкуюсь з батьками, рідними</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>інколи</answer>
+      <answer>часто</answer>
+   </question>
+
+<question type="select" id="Q02206">
+      <text>
+        <p>22.6 Як часто Ви зазвичай ось так відпочиваєте?</p>
+        <p>
+          <b>Дивлюсь фільми, серіали в компанії друзів або рідних, обговорюємо разом те, що подивилися</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>інколи</answer>
+      <answer>часто</answer>
+   </question>
+
+<question type="select" id="Q02207">
+      <text>
+        <p>22.7 Як часто Ви зазвичай ось так відпочиваєте?</p>
+        <p>
+          <b>Дивлюся фільми, серіали для себе (без обговорень)</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>інколи</answer>
+      <answer>часто</answer>
+   </question>
+ 
+<question type="select" id="Q02209">
+      <text>
+        <p>22.9 Як часто Ви зазвичай ось так відпочиваєте?</p>
+        <p>
+          <b>Лягаю спати і вдень, якщо втомлююся</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>інколи</answer>
+      <answer>часто</answer>
+   </question>
+
+
+   <question type="select" id="Q02300">
+     <text>
+       <p>23.
+         <b>До котрої години вечора (ночі) Ви зазвичай користуєтеся комп’ютером, планшетом, смартфоном? </b>
+       </p>
+     </text>
+     <answer>до 20:00-21:00</answer>
+     <answer>до 21:00-22:00</answer>
+     <answer>до 22:00-23:00</answer>
+     <answer>до 23:00-24:00</answer>
+     <answer>до 24:00-2:00 ночі</answer>
+     <answer>до 2:00-3:00 ночі</answer>
+     <answer>до 3:00-4:00 ранку</answer>
+     <answer>увечері не користуюся, або взагалі не користуюся</answer>
+     <answer>важко відповісти</answer>
+  </question>
+
+  <question type="select" id="Q02400">
+    <text>
+      <p>24.
+        <b>О котрій годині Ви зазвичай лягаєте спати в БУДНІЙ день?</b>
+      </p>
+    </text>
+    <answer>між 20:00 і 21:00</answer>
+    <answer>між 21:00 і 22:00</answer>
+    <answer>між 22:00 і 23:00</answer>
+    <answer>між 23:00 і 24:00</answer>
+    <answer>між 24:00 і 2:00 ночі</answer>
+    <answer>між 2:00 і 3:00 ночі</answer>
+    <answer>між 3:00 і 4:00 ранку</answer>
+  </question>
+
+<question type="select" id="Q02500">
+    <text>
+      <p>25.
+        <b>О котрій годині Ви зазвичай лягаєте спати у ВИХІДНИЙ день?</b>
+      </p>
+    </text>
+    <answer>між 20:00 і 21:00</answer>
+    <answer>між 21:00 і 22:00</answer>
+    <answer>між 22:00 і 23:00</answer>
+    <answer>між 23:00 і 24:00</answer>
+    <answer>між 24:00 і 2:00 ночі</answer>
+    <answer>між 2:00 і 3:00 ночі</answer>
+    <answer>між 3:00 і 4:00 ранку</answer>
+  </question>
+
+  <question type="select" id="Q02600">
+    <text>
+      <p>26. 
+       <b>Буває, що не лягаю спати всю ніч</b>
+      </p>
+    </text>
+    <answer>ніколи</answer>
+    <answer>інколи</answer>
+    <answer>часто</answer>
+    </question>
+
+
+    <question type="context" id="Q02700">
+      <text>
+        <p> Далі питання будуть стосуватися пандемії COVID-19, того, як цевисвітлюється в медіа і як Ви до цього ставитеся. </p>
+      </text>
+    </question>
+
+
+  <question type="scale" id="Q02701" from="1" to="5">
+    <text>
+      <p>Оцініть за п’ятибальною шкалою, де 1 – найменше, 5 – найбільше</p>
+      <p>27.1
+        <b>Як Ви думаєте, яка ймовірність того, що ви можете заразитися
+          коронавірусом?
+        </b>
+      </p>
+    </text>
+  </question>
+  <question type="scale" id="Q02702" from="1" to="5">
+    <text>
+      <p>Оцініть за п’ятибальною шкалою, де 1 – найменше, 5 – найбільше</p>
+      <p>27.2
+        <b>У зв'язку з пандемією COVID-19 наскільки ви відчуваєте фізичний
+          дискомфорт (болі, погане фізичне самопочуття, хворобливість)?
+        </b>
+      </p>
+    </text>
+  </question>
+
+  <question type="scale" id="Q02703" from="1" to="5">
+    <text>
+      <p>27.3
+        <b>Якою мірою ви відчуваєте психологічний дискомфорт (побоювання,
+          тривога, страх, паніка)?
+        </b>
+      </p>
+      <p>Оцініть за п’ятибальною шкалою, де 1 – найменше, 5 – найбільше</p>
+    </text>
+  </question>
+  <question type="scale" id="Q02704 "from="1" to="5">
+    <text>
+      <p>27.4
+        <b>Якою мірою ви відчуваєте загрозу заразитися через розвиток
+          епідемії?
+        </b>
+      </p>
+      <p>Оцініть за п’ятибальною шкалою, де 1 – найменше, 5 – найбільше</p>
+    </text>
+  </question>
+
+  <question type="select" id="Q02800">
+    <text>
+      <p>28.
+        <b>Я хворію (перехворів\перехворіла) на коронавірусну хворобу COVID-19</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q02900">
+    <text>
+      <p>29.
+        <b>Я знаходжуся в самоізоляції, бо був (була) в контакті з інфікованими
+          коронавірусом
+        </b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q03000">
+    <text>
+      <p>30.
+        <b>Я не хворію (не хворів / не хворіла) на COVID-19, але мої рідні або друзі
+          хворіли (або зараз хворіють)
+        </b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q03100">
+    <text>
+      <p>31.
+        <b>Я боюся захворіти на COVID-19</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q03200">
+    <text>
+      <p>32.
+        <b>Я переживаю, що мої рідні можуть захворіти на COVID-19</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q03300">
+    <text>
+      <p>33.
+        <b>Я стежу за повідомленнями в медіа про кількість хворих і померлих
+          від COVID-19
+        </b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q03400">
+    <text>
+      <p>34.
+        <b>Я вакцинувався (вакцинувалася) проти ковід
+        </b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+
+
+  <question type="select" id="Q03500">
+    <text>
+     <p>35. 
+       <b>Я слідкую за повідомленнями в медіа про кількість хворих і померлихвід COVID-19
+       </b>
+     </p>
+     </text>
+     <answer>так</answer>
+     <answer>ні</answer>
+     <answer>важко відповісти</answer>
+     </question>
+
+  <question type="select" id="Q03600">
+     <text>
+     <p>36.
+       <b>Я знаю, в якій зоні (зеленій, жовтій, помаранчевій чи червоній) адаптивного карантину зараз знаходиться місцевість, в якій проживаємоя родина 
+       </b>
+     </p>
+     </text>
+     <answer>так</answer>
+     <answer>ні</answer>
+     <answer>важко відповісти</answer>
+     </question>
+
+   <question type="select" id="Q03700">
+     <text>
+       <p>37.
+         <b>Я знаю, де можна перевірити інформацію про COVID-19 </b>
+       </p>
+     </text>
+     <answer>так</answer>
+     <answer>ні</answer>
+     <answer>важко відповісти</answer>
+     </question>
+
+   <question type="context" id="Q03800">
+     <text>
+       <p>Далі наводиться кілька суджень, частина з яких правдива, а частина – ні. </p>
+       <p>Спробуйте визначити, де правда, а де міф про COVID-19.</p>
+       <p>Оберіть один варіант відповіді</p>
+     </text>
+  </question>
+
+
+  <question type="select" id="Q03901">
+    <text>
+      <p>39.1
+        <b>Якщо у Вас пропав нюх, і Ви перестали відчувати смак, то це - точно
+          COVID-19
+        </b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>
+        <b>ВІДПОВІДЬ: Якщо у Вас пропав нюх, і Ви перестали відчувати смак, то це - точно
+          COVID-19
+        </b>
+      </p>
+      <p>УВАГА! ЦЕ МІФ! Хоча таке буває при COVID-19, але буває і з інших
+        причин
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03902">
+    <text>
+      <p>39.2
+        <b>Якщо ви можете затримати дихання на 10 секунд, у вас немає
+          COVID-19
+        </b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>
+        <b>ВІДПОВІДЬ: Якщо ви можете затримати дихання на 10 секунд, у вас немає
+          COVID-19
+        </b>
+      </p>
+      <p>УВАГА! ЦЕ МІФ! Насправді, затримка дихання не виявляє хворобу.</p>
+    </text>
+  </question>
+  <question type="select" id="Q03903">
+    <text>
+      <p>39.3
+        <b>Небезпечно будь-яким способом спілкуватися з хворими на COVID-19</b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>
+        <b>ВІДПОВІДЬ: Небезпечно будь-яким способом спілкуватися з хворими на COVID-19</b>
+      </p>
+      <p>УВАГА! ЦЕ ШКІДЛИВИЙ МІФ! Насправді, підтримувати хвору людину
+        спілкуванням по телефону - безпечно
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03904">
+    <text>
+      <p>39.4
+        <b>Тепло й вологість зупиняють поширення COVID-19</b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>
+        <b>ВІДПОВІДЬ: Тепло й вологість зупиняють поширення COVID-19</b>
+      </p>
+      <p>УВАГА! ЦЕ МІФ! Насправді, тепло й вологість НЕ зупиняють поширення
+        COVID-19
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03905">
+    <text>
+      <p>39.5
+        <b>Регулярне промивання носа соляним розчином запобігає COVID-19</b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>
+        <b>ВІДПОВІДЬ: Регулярне промивання носа соляним розчином запобігає COVID-19</b>
+      </p>
+      <p>УВАГА! ЦЕ МІФ! Насправді, регулярне промивання носа соляним розчином НЕ
+        запобігає COVID-19
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03906">
+    <text>
+      <p>39.6
+        <b>У поширенні COVID-19 винні китайці</b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>
+        <b>ВІДПОВІДЬ: У поширенні COVID-19 винні китайці</b>
+      </p>
+      <p>УВАГА! ЦЕ ШКІДЛИВИЙ МІФ! Насправді, COVID-19 вперше виявлено в Китаї,
+        але зараз це - загальна проблема для всього людства
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03907">
+    <text>
+      <p>39.7
+        <b>Якщо довго постійно носити медичну маску, це може призвести до
+          нестачі кисню або надлишку вуглекислого газу
+        </b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19. Оберіть один
+        варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>
+        <b>ВІДПОВІДЬ: Якщо довго постійно носити медичну маску, це може призвести до
+          нестачі кисню або надлишку вуглекислого газу
+        </b>
+      </p>
+      <p>УВАГА! ЦЕ МІФ! Насправді, якщо носити маску правильно, вона не
+        шкодить
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03908">
+    <text>
+      <p>39.8
+        <b>Антибіотики не лікують від вірусів</b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>ЦЕ ПРАВДА!</p>
+      <p>
+        <b>ВІДПОВІДЬ: Антибіотики не лікують від вірусів</b>
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03909">
+    <text>
+      <p>39.9
+        <b>COVID-19 не передається через укуси комарів</b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>ЦЕ ПРАВДА!</p>
+      <p>
+        <b>ВІДПОВІДЬ: COVID-19 не передається через укуси комарів</b>
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03910">
+    <text>
+      <p>39.10
+        <b>Вживання алкоголю не запобігає COVID-19 і не лікує хворобу.</b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>ЦЕ ПРАВДА!</p>
+      <p>
+        <b>ВІДПОВІДЬ: Вживання алкоголю не запобігає COVID-19 і не лікує хворобу.</b>
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03911">
+    <text>
+      <p>39.11
+        <b>Варто підтримувати дистанційно знайомих, які захворіли на COVID-19, і
+          допомагати їм
+        </b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>ЦЕ ПРАВДА!</p>
+      <p>
+        <b>ВІДПОВІДЬ: Варто підтримувати дистанційно знайомих, які захворіли на COVID-19, і
+          допомагати їм
+        </b>
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q03912">
+    <text>
+      <p>39.12
+        <b>Споживання гострого перцю не допоможе вилікувати COVID-19</b>
+      </p>
+      <p>Спробуйте визначити, де правда, а де міф про COVID-19.
+        Оберіть один варіант відповіді
+      </p>
+    </text>
+    <answer>Це правда</answer>
+    <answer>Це міф</answer>
+    <answer>Важко відповісти</answer>
+    <answer>Байдуже, це не має значення</answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>ЦЕ ПРАВДА!</p>
+      <p>
+        <b>ВІДПОВІДЬ: Споживання гострого перцю не допоможе вилікувати COVID-19</b>
+      </p>
+    </text>
+  </question>
+
+  <question type="context" id="Q04000">
+    <text>
+      <p>Далі наводяться судження про взаємодію з медіа, з якими Ви можете бутизгодні, або не погоджуватися. Обирайте одну із запропонованих відповідей </p>
+      <p>Перехід на наступний екран - натиснути клавішу "ОК".</p>
+    </text>
+  </question>
+
+  <question type="select" id="Q04001">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.1
+        <b>Я часто помічаю логічні неузгодженості між змістом
+          суспільно-політичних телепередач і життєвими реаліями
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04002">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.2
+        <b>Зазвичай мені вдається помічати фальш у повідомленнях засобів масової
+          інформації
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04003">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.3
+        <b>Я переглядаю кілька передач різних телеканалів, щоб зіставити різні
+          тлумачення подій
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04004">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.4
+        <b>Після перегляду телепередач звертаюся до інших джерел за ширшими
+          повідомленнями та коментарями
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04005">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.5
+        <b>Коли працює телевізор, для мене нічого іншого не існує</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04006">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.6
+        <b>Я забуваю власні труднощі і проблеми, влаштувавшись перед
+          телевізором
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.7
+        <b>У нашій сім’ї є правила перегляду телепередач</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.8
+        <b>Коли я заходжу в Інтернет, для мене решта перестає існувати</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04009">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.9
+        <b>Я забуваю про власні труднощі і проблеми, коли перебуваю в Інтернеті</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04010">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.10
+        <b>У нашій сім’ї є правила користування Інтернетом</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04011">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.11
+        <b>У мене виникала думка, що мені слід зменшити час перегляду
+          телепередач
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04012">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.12
+        <b>У мене виникала думка, що мені слід зменшити час перебування в
+          Інтернеті
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04013">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.13
+        <b>Мене дратують обставини, які перешкоджають продовженню гри на
+          комп’ютері (смартфоні)
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04014">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.14
+        <b>Я вибираю з поміж програм телебачення те, що вважаю за потрібне
+          переглянути
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04015">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.15
+        <b>Я знаю, яка інформація мені зараз не потрібна</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04016">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.16
+        <b>Є інформація, яку я не буду дивитися за жодних обставин</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04017">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.17
+        <b>Коли я шукаю інформацію, то зосереджуюся виключно на пошуку
+          необхідної для мене, не відволікаюся на іншу
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04018">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.18
+        <b>Я використовую телевізор як фон, займаючись іншими справами</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04019">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.19
+        <b>Я завжди планую, чим буду займатися в Інтернеті (що і коли буду
+          дивитися по телевізору)
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04020">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.20
+        <b>Я регулюю і обмежую своє споживання інформації</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04021">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.21
+        <b>Я часто знаходжу докази, щоб спростувати інформацію</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04022">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.22
+        <b>Я знаю, хто є власниками телеканалів, які я дивлюся</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04023">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.23
+        <b>Якщо я дізнаюсь, що інформація походить з країни-агресора, не
+          витрачаю на неї час, шукаю інше джерело
+        </b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+  <question type="select" id="Q04024">
+    <text>
+      <p>
+        <b>Чи згодні Ви з наведеним нижче судженням?</b>
+      </p>
+      <p>Оберіть одну із запропонованих відповідей</p>
+      <p>40.24
+        <b>Я свідомо ставлюся до будь-якої інформації</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>важко відповісти</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+  </question>
+
+
+  <question type="select" id="Q04101">
+    <text>
+      <p>Далі кілька запитань про досвід вашої взаємодії з медіа.
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.1
+        <b>Порівняти інформацію з різних сайтів, щоб вирішити, чи є вона
+          правдивою
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04102">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.2
+        <b>Змінити налаштування браузера</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04103">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.3
+        <b>Додати сайт у закладки</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04104">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.4
+        <b>Заблокувати небажану рекламу або спам</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04105">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.5
+        <b>Видалити історію відвідування сайтів</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04106">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.6
+        <b>Змінити налаштування конфіденційності в профілі соціальної мережі</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04107">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.7
+        <b>Використовувати кнопку "надіслати скаргу" (за допомогою якої ви,
+          наприклад, можете повідомити про використання вашого зображення без
+          дозволу)
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04108">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.8
+        <b>Блокувати повідомлення від того, з ким не хочете розмовляти</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04109">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.9
+        <b>Блокувати спливаючі вікна (непрохані вікна, які з'являються під час
+          пошуку інформації в Інтернеті)
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04110">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.10
+        <b>Знайти інформацію про те, як безпечно користуватися Інтернетом</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04111">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.11
+        <b>Опублікувати коментар до блогу, на сайті або форумі</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04112">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.12
+        <b>Завантажити відео чи музику в соціальні мережі</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04113">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.13
+        <b>Створити блог</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04114">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.14
+        <b>Придбати в Інтернет-магазині потрібну програму і встановити її</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04115">
+    <text>
+      <p>
+        <b>Які з цих речей ви вмієте робити в Інтернеті?</b>
+      </p>
+      <p>41.15
+        <b>Продати щось за допомогою Інтернету</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04116">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити в Інтернеті?
+        </b>
+      </p>
+      <p>41.16
+        <b>Завантажити застосунки (мобільні додатки)</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04117">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити в Інтернеті?
+        </b>
+      </p>
+      <p>41.17
+        <b>Деактивувати функцію, що показує Ваше географічне положення (на
+          Facebook, Google Maps тощо)
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04201">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.1
+        <b>Підключитися до нової Wi-Fi мережі</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04202">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>41.2
+        <b>Блокувати сповіщення від різних застосунків (додатків)</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04203">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.3
+        <b>Блокувати спливаючі вікна, що містять рекламу</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04204">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.4
+        <b>Захистити смартфон за допомогою PIN-коду чи екранного блокування</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04205">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.5
+        <b>Оновити статус у соціальній мережі, якою Ви найчастіше
+          користуєтесь
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04206">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.6
+        <b>Знайти інформацію про те, як безпечно користуватись смартфонами</b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04207">
+    <text>
+      <p> 
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.7
+        <b>Порівняти різні додатки зі схожими функціями, щоб вибрати найкращий
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04208">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.8
+        <b>Зробити знімок або коротке відео та завантажити його в соціальну
+          мережу
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04209">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.9
+        <b>Порівняти в різних інтернет-магазинах потрібні товари і вибрати
+          найкращий
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04210">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.10
+        <b>Зробити інтернет-платіж чи провести банківську
+          операцію
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04211">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.11
+        <b>Взяти участь у лотереї чи конкурсі в Інтернеті, щоб виграти гроші або
+          цінні подарунки
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04212">
+    <text>
+      <p>
+        <b>Які з цих речей Ви вмієте робити за допомогою СМАРТФОНА ЧИ
+          ПЛАНШЕТА?
+        </b>
+      </p>
+      <p>42.12
+        <b>Звернутися по допомогу, коли стикаєтеся з небезпеками чи
+          неприємностями в Інтернеті
+        </b>
+      </p>
+    </text>
+    <answer>вмію</answer>
+    <answer>не вмію</answer>
+    <answer>важко відповісти</answer>
+  </question>
+
+
+  <question type="multiselect" id="Q04300">
+    <text>
+      <p>Далі кілька запитань присвячено особливостям дистанційного навчання і пов'язаними з цим змінами у вашому житті, самопочутті, взаємодії з медіа
+      </p>
+        <p>43. <b>Яку форму дистанційної освіти найчастіше використовують у вашій
+          школі?
+        </b>
+      </p>
+      <p>оберіть потрібне</p>
+    </text>
+    <answer>уроки проходять онлайн з відеозв'язком, присутні одночасно вчитель та учні</answer>
+    <answer>уроки проходять онлайн, але без відеозв'язку, присутні одночасно вчитель та учні</answer>
+    <answer>вчителі публікують або надсилають матеріали уроків, а учні дивляться
+      їх та виконують завдання
+    </answer>
+    <answer>частина уроків проводиться онлайн, а частина надсилається учням
+      - на вибір учителів
+    </answer>
+    <answer>жодні уроки через інтернет не проводяться, вчителі дають
+      завдання по телефону
+    </answer>
+    <answer>інше
+      <input placeholder="напишіть, що саме"/>
+    </answer>
+  </question>
+
+  <question type="multiselect" id="Q04400">
+    <text>
+      <p>44.
+        <b>Які з цих платформ використовують для дистанційного навчання у Вашій
+          школі?
+        </b>
+      </p>
+      <p>Оберіть усе потрібне</p>
+    </text>
+    <answer>Moodle</answer>
+    <answer>Google Classroom</answer>
+    <answer>Zoom</answer>
+    <answer>ClassDojo</answer>
+    <answer>Classtime</answer>
+    <answer>LearningApps.org</answer>
+    <answer>Padlet</answer>
+    <answer>G Suite for Education</answer>
+    <answer>Microsoft Teams</answer>
+    <answer>Google Meet</answer>
+    <answer>GoogleDoc</answer>
+    <answer>Skype</answer>
+    <answer>Youtube</answer>
+    <answer>Telegram</answer>
+    <answer>Вайбер</answer>
+    <answer>Фейсбук</answer>
+    <answer>Електронна пошта</answer>
+    <answer>Вайбер</answer>
+    <answer>Фейсбук</answer>
+    <answer>Тіт-ток</answer>
+    <answer>Ваші варіанти
+      <input placeholder="напишіть, що саме"/>
+    </answer>
+  </question>
+  <question type="multiselect" id="Q04500">
+    <text>
+      <p>45.
+        <b>Які нові платформи Вам довелося засвоїти для дистанційного
+          навчання?
+        </b>
+      </p>
+      <p>оберіть усе потрібне</p>
+    </text>
+    <answer>Moodle</answer>
+    <answer>Google Classroom</answer>
+    <answer>Zoom</answer>
+    <answer>ClassDojo</answer>
+    <answer>Classtime</answer>
+    <answer>LearningApps.org</answer>
+    <answer>Padlet</answer>
+    <answer>G Suite for Education</answer>
+    <answer>Microsoft Teams</answer>
+    <answer>Google Meet</answer>
+    <answer>GoogleDoc</answer>
+    <answer>Skype</answer>
+    <answer>Youtube</answer>
+    <answer>Telegram</answer>
+    <answer>Вайбер</answer>
+    <answer>Фейсбук</answer>
+    <answer>Електронна пошта</answer>
+    <answer>Тіт-ток</answer>
+    <answer>Ваші варіанти
+      <input placeholder="напишіть, що саме"/>
+    </answer>
+  </question>
+
+  <question type="select" id="Q04600">
+    <text>
+      <p>46.
+        <b>Чи маєте ви потребу в якісних медіа, які забезпечують точною, збалансованою і перевіреною інформацією?</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+
+  <stickytext>
+    <text>
+      <p>
+        <b>Наскільки важливим для вас для вибору інформаційного сайту або каналу телебачення є:</b>
+      </p>
+      <p>Оцініть у балах, від 1 –зовсім не важливі, 5 – дуже важливі</p>
+    </text>
+    <question type="scale" from="1" to="5">
+      <text>
+        <p>
+          <b>унікальність змісту</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04701" from="1" to="5">
+      <text>
+        <p>47.1
+          <b>корисність змісту</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04702" from="1" to="5">
+      <text>
+        <p>47.2
+          <b>зручність користування сайтом</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04703" from="1" to="5">
+      <text>
+        <p>47.3
+          <b>повнота інформації</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04704" from="1" to="5">
+      <text>
+        <p>47.4
+          <b>структурна організація змісту</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04705" from="1" to="5">
+      <text>
+        <p>47.5
+          <b>несуперечливість змісту</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04706" from="1" to="5">
+      <text>
+        <p>47.6
+          <b>простота повідомлення</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04707" from="1" to="5">
+      <text>
+        <p>47.7
+          <b>глибина аналізу подій</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04708" from="1" to="5">
+      <text>
+        <p>47.8
+          <b>відсутність брехні</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04709" from="1" to="5">
+      <text>
+        <p>47.9
+          <b>схожість позиції із вашою</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04710" from="1" to="5">
+      <text>
+        <p>47.10
+          <b>своєчасність повідомлень</b>
+        </p>
+      </text>
+    </question>
+    <question type="scale" id="Q04711" from="1" to="5">
+      <text>
+        <p>47.11
+          <b>збалансованість точок зору на подію</b>
+        </p>
+      </text>
+    </question>
+
+    <question type="scale" id="Q04712" from="1" to="5">
+      <text>
+        <p>47.12
+          <b>інше</b>
+        </p>
+      </text>
+      <input placeholder="напишіть"/>
+    </question>
+  </stickytext>
+
+
+  <question type="context" id="Q04800">
+    <text>
+      <p>Далі кілька питань будуть стосуватися ставлення до дистанційного
+        навчання під час карантинних обмежень
+      </p>
+      <p>
+        Коли будете готові продовжити, натисніть "ОК"
+      </p>
+    </text>
+  </question>
+
+  <question type="select" id="Q04801">
+    <text>
+      <p>48.1.
+        <b>Мені набридли карантинні обмеження</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04802">
+    <text>
+      <p>48.2.
+        <b>Я втомився (втомилася) від дистанційного навчання</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04803">
+    <text>
+      <p>48.3.
+        <b>Мене багато що дратує в дистанційному навчанні</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04804">
+    <text>
+      <p>48.4.
+        <b>Мені більше подобається дистанційне навчання, ніж ходити в школу</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04805">
+    <text>
+      <p>48.5.
+        <b>При дистанційному навчанні я можу робити все так і тоді, як мені
+          зручніше
+        </b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04806">
+    <text>
+      <p>48.6.
+        <b>При дистанційному навчанні я більше відчуваю перевантаження.</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q04807">
+    <text>
+      <p>48.7.
+        <b>Під час дистанційного навчання через карантин я загалом став (стала) спати:</b>
+      </p>
+    </text>
+    <answer>більше</answer>
+    <answer>менше</answer>
+    <answer>тривалість сну не змінилася</answer>
+  </question>
+
+
+  <question type="multiselect" id="Q04900">
+    <text>
+      <p>49.
+        <b>Які з перелічених нижче проблем середньої освіти турбують вас особисто найбільшою мірою?</b>
+      </p>
+      <p>Позначте все необхідне</p>
+    </text>
+    <answer>незадовільний стан матеріально-технічного забезпечення шкіл (бракує комп’ютерів, лабораторного обладнання тощо)</answer>
+    <answer>застарілі методики і форми навчання</answer>
+    <answer>немає якісних підручників, зокрема електронних та інтерактивних</answer>
+    <answer>застарілий, нецікавий зміст навчальних предметів</answer>
+    <answer>здобуті в школі теоретичні знання діти не вміють застосовувати в повсякденному житті</answer>
+    <answer>низька мотивація навчання у дітей</answer>
+    <answer>брак у педагогів належної мотивації для роботи з дітьми та підвищення свого професійного рівня (через низькі зарплати, брак дієвих форм заохочення)</answer>
+    <answer>постійні побори з батьків (так звані “благодійні внески” і т. ін.)</answer>
+    <answer>закриття сільських шкіл, проблеми з доставкою дітей до опорної школи</answer>
+    <answer>інше
+      <input placeholder="напишіть"/>
+    </answer>
+    <answer>важко відповісти</answer>
+    <answer>жодна з проблем середньої освіти мене особисто не турбує</answer>
+  </question>
+
+  <question type="select" id="Q05000">
+    <text>
+      <p>50.
+        <b>Чи вважаєте ви, що українська освіта загалом розвивається у правильному напрямі?</b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+
+  <question type="select" id="Q05100">
+    <text>
+      <p>51.
+        <b>Є проблеми професійного розвитку, які я хотів (хотіла) б вирішити.
+        </b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05200">
+    <text>
+      <p>52.
+        <b>Є проблеми професійного розвитку, вирішення яких не забезпечене системою післядипломної педагогічної освіти
+        </b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05300">
+    <text>
+      <p>53.
+        <b>Я знаю, де і яким чином мені здобути можливості для мого професійного зростання
+        </b>
+      </p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>важко відповісти</answer>
+  </question>
+
+  <question type="select" id="Q05401">
+    <text>
+      <p>1.
+        <b>Я зацікавлена (зацікавлений) у постійному професійному розвитку</b>
+      </p>
+    </text>
+    <answer>цілком згоден (згодна)</answer>
+    <answer>скоріше згоден (згодна), чим не згоден (не згодна)</answer>
+    <answer>скоріше не згоден (не згодна), чим згоден (згодна)</answer>
+    <answer>повністю не згоден (не згодна)</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05402">
+    <text>
+      <p>2.
+        <b>Мене влаштовує ситуація забезпечення можливостей мого професійного розвитку</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, чим не згоден</answer>
+    <answer>скоріше не згоден, чим згоден</answer>
+    <answer>повністю не згоден</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  
+  <question type="multiselect" id="Q05403">
+    <text>
+      <p>3.
+        <b>Найбільш потрібним для мене щодо мого професійного і особистісного зростання я вважаю:
+        </b>
+      </p>
+      <p>оберіть усе потрібне</p>
+    </text>
+    <answer>удосконалення вміння саморегуляції та опанування стресів</answer>
+    <answer>поліпшення соціальних умінь, здатності домовлятися і протистояти</answer>
+    <answer>розвиток здатності впливати на інших</answer>
+    <answer>підвищення своєї цифрової компетентності</answer>
+    <answer>розвиток уміння розпізнавати фейки і протистояти медійним маніпуляціям</answer>
+    <answer>підвищення недискримінаційності спілкування, підтримка почуття гідності</answer>
+    <answer>підвищення мотивації до власного професійного розвитку</answer>
+  </question>
+
+
+  <question type="context" id="Q05500">
+    <text>
+      <p>Далі кілька питань – про проблеми дискримінаційності в освіті
+      </p>
+      <p>Коли будете готові продовжити, натисніть "ОК"</p>
+    </text>
+  </question>
+  <question type="select" id="Q05501">
+    <text>
+      <p>
+        <b>Наскільки часто ви стикаєтесь із ситуаціями, в яких проявляється дискримінація за різними ознаками:
+        </b>
+      </p>
+      <p>55.1.
+        <b>цифрова нерівність</b>
+      </p>
+    </text>
+    <answer>часто</answer>
+    <answer>скоріше часто, ніж зрідка</answer>
+    <answer>скоріше зрідка, ніж часто</answer>
+    <answer>зрідка</answer>
+    <answer>ніколи</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05502">
+    <text>
+      <p>
+        <b>Наскільки часто Ви стикаєтесь із ситуаціями, в яких проявляється дискримінація за різними ознаками:
+        </b>
+      </p>
+      <p>55.2.
+        <b>гендерно обумовлене насильство</b>
+      </p>
+    </text>
+    <answer>часто</answer>
+    <answer>скоріше часто, ніж зрідка</answer>
+    <answer>скоріше зрідка, ніж часто</answer>
+    <answer>зрідка</answer>
+    <answer>ніколи</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05503">
+    <text>
+      <p>
+        <b>Наскільки часто Ви стикаєтесь із ситуаціями, в яких проявляється дискримінація за різними ознаками:
+        </b>
+      </p>
+      <p>55.3.
+        <b>дискримінаційне ставлення до людей з інвалідністю, кіберпротезами</b>
+      </p>
+    </text>
+    <answer>часто</answer>
+    <answer>скоріше часто, ніж зрідка</answer>
+    <answer>скоріше зрідка, ніж часто</answer>
+    <answer>зрідка</answer>
+    <answer>ніколи</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05504">
+    <text>
+      <p>
+        <b>Наскільки часто Ви стикаєтесь із ситуаціями, в яких проявляється дискримінація за різними ознаками:
+        </b>
+      </p>
+      <p>55.4.
+        <b>стигматизація і приниження переселенців</b>
+      </p>
+    </text>
+    <answer>часто</answer>
+    <answer>скоріше часто, ніж зрідка</answer>
+    <answer>скоріше зрідка, ніж часто</answer>
+    <answer>зрідка</answer>
+    <answer>ніколи</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05505">
+    <text>
+      <p>
+        <b>Наскільки часто Ви стикаєтесь із ситуаціями, в яких проявляється дискримінація за різними ознаками:
+        </b>
+      </p>
+      <p>55.5
+        <b>булінг і цькування</b>
+      </p>
+    </text>
+    <answer>часто</answer>
+    <answer>скоріше часто, ніж зрідка</answer>
+    <answer>скоріше зрідка, ніж часто</answer>
+    <answer>зрідка</answer>
+    <answer>ніколи</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05506">
+    <text>
+      <p>
+        <b>Наскільки часто Ви стикаєтесь із ситуаціями, в яких проявляється дискримінація за різними ознаками:
+        </b>
+      </p>
+      <p>55.6.
+        <b>інші форми дискримінації</b>
+      </p>
+    </text>
+    <answer>часто</answer>
+    <answer>скоріше часто, ніж зрідка</answer>
+    <answer>скоріше зрідка, ніж часто</answer>
+    <answer>зрідка</answer>
+    <answer>ніколи</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  
+
+  <question type="select" id="Q05601">
+    <text>
+      <p>
+        <b>Я знаю як саме потрібно діяти, щоб зменшити:
+        </b>
+      </p>
+      <p>56.1.
+        <b>цифрову нерівність</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05602">
+    <text>
+      <p>
+        <b>Я знаю як саме потрібно діяти, щоб зменшити:
+        </b>
+      </p>
+      <p>56.2.
+        <b>гендерно обумовлене насильство</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05603">
+    <text>
+      <p>
+        <b>Я знаю як саме потрібно діяти, щоб зменшити:
+        </b>
+      </p>
+      <p>56.3.
+        <b>дискримінаційне ставлення до людей з інвалідністю, кіберпротезами</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05604">
+    <text>
+      <p>
+        <b>Я знаю як саме потрібно діяти, щоб зменшити:
+        </b>
+      </p>
+      <p>56.4.
+        <b>стигматизацію і приниження переселенців</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05605">
+    <text>
+      <p>
+        <b>Я знаю як саме потрібно діяти, щоб зменшити:
+        </b>
+      </p>
+      <p>56.5.
+        <b>булінг і цькування</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>важко відповісти</answer>
+  </question>
+  <question type="select" id="Q05606">
+    <text>
+      <p>
+        <b>Я знаю як саме потрібно діяти, щоб зменшити:
+        </b>
+      </p>
+      <p>56.6.
+        <b>інші форми дискримінації</b>
+      </p>
+    </text>
+    <answer>цілком згоден</answer>
+    <answer>скоріше згоден, ніж не згоден</answer>
+    <answer>скоріше не згоден, ніж згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>зовсім не згоден</answer>
+    <answer>важко відповісти</answer>
+  </question>
+
+  <question type="select" id="Q05700">
+    <text>
+      <p>
+        <b>Як часто, на Вашу думку, трапляється таке?</b>
+        (Зазначте у відсотках, скільки людей таке роблять)
+      </p>
+    </text>
+    <answer>1. Хлопчик б’є хлопчика
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+    <answer>2. Дівчинка б’є хлопчика
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+    <answer>3. Хлопчик б’є дівчинку
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+    <answer>4. Дівчинка б’є дівчинку
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+    <answer>5. Діти беруть участь у групових бійках
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+    <answer>6. У сім’ї діти стикаються з тим, що тато б’є маму
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+    <answer>7. У сім’ї діти стикаються з тим, що мама б’є тата
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+    <answer>8. У сім’ї діти стикаються з тим, що дорослі б’ють дітей
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+    <answer>9. У сім’ї діти стикаються з тим, що дорослі кажуть одне одному щось погане
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+    <answer>10. У сім’ї діти стикаються з тим, що дорослі кажуть дітям щось погане
+      <input placeholder="напишіть відсоток у %"/>
+    </answer>
+  </question>
+
+  <question type="context" id="Q05800">
+    <text>
+      <p>Далі запитання про те, чи Ви вважаєте певну поведінку НОРМАЛЬНОЮ або НЕПРАВИЛЬНОЮ. Оберіть відповідь, яка найкраще описує те, що Ви думаєте. Оберіть одну і лише одну відповідь.
+      </p>
+      <p>Перехід на наступний екран - натиснути клавішу "ОК"</p>
+    </text>
+  </question>
+  <question type="select" id="Q05801">
+    <text>
+      <p>
+        <b>Припустимо, один хлопчик каже щось погане іншому хлопчикові, Івану.
+        </b>
+      </p>
+      <p>58.1.
+        <b>Як Ви вважаєте, це нормально, якщо Іван накричить на нього?</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+  <question type="select" id="Q05802">
+    <text>
+      <p>
+        <b>Припустимо, один хлопчик каже щось погане іншому хлопчикові, Івану
+        </b>
+      </p>
+      <p>58.2.
+        <b>Як Ви вважаєте, це нормально, якщо Іван його вдарить?</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+  <question type="select" id="Q05803">
+    <text>
+      <p>
+        <b>Припустимо, хлопчик каже щось погане дівчинці
+        </b>
+      </p>
+      <p>58.3.
+        <b>Як Ви вважаєте, це неправильно, якщо дівчинка накричить на нього?</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05804">
+    <text>
+      <p>
+        <b>Припустимо, хлопчик каже щось погане дівчинці
+        </b>
+      </p>
+      <p>58.4.
+        <b>Як Ви вважаєте, це неправильно, якщо дівчинка вдарить його?</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05805">
+    <text>
+      <p>
+        <b>Припустимо, одна дівчинка каже щось погане іншій дівчинці, Мар’яні
+        </b>
+      </p>
+      <p>58.5.
+        <b>Як Ви вважаєте, це нормально, якщо Мар’яна накричить на неї?</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+  <question type="select" id="Q05806">
+    <text>
+      <p>
+        <b>Припустимо, одна дівчинка каже щось погане іншій дівчинці, Мар’яні
+        </b>
+      </p>
+      <p>58.6.
+        <b>Як Ви вважаєте, це нормально, якщо Мар’яна її вдарить?</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+  <question type="select" id="Q05807">
+    <text>
+      <p>
+        <b>Припустимо, дівчинка каже щось погане хлопчику
+        </b>
+      </p>
+      <p>58.7.
+        <b>Як ви вважаєте, це неправильно, якщо хлопчик накричить на неї?</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05808">
+    <text>
+      <p>
+        <b>Припустимо, дівчинка каже щось погане хлопчику
+        </b>
+      </p>
+      <p>58.8.
+        <b>Як ви вважаєте, це неправильно, якщо хлопчик її вдарить?</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05809">
+    <text>
+      <p>
+        <b>Припустимо, хлопчик вдарив іншого хлопчика, Івана
+        </b>
+      </p>
+      <p>58.9.
+        <b>Як Ви вважаєте, це неправильно, якщо Іван теж його вдарить?</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05810">
+    <text>
+      <p>
+        <b>Припустимо, хлопчик вдарив дівчинку
+        </b>
+      </p>
+      <p>58.10.
+        <b>Як Ви вважаєте, це нормально, якщо дівчинка теж його вдарить?</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+  <question type="select" id="Q05811">
+    <text>
+      <p>
+        <b>Припустимо, дівчинка вдарила іншу дівчинку, Мар’яну
+        </b>
+      </p>
+      <p>58.11.
+        <b>Як ви вважаєте, це неправильно, якщо Мар’яна теж її вдарить?</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05812">
+    <text>
+      <p>
+        <b>Припустимо, дівчинка вдарила хлопчика
+        </b>
+      </p>
+      <p>58.12.
+        <b>Як ви вважаєте, це нормально, якщо хлопчик теж її вдарить?</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+  <question type="select" id="Q05813">
+    <text>
+      <p>58.13.
+        <b>Загалом, це неправильно – бити інших людей</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05814">
+    <text>
+      <p>58.14.
+        <b>Якщо ти злий, це нормально – говорити погані речі іншим людям</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+  <question type="select" id="Q05815">
+    <text>
+      <p>58.15.
+        <b>Загалом, це нормально – кричати на інших і говорити погані речі</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+  <question type="select" id="Q05816">
+    <text>
+      <p>58.16.
+        <b>Зазвичай це нормально – штовхати чи підштовхувати інших людей, якщо ти злий</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+  <question type="select" id="Q05817">
+    <text>
+      <p>58.17.
+        <b>Неправильно ображати інших людей</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05818">
+    <text>
+      <p>58.18.
+        <b>Неправильно вивільняти гнів на інших, кажучи погані речі, коли ти злий</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05819">
+    <text>
+      <p>58.19.
+        <b>Загалом, неправильно вступати в бійки з іншими</b>
+      </p>
+    </text>
+    <answer>1) це насправді неправильно</answer>
+    <answer>2) це може бути неправильним</answer>
+    <answer>3) це може бути нормальним</answer>
+    <answer>4) це цілком нормально</answer>
+  </question>
+  <question type="select" id="Q05820">
+    <text>
+      <p>58.20.
+        <b>Загалом, нормально вивільняти гнів на інших, використовуючи фізичну силу</b>
+      </p>
+    </text>
+    <answer>1) це цілком нормально</answer>
+    <answer>2) це може бути нормальним</answer>
+    <answer>3) це може бути неправильним</answer>
+    <answer>4) це насправді неправильно</answer>
+  </question>
+
+  <stickytext>
+    <text>
+      <p>
+        <b>Дайте відповідь, обравши варіант, який найбільш точно відповідає
+          дійсності
+        </b>
+      </p>
+    </text>
+    <question type="select" id="Q05901">
+      <text>
+        <p>1.
+          <b>Як часто Ви обговорюєте з близькими людьми свої ПОЧУТТЯ?</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select" id="Q05902">
+      <text>
+        <p>2.
+          <b>Як часто Ви обговорюєте з близькими людьми свої СТОСУНКИ?</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select" id="Q05903">
+      <text>
+        <p>3.
+          <b>Як часто Ви обговорюєте з близькими людьми свої ЗНАННЯ?</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select" id="Q05904">
+      <text>
+        <p>4.
+          <b>Як часто Ви обговорюєте з близькими людьми свій ДОСВІД?</b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+  </stickytext>
+  <stickytext>
+    <text>
+      <p>
+        <b>Дайте відповідь, обравши варіант, який найбільш точно відповідає
+          дійсності
+        </b>
+      </p>
+    </text>
+    <question type="select" id="Q06001">
+      <text>
+        <p>1.
+          <b>Чи трапляється, що у роздумах або розмовах Ви відмічаєте, що
+            з'явилося щось нове у Ваших ПОЧУТТЯХ?
+          </b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select" id="Q06002">
+      <text>
+        <p>2.
+          <b>Чи трапляється, що у роздумах або розмовах Ви відмічаєте, що
+            з'явилося щось нове у Ваших СТОСУНКАХ?
+          </b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select" id="Q06003">
+      <text>
+        <p>3.
+          <b>Чи трапляється, що у роздумах або розмовах Ви відмічаєте, що
+            з'явилося щось нове у Ваших ЗНАННЯХ?
+          </b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+    <question type="select" id="Q06004">
+      <text>
+        <p>4.
+          <b>Чи трапляється, що у роздумах або розмовах Ви відмічаєте, що
+            з'явилося щось нове у Вашому ДОСВІДІ?
+          </b>
+        </p>
+      </text>
+      <answer>ніколи</answer>
+      <answer>рідко</answer>
+      <answer>іноді</answer>
+      <answer>часто</answer>
+      <answer>дуже часто</answer>
+    </question>
+  </stickytext>
+
+  <question type="context">
+      <text>
+        <p>
+          <b>Ми вдячні за Вашу участь у дослідженні!</b>
+        </p>
+        <p>Опитування повністю завершено</p>
+        <p>Після отримання данних з усіх областей України, Ви зможете за своїмперсональним кодом отримати Ваші результати у порівнянні з іншими </p>
+        <p>
+          <b>Щиро дякуємо за відповіді!</b>
+        </p>
+      </text>
+  </question>
+    
+</questionary>

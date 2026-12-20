@@ -1,0 +1,27 @@
+<questionary lang="ukr">
+
+  <stickytext>
+    <text><b>Люди іноді висловлюють таке про демократичну політичну систему.</b></text>
+    <text>Скажіть, будь ласка, на скільки Ви згодні?</text>
+    <question type="select"><text><b>При демократії економічна система працює погано.</b></text>
+<answer>повністю погоджусь</answer>
+<answer>погоджусь</answer>
+<answer>не погоджусь</answer>
+<answer>категорично не погоджусь</answer></question>
+<question type="select"><text><b>Демократії нерішучі й у них занадто багато сварок.</b></text>
+<answer>повністю погоджусь</answer>
+<answer>погоджусь</answer>
+<answer>не погоджусь</answer>
+<answer>категорично не погоджусь</answer></question>
+<question type="select"><text><b>Демократії не вміють підтримувати порядок.</b></text>
+<answer>повністю погоджусь</answer>
+<answer>погоджусь</answer>
+<answer>не погоджусь</answer>
+<answer>категорично не погоджусь</answer></question>
+<question type="select"><text><b>Демократія може мати проблеми, але вона краща за будь-яку іншу форму правління.</b></text>
+<answer>повністю погоджусь</answer>
+<answer>погоджусь</answer>
+<answer>не погоджусь</answer>
+<answer>категорично не погоджусь</answer></question>
+</stickytext>
+</questionary>

@@ -1,0 +1,64 @@
+<questionary lang="ukr" xmlns="https://questionary.iris-psy.org.ua/schema2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://questionary.iris-psy.org.ua/schema2 https://questionary.iris-psy.org.ua/questionary2.xsd">
+	<!-- перевір кодування 	 Кінцеві самовизначення
+ utf-8 -->
+	<question type="scale" from="	1	" to="	9	">
+		<text>
+			<p>		</p>
+			<p>
+				<b>	Вкажіть ступінь наполегливості ваших намірів при виборі альтернативи  "ставлю в план вивчення" 	</b>
+			</p>
+			<p>	Оціни за 10-бальною шкалою		<i> 	(де <b>1</b> – дуже мала, <b>10</b> – дуже висока) 	</i>
+			</p>
+		</text>
+	</question>
+	<question type="scale" from="	1	" to="	9	">
+		<text>
+			<p>		</p>
+			<p>
+				<b>	Вкажіть ступінь впевненості у можливості за час вивчення курсу засвоїти перелік термінів	</b>
+			</p>
+			<p>	Оціни за 10-бальною шкалою,		<i> 	(де <b>1</b> – дуже мала, <b>10</b> – дуже висока) 	</i>
+			</p>
+		</text>
+	</question>
+	<question type="scale" from="	1	" to="	9	">
+		<text>
+			<p>		</p>
+			<p>
+				<b>	В якій мірі для вас характерний перфекціонізм?	</b>
+			</p>
+			<p>	Оціни за 10-бальною шкалою,		<i> 	(де <b>1</b> – дуже малій, <b>10</b> – дуже великій) 	</i>
+			</p>
+		</text>
+	</question>
+	<question type="scale" from="	1	" to="	9	">
+		<text>
+			<p>		</p>
+			<p>
+				<b>	Яка ймовірність що він проявиться у навчальному процесі?	</b>
+			</p>
+			<p>	Оціни за 10-бальною шкалою,		<i> 	(де <b>1</b> – дуже мала, <b>10</b> – дуже велика) 	</i>
+			</p>
+		</text>
+	</question>
+	<question type="scale" from="	1	" to="	9	">
+		<text>
+			<p>		</p>
+			<p>
+				<b>	В якій мірі для вас характерна прокрастинація (відкладання на потім) ?	</b>
+			</p>
+			<p>	Оціни за 10-бальною шкалою,		<i> 	(де <b>1</b> – дуже малій, <b>10</b> – дуже великій) 	</i>
+			</p>
+		</text>
+	</question>
+	<question type="scale" from="	1	" to="	9	">
+		<text>
+			<p>		</p>
+			<p>
+				<b>	Яка ймовірність що вона проявиться у навчальному процесі?	</b>
+			</p>
+			<p>	Оціни за 10-бальною шкалою,		<i> 	(де <b>1</b> – дуже мала, <b>10</b> – дуже велика) 	</i>
+			</p>
+		</text>
+	</question>
+</questionary>

@@ -1,0 +1,188 @@
+
+C:\_quest_new_compiler>call venv\Scripts\activate.bat
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:181:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+180 |             <p>Порівняйте два описи, які наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+181 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+182 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:201:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+200 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+201 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+202 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:228:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+227 |             <p>Порівняйте два описи, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+228 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+229 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:251:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+250 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+251 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+252 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:278:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+277 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+278 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+279 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:310:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+309 |             <p>Порівняйте два описи, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+310 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+311 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:330:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+329 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+330 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+331 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:357:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+356 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+357 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+358 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:384:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+383 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+384 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+385 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:411:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+410 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+411 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+412 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:443:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+442 |             <p>Порівняйте два описи, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+443 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+444 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:463:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+462 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+463 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+464 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:490:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+489 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+490 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+491 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:517:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+516 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+517 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+518 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:544:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+543 |             <p>Порівняйте два стовпчики, що наведено нижче, і виділіть відмінності, вибравши одну або кілька підходящих альтернатив</p>
+544 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+545 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:572:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+571 |             <p>Порівняйте три описи і виберіть правильні відповіді про суттєві відмінності</p>
+572 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+573 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:594:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+593 |             <p>Порівняйте три описи й виберіть правильні відповіді про суттєві відмінності</p>
+594 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+595 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:624:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+623 |             <p>Порівняйте три описи умінь і виберіть правильні відповіді про суттєві відмінності</p>
+624 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+625 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:654:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+653 |             <p>Порівняйте три описи комунікації і виберіть правильні відповіді про суттєві відмінності</p>
+654 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+655 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:684:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+683 |             <p>Порівняйте три описи критеріїв і виберіть правильні відповіді про суттєві відмінності</p>
+684 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+685 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:720:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+719 |             <p>Порівняйте два описи, що наведено нижче, вибравши одну або кілька підходящих альтернатив про відмінності</p>
+720 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+721 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:740:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+739 |             <p>Порівняйте два описи критеріїв у області знань, що наведено нижче, вибравши одну або кілька підходящих альтернатив</p>
+740 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+741 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:763:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+762 |             <p>Між парою описів, які знаходиться нижче, визначте істотну різницю</p>
+763 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+764 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:783:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+782 |             <p>Порівняйте два критерії компетентності  в області умінь, що наведено нижче, вибравши одну або кілька підходящих альтернатив</p>
+783 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+784 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:806:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+805 |             <p>Порівняйте два описи критеріїв компетентності  в області комунікації, що наведено нижче, вибравши одну або кілька підходящих альтернатив</p>
+806 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+807 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:833:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+832 |             <p>Порівняйте два описи критеріїв компетентності  в області автономії і відповідальності, що наведено нижче, вибравши одну або кілька підходящих альтернатив</p>
+833 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+834 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:865:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+864 |             <p>Порівняйте два описи, що наведено нижче, вибравши альтернативу про відмінності</p>
+865 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+866 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:885:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+884 |             <p>Порівняйте два критерії в області знань, що наведено нижче, вибравши одну або кілька підходящих альтернатив</p>
+885 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+886 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:908:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+907 |             <p>Порівняйте два описи критеріїв компетентності  в області умінь, що наведено нижче, вибравши одну або кілька підходящих альтернатив</p>
+908 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+909 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:935:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+934 |             <p>Порівняйте два описи критеріїв компетентності  в області комунікації, що наведено нижче, вибравши одну або кілька підходящих альтернатив</p>
+935 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+936 |                 <tr>
+
+out/2024_nrk11_ukr/2024_nrk11_ukr.xml:962:0 ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element 'table': This element is not expected.
+961 |             <p>Порівняйте два описи критеріїв компетентності  в області автономії і відповідальності, що наведено нижче, вибравши одну або кілька підходящих альтернатив</p>
+962 |             <table border="1" cellpadding="5" style="margin-bottom:10px">
+    . ^
+963 |                 <tr>
+

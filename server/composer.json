@@ -1,0 +1,6 @@
+{
+    "require": {
+        "laktak/hjson": "dev-master",
+        "google/recaptcha": "^1.2"
+    }
+}

@@ -1,0 +1,116 @@
+﻿<questionary lang="ukr">
+<question type="context">
+<text><p>Дане твердження характеризує людей, поведінку , ставлення до життя. Зіставте  їх з собою, своїм оточенням.</p><p>Оцініть міру згоди  за 4-бальною шкалою, де  1 – повністю не погоджусь, 2 –  не погоджусь,  3 – погоджусь, 4 – повністю погоджусь.</p></text>
+  </question>
+<stickytext>
+<text><p>Дане твердження характеризує людей, поведінку , ставлення до життя. Зіставте  їх з собою, своїм оточенням.</p><p>Оцініть міру згоди  за 4-бальною шкалою, де  1 – повністю не погоджусь, 2 –  не погоджусь,  3 – погоджусь, 4 – повністю погоджусь.</p></text>
+<question type="scale" from="1" to="4"><text><b>
+Абсолютна чесність необхідна для здорових стосунків
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Батьки несуть відповідальність за поведінку своїх дітей.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Все трапляється з певною причиною
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Голосування має бути обов’язковим для всіх, можливо, тоді ситуація буде кращою.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Гомосексуалізм є вродженим, люди просто такими народжуються.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Деяким людям, очевидно, не слід дозволяти голосувати.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Деякі люди завжди будуть незадоволені, незважаючи на обставини.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Деякі люди по суті непоправні.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Деякі люди просто народжуються злими.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Дитячі хвороби – це природні хвороби, які роблять нас сильнішими, тому дітей не потрібно захищати від них.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Діти повинні бути захищені від усіх потенційних джерел бактерій і вірусів.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Діти, які виховуються серед геїв, можуть згодом самі стати геями.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Жодні стосунки не можуть вижити без білої брехні між партнерами.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Кожна людина здатна розвиватися і змінюватися.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Люди завжди спираються і покладаються один на одного.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Люди самі господарі своєї долі, незалежно від їх генетичної схильності.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Люди, по суті, є соціальними істотами, які схильні з’єднуватися та об’єднуватися з іншими.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Людина для своїх ближніх – вовк.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Ми не можемо очікувати, що одужаємо та вилікуємось самостійно, для цього і потрібні ліки.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Надмірне споживання будь чого шкідливо для організму.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Найкраще залишити організм самостійно боротися зі шкідливими впливами ззовні.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Натуральні добавки слід вживати в достатку, поки вони натуральні, вони не можуть вам зашкодити.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Натуральні ліки часто кращі і корисніші, ніж штучні.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Не варто занадто оберігати дітей, інакше вони не навчаться справлятися з проблемами.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Не можна вживати в надлишку їжу або рідину.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Ніколи не можна пити занадто багато води.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Нікому не повинно бути відмовлено в основних правах людини.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Обов’язок батьків – захистити дитину від усіх можливих проблем і розчарувань.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Організм людини регулюється і лікується сам, йому не потрібна допомога.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Основою будь-яких партнерських відносин є здорове спілкування.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Тіло людини є ідеальним прикладом розвитку природи.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+У природі немає ворога здоров’ю людини.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Усі діти за своєю природою невинні.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Усі частини Всесвіту певним чином пов’язані між собою.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Як би вони не намагалися, люди не можуть уникнути своєї генетичної спадщини.
+</b> </text></question>
+<question type="scale" from="1" to="4"><text><b>
+Якби для людей було природно об’єднуватися, не було б стільки вбивств і воєн.
+</b> </text></question>
+</stickytext>
+</questionary>

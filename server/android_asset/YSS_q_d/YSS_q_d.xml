@@ -1,0 +1,1285 @@
+<questionary lang="ukr"
+             xmlns="https://questionary.iris-psy.org.ua/schema2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://questionary.iris-psy.org.ua/schema2 https://questionary.iris-psy.org.ua/questionary2.xsd">
+  <question type="select">
+    <text>
+      <p>Даємо згоду на включення камери і мікрофону для розподілу відповідальності представника Школи юного науковця та представника дитини – учня Школи</p>
+      <p>Увага! Відповідь НІ унеможливить відповіді на запитання дитиною в дистанційному режимі. У такому випадку проходження анкети можливо за присутності представника Школи.</p>
+    </text>
+    <answer>Так</answer>
+    <answer>Ні</answer>
+  </question>
+  <question type="select" id="year">
+    <text>
+      <p>Як довго ти відвідував заняття в Школі юного науковця?</p>
+    </text>
+    <answer>1 рік</answer>
+    <answer>2 роки</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Звідки ти дізнався про Школу юного науковця?</p>
+      <p>від учителя в школі</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Звідки ти дізнався про Школу юного науковця?</p>
+      <p>від викладача з Малої академії наук</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Звідки ти дізнався про Школу юного науковця?</p>
+      <p>від своїх друзів, одн окласників</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Звідки ти дізнався про Школу юного науковця?</p>
+      <p>із сайту Малої академії наук</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Звідки ти дізнався про Школу юного науковця?</p>
+      <p>із соціальних мереж [фейсбук, інстаграм та ін.]</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Звідки ти дізнався про Школу юного науковця?</p>
+      <p>від своїх батьків</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <b>Ти дізнався про Школу юного науковця з іншого джерела?</b>
+    </text>
+    <answer>
+      Так
+      <input placeholder="(напишіть, що саме)"/>
+    </answer>
+    <answer>Ні</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чому ти вирішив відвідувати Школу юного науковця? Тобі хотілося:</p>
+      <p>більше нових знань</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чому ти вирішив відвідувати Школу юного науковця? Тобі хотілося:</p>
+      <p>щоб заняття були іншими, ніж в школі</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чому ти вирішив відвідувати Школу юного науковця? Тобі хотілося:</p>
+      <p>цікавих експериментів</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чому ти вирішив відвідувати Школу юного науковця? Тобі хотілося:</p>
+      <p>бути разом з подругою [другом]</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чому ти вирішив відвідувати Школу юного науковця? Тобі хотілося:</p>
+      <p>бути разом із старшим братом [сестричкою]</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чому ти вирішив відвідувати Школу юного науковця? Тобі хотілося:</p>
+      <p>знайти нових друзів, однодумців</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чому ти вирішив відвідувати Школу юного науковця? Тобі хотілося:</p>
+      <p>бути більш самостійним</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чому ти вирішив відвідувати Школу юного науковця? Тобі хотілося:</p>
+      <p>порадувати батьків, які хотіли, щоб я її відвідував</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чому ти вирішив відвідувати Школу юного науковця? Тобі хотілося:</p>
+      <p>Може щось інше?</p>
+    </text>
+    <answer>
+      Так
+      <input placeholder="(Напиши, що)"/>
+    </answer>
+    <answer>Ні</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи подобалося тобі займатися в Школі юного науковця?</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="context">
+    <text>
+      <p>Давай пригадаємо, про що ти на цих заняттях дізнався.</p>
+    </text>
+  </question>
+  <question type="select">
+    <text>
+      <p>Вкажи, чим займається наука?</p>
+    </text>
+    <answer>вивчає, як влаштований світ, здобуває про нього нові знання</answer>
+    <answer>виробляє різні матеріальні блага для людини [машини і механізми, одяг і їжу, побутові прибори, меблі тощо]</answer>
+    <answer>створює художні твори</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Вибери, яке з цих слів є назвою науки:</p>
+    </text>
+    <answer>гармонія</answer>
+    <answer>зоологія</answer>
+    <answer>інтеграл</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Яка з цих наук вивчає ЖИВІ організми?</p>
+    </text>
+    <answer>астрономія</answer>
+    <answer>археологія</answer>
+    <answer>біологія</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Вкажи, досліди з якої науки ви проводили на заняттях?</p>
+    </text>
+    <answer>фізика</answer>
+    <answer>спелеологія</answer>
+    <answer>геологія</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Вкажи, досліди з якої науки ви проводили на заняттях?</p>
+    </text>
+    <answer>археологія</answer>
+    <answer>хімія</answer>
+    <answer>соціологія</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Вкажи, що із цього має робити саме наука, в чому її функції?</p>
+    </text>
+    <answer>досліджувати невідоме</answer>
+    <answer>ставити рекорди</answer>
+    <answer>будувати міста</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>А із цього, що має робити саме наука?</p>
+      <p>лікувати людей</p>
+    </text>
+    <answer>робити прогнози на майбутнє</answer>
+    <answer>слідкувати за чистотою довкілля</answer>
+    <script>
+      <load>year</load>
+      <load>skip1</load>
+      <beforecreate>
+        if (API.getQuestValue("year") == 1) {
+          API.goto("skip1");
+        }
+      </beforecreate>
+    </script>
+  </question>
+  <question type="select">
+    <text>
+      <p>А із цього, що має робити саме наука?</p>
+    </text>
+    <answer>пояснювати різні явища</answer>
+    <answer>виробляти корисні речі</answer>
+    <answer>надавати допомогу в надзвичайних ситуаціях</answer>
+  </question>
+  <question type="select" id="skip1">
+    <text>
+      <p>Вибери, на яке з цих запитань здебільшого шукає відповіді наука?</p>
+    </text>
+    <answer>Де?</answer>
+    <answer>Чому?</answer>
+    <answer>Коли?</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>А на яке з цих запитань здебільшого шукає відповіді наука?</p>
+    </text>
+    <answer>Навіщо?</answer>
+    <answer>Як?</answer>
+    <answer>Куди?</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Вибери, за допомогою якого інструменту вчені досліджують космічні тіла і явища:</p>
+    </text>
+    <answer>
+      <image>image004.jpg</image>
+    </answer>
+    <answer>
+      <image>image005.jpg</image>
+    </answer>
+    <answer>
+      <image>image006.jpg</image>
+    </answer>
+    <script>
+      <load>year</load>
+      <load>skip2</load>
+      <beforecreate>
+        if (API.getQuestValue("year") == 1) {
+          API.goto("skip2");
+        }
+      </beforecreate>
+    </script>
+  </question>
+  <question type="select">
+    <text>
+      <p>Вибери, за допомогою якого інструменту вчені досліджують невидиме для ока, щось дуже малого розміру</p>
+    </text>
+    <answer>
+      <image>image007.jpg</image>
+    </answer>
+    <answer>
+      <image>image008.jpg</image>
+    </answer>
+    <answer>
+      <image>image009.jpg</image>
+    </answer>
+  </question>
+  <question type="select" id="skip2">
+    <text>
+      <p>У який спосіб науковці здобувають нові знання, вивчають світ? Яка відповідь з цих трьох є правильною?</p>
+    </text>
+    <answer>проводять спостереження</answer>
+    <answer>розпитують старших мудрих людей</answer>
+    <answer>фантазують</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>У який спосіб науковці здобувають нові знання, вивчають світ? А з цих трьох яка відповідь є правильною?</p>
+    </text>
+    <answer>гадають на картах Таро</answer>
+    <answer>чекають, коли побачать віщий сон</answer>
+    <answer>ставлять експерименти</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>У який спосіб науковці здобувають нові знання, вивчають світ? А з цих трьох яка відповідь є правильною?</p>
+    </text>
+    <answer>моляться</answer>
+    <answer>проводять досліди</answer>
+    <answer>багато сплять</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Добери до картинки назву експерименту, який ви робили в Школі юного науковця?</p>
+      <p>
+        <image>image010.jpg</image>
+      </p>
+      <p>
+        <image>image011.jpg</image>
+      </p>
+    </text>
+    <answer>садочок цвілі</answer>
+    <answer>будиночок для жаби</answer>
+    <answer>індикатор з кольорової капусти</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Добери до картинки назву експерименту, який ви робили в Школі юного науковця</p>
+      <p>
+        <image>image012.jpg</image>
+      </p>
+    </text>
+    <answer>індикатор з кольорової капусти</answer>
+    <answer>спостерігач за корінням</answer>
+    <answer>дощові краплі</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Дію якого закону демонструють ці фотографії?</p>
+      <p>
+        <image>image013.jpg</image>
+      </p>
+      <p>
+        <image>image014.jpg</image>
+      </p>
+      <p>
+        <image>image015.jpg</image>
+      </p>
+    </text>
+    <answer>закон Бернуллі</answer>
+    <answer>закон всесвітнього тяжіння</answer>
+    <answer>закон Архімеда</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Який орган помилявся в цих дослідах?</p>
+      <p>
+        <image>image016.jpg</image>
+      </p>
+    </text>
+    <answer>око</answer>
+    <answer>вухо</answer>
+    <answer>ніс</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Завершіть визначення поняття: ПРИПУЩЕННЯ, яке пояснює причину явища – це:</p>
+    </text>
+    <answer>фантазія</answer>
+    <answer>гіпотеза</answer>
+    <answer>доказ</answer>
+    <script>
+      <load>year</load>
+      <load>skip3</load>
+      <beforecreate>
+        if (API.getQuestValue("year") == 1) {
+          API.goto("skip3");
+        }
+      </beforecreate>
+    </script>
+  </question>
+  <question type="select" id="skip3">
+    <text>
+      <p>Завершіть визначення поняття: РЕЧОВИНА, яка змінює забарвлення і цим вказує, що відбувається хімічна реакція – це:</p>
+    </text>
+    <answer>індикатор</answer>
+    <answer>навігатор</answer>
+    <answer>стимулятор</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Пригадай, де відбувалося це заняття?</p>
+      <p>
+        <image>image017.jpg</image>
+      </p>
+    </text>
+    <answer>в обсерваторії</answer>
+    <answer>в планетарії</answer>
+    <answer>в лабораторії</answer>
+    <script>
+      <load>year</load>
+      <load>skip4</load>
+      <beforecreate>
+        if (API.getQuestValue("year") == 1) {
+          API.goto("skip4");
+        }
+      </beforecreate>
+    </script>
+  </question>
+  <question type="select">
+    <text>
+      <p>А де відбувалося це заняття?</p>
+      <p>
+        <image>image018.jpg</image>
+      </p>
+    </text>
+    <answer>у кінотеатрі</answer>
+    <answer>в анімаційній студії</answer>
+    <answer>на стадіоні</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>А де відбувалося це заняття</p>
+      <p>
+        <image>image019.jpg</image>
+      </p>
+    </text>
+    <answer>в експериментаніумі</answer>
+    <answer>в Інституті біохімії</answer>
+    <answer>у Політехнічному інституті</answer>
+  </question>
+  <question type="select" id="skip4">
+    <text>
+      <p>Пригадай, де відбувалося це заняття?</p>
+      <p>
+        <image>image020.jpg</image>
+      </p>
+    </text>
+    <answer>в обсерваторії</answer>
+    <answer>в планетарії</answer>
+    <answer>у Політехнічному інституті</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>А де відбувалося це заняття</p>
+      <p>
+        <image>image021.jpg</image>
+      </p>
+    </text>
+    <answer>в експериментаніумі</answer>
+    <answer>в Інституті біохімії</answer>
+    <answer>в обсерваторії</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image022.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+    <script>
+      <load>year</load>
+      <load>skip5</load>
+      <beforecreate>
+        if (API.getQuestValue("year") == 2) {
+          API.goto("skip5");
+        }
+      </beforecreate>
+    </script>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image024.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image016.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image025.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image013.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select" id="skip5">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image022.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+    <script>
+      <load>year</load>
+      <load>skip6</load>
+      <beforecreate>
+        if (API.getQuestValue("year") == 1) {
+          API.goto("skip6");
+        }
+      </beforecreate>
+    </script>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image024.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image026.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image014.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image016.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image027.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image028.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image029.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image030.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image025.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи сподобалося тобі робити ці досліди? Вибери смайлик, який відповідає твоєму ставленню</p>
+      <p>
+        <image>image031.jpg</image>
+      </p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image023.png</image>
+    </answer>
+  </question>
+  <question type="select" id="skip6">
+    <text>
+      <p>Чи подобалося тобі виконувати домашні завдання?</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+    <answer>
+      <image>image032.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>В якому з цих дослідів вивчалася живі організми?</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image013.jpg</image>
+    </answer>
+    <answer>
+      <image>image033.jpg</image>
+    </answer>
+    <answer>
+      <image>image034.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Який з цих дослідів демонстрував хімічні реакції?</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image033.jpg</image>
+    </answer>
+    <answer>
+      <image>image035.jpg</image>
+    </answer>
+    <answer>
+      <image>image036.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи хотів би [хотіла би] ти, щоб в цьому році на заняттях було більше</p>
+      <p>дослідів і експериментів</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи хотів би [хотіла би] ти, щоб в цьому році на заняттях було більше</p>
+      <p>розповідей вчителя про цікаві факти</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи хотів би [хотіла би] ти, щоб в цьому році на заняттях було більше</p>
+      <p>екскурсій в музеї, наукові установи</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи хотів би [хотіла би] ти, щоб в цьому році на заняттях було більше</p>
+      <p>тренування моїх вмінь досліджувати</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи хотів би [хотіла би] ти, щоб в цьому році на заняттях було більше</p>
+      <p>тестів для перевірки моїх здібностей</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи хотів би [хотіла би] ти, щоб в цьому році на заняттях було більше</p>
+      <p>домашніх завдань</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи хотів би [хотіла би] ти, щоб в цьому році на заняттях було більше</p>
+      <p>розповідей про наукові відкриття сьогодні</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи хотів би [хотіла би] ти, щоб в цьому році на заняттях було більше</p>
+      <p>розповідей про те, як наука бачить майбутнє</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи хотів би [хотіла би] ти, щоб в цьому році на заняттях було більше</p>
+      <p>розповідей про великих українських науковців</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image003.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи розповідав ти своїм друзям про Школу юного науковця?</p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Зараз пишеться книжка про Школу юного науковця. Ти хотів би, щоб у ній були згадки і про твої досягнення?</p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>не знаю</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Ти хотів би, щоб у книжці про Школу юного науковця. були твої фото?</p>
+    </text>
+    <answer>так</answer>
+    <answer>ні</answer>
+    <answer>не знаю</answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи подобалося тобі на заняттях</p>
+      <p>дізнаватися нове [багато нового і цікавого]</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи подобалося тобі на заняттях</p>
+      <p>ставити досліди та експерименти</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи подобалося тобі на заняттях</p>
+      <p>вчитися спостерігати, думати</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи подобалося тобі на заняттях</p>
+      <p>дізнаватися, чому і як щось відбувається</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи подобалося тобі на заняттях</p>
+      <p>спілкуватися з іншими дітьми</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи подобалося тобі на заняттях</p>
+      <p>працювати разом з іншими дітьми</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи подобалося тобі на заняттях</p>
+      <p>спостерігати за своїми успіхами [діями]</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question type="select">
+    <text>
+      <p>Чи подобалося тобі що на заняттях</p>
+      <p>можна було рухатися, а не сидіти на місці</p>
+      <p>обери потрібний смайлик</p>
+    </text>
+    <answer>
+      <image>image001.jpg</image>
+    </answer>
+    <answer>
+      <image>image002.jpg</image>
+    </answer>
+  </question>
+  <question>
+    <text>
+      <p>Якщо ти складеш смайлики в тому порядку, як відбувається процес мислення, пошук істини, то отримаєш девіз юного науковця.</p>
+    </text>
+    <subquestion type="select">
+      <answer>
+        <image>image037.jpg</image>
+        домовляйся
+      </answer>
+      <answer>
+        <image>image038.jpg</image>
+        радій!
+      </answer>
+      <answer>
+        <image>image039.jpg</image>
+        сумнівайся
+      </answer>
+      <answer>
+        <image>image040.jpg</image>
+        перевіряй
+      </answer>
+    </subquestion>
+    <subquestion type="select">
+      <answer>
+        <image>image037.jpg</image>
+        домовляйся
+      </answer>
+      <answer>
+        <image>image038.jpg</image>
+        радій!
+      </answer>
+      <answer>
+        <image>image039.jpg</image>
+        сумнівайся
+      </answer>
+      <answer>
+        <image>image040.jpg</image>
+        перевіряй
+      </answer>
+    </subquestion>
+    <subquestion type="select">
+      <answer>
+        <image>image037.jpg</image>
+        домовляйся
+      </answer>
+      <answer>
+        <image>image038.jpg</image>
+        радій!
+      </answer>
+      <answer>
+        <image>image039.jpg</image>
+        сумнівайся
+      </answer>
+      <answer>
+        <image>image040.jpg</image>
+        перевіряй
+      </answer>
+    </subquestion>
+    <subquestion type="select">
+      <answer>
+        <image>image037.jpg</image>
+        домовляйся
+      </answer>
+      <answer>
+        <image>image038.jpg</image>
+        радій!
+      </answer>
+      <answer>
+        <image>image039.jpg</image>
+        сумнівайся
+      </answer>
+      <answer>
+        <image>image040.jpg</image>
+        перевіряй
+      </answer>
+    </subquestion>
+  </question>
+
+</questionary>

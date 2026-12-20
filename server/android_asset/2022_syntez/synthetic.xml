@@ -1,0 +1,86 @@
+﻿<questionary lang="ukr">
+<question type="context">
+<text>
+<p>
+<b>Будь ласка, використовуйте наступну шкалу, щоб визначити ступінь Вашої згоди чи незгоди з кожним із наведених нижче тверджень. Спробуйте описати своє ставлення точно і загалом.</b>
+</p>
+Оцініть твердження за 6-ти бальною шкалою від 1 до 6.
+</text>
+</question>
+<stickytext>
+<text><p>Оцініть твердження за 6-ти бальною шкалою від 1 до 6, де 1 – зовсім не згоден; 2 – не згоден; 3 – скоріше не згоден, ніж згоден; 4 – скоріше згоден, ніж не згоден; 5 – згоден; 6 – цілком згоден.</p>
+<p> <b>Чи згодні особисто ви із судженням: </b> </p></text>
+<question type="scale" from="1" to="6"><text><b>Переможців не судять.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Правила для всіх зроблено, щоб їх порушувати.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Відповідальність – це коли зверху скажуть, що буде покарання.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Є межі людяності, які ніколи не можна переходити.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>До приниження можна звикнути і не помічати, коли це не має значення.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Принижувати інших взагалі-то приємно.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Я хочу жити добре, але ще більше я хочу жити краще, чим інші.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Світ треба змінювати разом із змінами себе самого.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Я створюю цю країну такою, якою я хотів би її бачити.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Я вимушений жити в цій країні і миритися з тим, якою вона є.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Я не люблю, коли кажуть, що ми такі ж самі, як і всі.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Відчувати якусь провину – це не для мене.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Примус до співпраці під страхом покарання за незгоду  – це нормально.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Коли хтось має більше, чим я (наприклад, комфорту), мені хочеться його покарати за цю несправедливість.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Довіряти можна лише тим фактам, які особисто підтвердив наш президент.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Насильство і жорстокість цілком виправдані необхідністю боротися з потенційним ворогом.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Коли я думаю про велику місію своєї країни, я готовий знищити будь кого, хто стане на перешкоді.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Освіта і культура мають підтримувати великі ідеї і головного лідера країни.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Неприпустима критика лідера країни в будь-яких медіа, це принижує весь народ.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Загальнолюдські цінності – це, мабуть, про релігію.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Найкраще для мене – бути поза будь-якою політикою.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Відстоювати свободу самостійно приймати рішення про те, як жити в моїй країні, - це дуже важливо.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Потрібно брати участь у створенні правил, щоб врахувати інтереси всіх.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Наші люди відображають правильну картину світу, а хто думає інакше – зомбований ворожою пропагандою.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Нікому в суспільстві не можна довіряти, всі брешуть.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Моя країна набагато краща, чим всі інші, тому вороги нам заздрять і бажають нам зла.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Якщо ми не нападем, то нас знищать.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Мораль нашої країни набагато вища, чим будь-якої іншої.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Війна виправдовує будь-які злочини переможця.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Співчувати переживаннямчужих взагалі не варто, їхні біди не маютьдля мене значення.</b></text></question>
+</stickytext>
+<question type="context">
+<text>
+<p>
+<b>Спробуйте уявити інших людей, з якими Вам, можливо, прийдеться конкурувати. Наскільки вони були б згодні з наведеними нижче судженнями?  Описуйте їхню позицію загалом, орієнтуючись на висловлені ними думки і здійснені вчинки.</b>
+</p>
+Оцініть твердження за 6-ти бальною шкалою від 1 до 6.
+</text>
+</question>
+<stickytext>
+<text><p>Оцініть твердження за 6-ти бальною шкалою від 1 до 6, де 1 – вони зовсім не згодні; 2 – не згодні; 3 – скоріше не згодні, ніж згодні; 4 – скоріше згодні, ніж не згодні; 5 – згодні; 6 – вони цілком згодні.</p>
+<p> <b>Наскільки ІНШІ ЛЮДИ згодні з судженням:</b> </p></text>
+<question type="scale" from="1" to="6"><text><b>Переможців не судять.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Правила для всіх зроблено, щоб їх порушувати.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Відповідальність – це коли зверху скажуть, що буде покарання.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Є межі людяності, які ніколи не можна переходити.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>До приниження можна звикнути і не помічати, коли це не має значення.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Принижувати інших взагалі-то приємно.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Я хочу жити добре, але ще більше я хочу жити краще, чим інші.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Світ треба змінювати разом із змінами себе самого.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Я створюю цю країну такою, якою я хотів би її бачити.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Я вимушений жити в цій країні і миритися з тим, якою вона є.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Я не люблю, коли кажуть, що ми такі ж самі, як і всі.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Відчувати якусь провину – це не для мене.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Примус до співпраці під страхом покарання за незгоду  – це нормально.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Коли хтось має більше, чим я (наприклад, комфорту), мені хочеться його покарати за цю несправедливість.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Довіряти можна лише тим фактам, які особисто підтвердив наш президент.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Насильство і жорстокість цілком виправдані необхідністю боротися з потенційним ворогом.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Коли я думаю про велику місію своєї країни, я готовий знищити будь кого, хто стане на перешкоді.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Освіта і культура мають підтримувати великі ідеї і головного лідера країни.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Неприпустима критика лідера країни в будь-яких медіа, це принижує весь народ.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Загальнолюдські цінності – це, мабуть, про релігію.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Найкраще для мене – бути поза будь-якою політикою.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Відстоювати свободу самостійно приймати рішення про те, як жити в моїй країні, - це дуже важливо.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Потрібно брати участь у створенні правил, щоб врахувати інтереси всіх.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Наші люди відображають правильну картину світу, а хто думає інакше – зомбований ворожою пропагандою.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Нікому в суспільстві не можна довіряти, всі брешуть.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Моя країна набагато краща, чим всі інші, тому вороги нам заздрять і бажають нам зла.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Якщо ми не нападем, то нас знищать.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Мораль нашої країни набагато вища, чим будь-якої іншої.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Війна виправдовує будь-які злочини переможця.</b></text></question>
+<question type="scale" from="1" to="6"><text><b>Співчувати переживаннямчужих взагалі не варто, їхні біди не маютьдля мене значення.</b></text></question>
+</stickytext>
+</questionary>

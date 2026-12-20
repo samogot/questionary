@@ -1,0 +1,32 @@
+﻿<questionary lang="ukr">
+<question type="context">		
+    <text>			
+      <p>			
+        <b>Уявіть людей своєї країни як політичну націю, далі це називається українець, українці...</b>			
+      </p>			
+<p>Далі будуть наводитися судження.</p>
+<p>Оцініть міру згоди з кожним за 7-бальною шкалою: від 1 – зовсім не згоден до 7 – повністю згоден.</p>
+</text>			
+  </question>			
+<stickytext>   
+    <text>   
+      <p>Оцініть міру згоди за 7-бальною шкалою: від 1 – зовсім не згоден до 7 – повністю згоден.</p>   
+    </text>   
+<question type="scale" from="1" to="7"><text><b> Я відчуваю зв’язок з українцями. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Я відчуваю солідарність з українцями. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Я відчуваю прихильність до українців. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Я радий бути українцем. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Я думаю, що українцям є чим пишатися. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Приємно бути українцем. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Будучи українцем, я відчуваю себе добре. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Я часто думаю про те, що я українець. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Те, що я українець, є важливою частиною моєї ідентичності</b></text></question>
+<question type="scale" from="1" to="7"><text><b> Бути українцем є важливою частиною того, як я себе бачу. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> У мене багато спільного з пересічним українцем. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Я схожий на звичайну людину України. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Українські люди мають багато спільного один з одним. </b></text></question>
+<question type="scale" from="1" to="7"><text><b> Українські люди дуже схожі один на одного. </b></text></question>
+
+</stickytext>
+
+</questionary>   

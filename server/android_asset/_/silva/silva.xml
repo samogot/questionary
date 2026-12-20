@@ -1,0 +1,39 @@
+﻿<questionary lang="ukr">
+<question type="context">
+    <text>
+      <p>
+ <b>Люди іноді висловлюють таке про політиків.</b>
+      </p>
+<p>Скажіть, будь ласка, на скільки Ви згодні з такими судженнями? Оцініть міру згоди  за 7-бальною шкалою: від 1 – зовсім не згоден до 7 – повністю згоден.</p></text></question>
+<stickytext>
+    <text>
+<p>Оцініть міру згоди  за 7-бальною шкалою: від 1 – зовсім не згоден до 7 – повністю згоден.</p></text>
+<question type="scale" from="1" to="7"><text><b>
+Політики завжди повинні уважно прислухатися до проблем людей.
+</b></text></question>
+<question type="scale" from="1" to="7"><text><b>
+Політикам не обов’язково проводити час серед звичайних людей, щоб добре робити свою роботу.
+</b></text></question>
+<question type="scale" from="1" to="7"><text><b>
+Воля народу має бути найвищим принципом у політиці цієї країни.
+</b></text></question>
+<question type="scale" from="1" to="7"><text><b>
+Уряд в значній мірі керований групами інтересів, які піклуються тільки про себе.
+</b></text></question>
+<question type="scale" from="1" to="7"><text><b>
+Державні чиновники використовують свою владу, щоб покращити життя людей.
+</b></text></question>
+<question type="scale" from="1" to="7"><text><b>
+Чимало людей, які керують урядом,  не є чесними.
+</b></text></question>
+<question type="scale" from="1" to="7"><text><b>
+Ви можете визначити, хороша людина чи погана, якщо знаєте її політику.
+</b></text></question>
+<question type="scale" from="1" to="7"><text><b>
+Люди, з якими я не згоден політично, не є злими.
+</b></text></question>
+<question type="scale" from="1" to="7"><text><b>
+Люди, з якими я політично не згоден, просто дезінформовані.
+</b></text></question>
+</stickytext>
+</questionary>
