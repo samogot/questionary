@@ -13,6 +13,7 @@ $DEPLOY_PASSWORD_<TARGET>, the 1Password reference in "password_op_ref" (read wi
 How it works:
 - The file list and contents come from the git tree of the revision (`git archive`),
   so untracked files (generated pages, media, vendor/) are never uploaded or deleted.
+  Tracked files listed in not-deployed.txt stay in the repo only.
 - The remote keeps .deploy-manifest.json (blocked from the web by .htaccess):
   the deployed commit and the git blob id of every deployed file. Only files whose
   blob id differs are uploaded. Each file goes to a temporary name first and is then
@@ -319,7 +320,9 @@ def main():
     if target.get('require_reviewed', True) and not is_reviewed(commit):
         sys.exit(f'{commit[:12]} is not reviewed (not an ancestor of main); refusing to deploy to {args.target}')
     git_dir = run('jj', 'git', 'root').strip()
-    files = tree(git_dir, commit)
+    with open(os.path.join(HERE, 'not-deployed.txt'), encoding='utf-8') as f:
+        repo_only = {l.strip() for l in f if l.strip() and not l.startswith('#')}
+    files = {p: v for p, v in tree(git_dir, commit).items() if p not in repo_only}
     if not files:
         sys.exit(f'no {PREFIX} files in {commit[:12]}')
 
@@ -373,7 +376,8 @@ def main():
         if cur is not None and blob_id(cur) != manifest['files'].get(p) \
                 and not matches_redacted(base_data.get(p, b''), cur):
             drifted.append(p)
-    untracked_now = sorted(p for p in set(manifest['files']) - set(files) if not scheduled_for_removal(p))
+    untracked_now = sorted(p for p in set(manifest['files']) - set(files)
+                           if not scheduled_for_removal(p) and p not in repo_only)
     for p in changed:
         tag = 'new ' if remote_now[p] is None else 'drift' if p in drifted else 'upd '
         print(f'  {tag} {p}')

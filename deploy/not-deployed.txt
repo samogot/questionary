@@ -1,0 +1,4 @@
+# Files under server/ that belong in the repo but are never uploaded.
+
+# Python dependencies of the server scripts, for setting up an environment.
+requirements.txt
