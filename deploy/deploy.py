@@ -290,11 +290,16 @@ def main():
         if not args.force:
             sys.exit('Stopping. Bring those edits into the repo first, or rerun with --force to overwrite them.')
 
+    data = contents(git_dir, commit, changed)
+    placeholders = [p for p in changed if b'REDACTED_' in data[p]]
+    if placeholders:
+        sys.exit(f'{commit[:12]} has REDACTED_* secret placeholders in {", ".join(placeholders)}. '
+                 f'Deploying it would break the site; it is not a usable rollback target.')
+
     if args.dry_run:
         print(f'{len(changed)} to upload, {len(present)} to delete. Dry run: nothing changed.')
         return
 
-    data = contents(git_dir, commit, changed)
     for i, p in enumerate(changed, 1):
         print(f'  [{i}/{len(changed)}] {p}')
         remote.write(p, data[p], executable=files[p][0] == '100755')
