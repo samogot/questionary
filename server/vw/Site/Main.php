@@ -10,15 +10,6 @@
 </form>
 
 <br/><br/><br/>
-Залить базу<br/>
-<form action="upload.php" method="post" enctype="multipart/form-data">
-    <input type="file" name="uploadedfile"/>
-    <input type="text" placeholder="девайс" name="device"/>
-    <input type="text" placeholder="пароль" name="secure"/>
-    <input type="submit"/>
-</form>
-
-<br/><br/><br/>
 <form action="showBase.php" method="get">
     <input type="radio" name="action" value="1"/>Анкеты по людям<br/>
     <input type="radio" name="action" value="2"/>Анкеты по маршрутам<br/>
