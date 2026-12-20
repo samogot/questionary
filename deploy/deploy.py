@@ -6,8 +6,9 @@
     deploy/deploy.py staging --dry-run           # show what would change, touch nothing
 
 Targets are defined in deploy/targets.json (not in git; see targets.example.json).
-The FTP password comes from the target's "password" field, $DEPLOY_PASSWORD_<TARGET>,
-or a prompt.
+The FTP password comes from, in order: the target's "password" field,
+$DEPLOY_PASSWORD_<TARGET>, the 1Password reference in "password_op_ref" (read with
+`op read`), or a prompt.
 
 How it works:
 - The file list and contents come from the git tree of the revision (`git archive`),
@@ -205,6 +206,19 @@ def smoke_test(urls: list) -> bool:
     return ok
 
 
+def ftp_password(name: str, target: dict) -> str:
+    password = target.get('password') or os.environ.get('DEPLOY_PASSWORD_' + name.upper())
+    if password:
+        return password
+    ref = target.get('password_op_ref')
+    if ref:
+        result = subprocess.run(['op', 'read', '--no-newline', ref], capture_output=True, text=True)
+        if result.returncode != 0:
+            sys.exit(f'op read {ref} failed: {result.stderr.strip()}')
+        return result.stdout
+    return getpass.getpass(f'FTP password for {target["user"]}@{target["host"]}: ')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('target')
@@ -230,8 +244,7 @@ def main():
     if not files:
         sys.exit(f'no {PREFIX} files in {commit[:12]}')
 
-    password = (target.get('password') or os.environ.get('DEPLOY_PASSWORD_' + args.target.upper())
-                or getpass.getpass(f'FTP password for {target["user"]}@{target["host"]}: '))
+    password = ftp_password(args.target, target)
     remote = Remote(target, password, args.dry_run)
 
     raw = remote.read(MANIFEST)
