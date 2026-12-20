@@ -280,5 +280,8 @@ cython_debug/
 # Syncfusion bundle (13 MB); the pages load it from the CDN.
 /server/android_asset/js/ej.web.all.min.js
 
+# Per-site server secrets (see server/config/README.md).
+/server/config/secrets.php
+
 # Deploy credentials.
 /deploy/targets.json

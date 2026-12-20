@@ -1,7 +1,7 @@
 # Paths under the web root that deploys delete on the server (after a passing smoke test).
 # Deploys never delete anything else.
 
-# Replaced by ~/.site-config/<domain>/<site>.json (see server/config/README.md).
+# Replaced by config/secrets.php (see server/config/README.md).
 secrets.py
 __pycache__/
 

@@ -1,20 +1,25 @@
 # Server configuration and secrets
 
 Secrets are not in the repo. PHP (`lib/php/site_config.php`) and Python (`site_config.py`) read them
-from one JSON file **outside the web root**:
+from **`config/secrets.php`** in the web root, or from `$QUESTIONARY_CONFIG` if that environment
+variable is set.
 
-- `$QUESTIONARY_CONFIG`, if that environment variable is set;
-- otherwise `<home>/.site-config/<domain dir>/<site dir>.json`, following the hosting's `~/<domain>/<site>`
-  layout, so other sites on the same account can keep their own files next to it.
+Why inside the web root: the hosting's `open_basedir` only lets PHP read the web root itself
+(`~/iris-psy.org.ua/questionary`), so a file in the home directory can't be used. The file is
+protected twice:
 
-On the hosting, the web root is `~/iris-psy.org.ua/questionary`, so production reads
-`~/.site-config/iris-psy.org.ua/questionary.json`. A staging copy in `~/iris-psy.org.ua/questionary-staging`
-would read `~/.site-config/iris-psy.org.ua/questionary-staging.json`, so the two can never share credentials
-by accident.
+- `.htaccess` answers 404 for everything under `config/`;
+- its first line is `<?php exit; ?>`, so even if PHP serves it, the response is empty.
 
-Format (all keys required and non-empty; pages answer HTTP 500 otherwise):
+It is not in git (`.gitignore`), deploys never upload or delete it, and each site copy (production,
+staging) has its own, so they can't share credentials by accident. `deploy/targets.json` lists it
+under `required_remote_files`, so a deploy stops before uploading anything if it's missing.
 
-```json
+Format: the guard line, then JSON with all keys present and non-empty (pages answer HTTP 500
+otherwise):
+
+```
+<?php exit; ?>
 {
   "mysql_host": "irispsy.mysql.tools",
   "mysql_user": "...",
@@ -29,4 +34,4 @@ Format (all keys required and non-empty; pages answer HTTP 500 otherwise):
   `generate.php` and `bulletin.php`.
 - `recaptcha_secret`: the server-side reCAPTCHA key used by `register_new*.php`.
 
-Make the file readable only by your account: `chmod 700 ~/.site-config && chmod 600 ~/.site-config/*/*.json`.
+Make it readable only by your account: `chmod 600 config/secrets.php`.

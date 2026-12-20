@@ -1,7 +1,8 @@
-"""Deployment settings and secrets, loaded from a JSON file outside the web root.
+"""Deployment settings and secrets.
 
-Same file and lookup rules as lib/php/site_config.php: $QUESTIONARY_CONFIG if set,
-otherwise <home>/.site-config/<domain dir>/<site dir>.json. Format: see config/README.md.
+Same file and rules as lib/php/site_config.php: $QUESTIONARY_CONFIG if set, otherwise
+config/secrets.php in the web root (a PHP guard line followed by JSON).
+Format: see config/README.md.
 """
 import json
 import os
@@ -14,16 +15,16 @@ def config_path() -> str:
     env = os.environ.get('QUESTIONARY_CONFIG')
     if env:
         return env
-    root = os.path.dirname(os.path.abspath(__file__))
-    domain = os.path.dirname(root)
-    home = os.path.dirname(domain)
-    return os.path.join(home, '.site-config', os.path.basename(domain), os.path.basename(root) + '.json')
+    return os.path.join(os.path.dirname(os.path.abspath(__file__)), 'config', 'secrets.php')
 
 
 def load() -> dict:
     path = config_path()
     with open(path, encoding='utf-8') as f:
-        data = json.load(f)
+        text = f.read()
+    if text.startswith('<?php'):
+        text = text.split('\n', 1)[1] if '\n' in text else ''
+    data = json.loads(text)
     missing = [k for k in _REQUIRED if not isinstance(data.get(k), str) or not data[k]]
     if missing:
         raise RuntimeError(f'{path}: missing or empty keys: {", ".join(missing)}')

@@ -17,6 +17,8 @@ How it works:
   the deployed commit and the git blob id of every deployed file. Only files whose
   blob id differs are uploaded. Each file goes to a temporary name first and is then
   renamed, so no request sees a half-written file.
+- Before anything else, every path in the target's "required_remote_files" (e.g. the
+  server's config/secrets.php, which is not in git) must exist on the server.
 - Before uploading, the current remote copy of every file about to change is checked
   against the manifest. If it was edited on the server outside of deploys, the deploy
   stops and lists those files, so nobody's manual edits get overwritten silently.
@@ -246,6 +248,11 @@ def main():
 
     password = ftp_password(args.target, target)
     remote = Remote(target, password, args.dry_run)
+
+    missing = [f for f in target.get('required_remote_files', []) if not remote.exists(f)]
+    if missing:
+        sys.exit(f'{args.target} is missing {", ".join(missing)}; the deployed code needs it. '
+                 f'Upload it first (see server/config/README.md). Nothing was changed.')
 
     raw = remote.read(MANIFEST)
     if raw:

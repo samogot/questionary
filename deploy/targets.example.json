@@ -6,7 +6,13 @@
     "remote_dir": "/",
     "tls": true,
     "require_reviewed": false,
-    "smoke_urls": ["https://staging.example.org/", "https://staging.example.org/bulletin.php?bulletin_id=1"]
+    "smoke_urls": [
+      "https://staging.example.org/",
+      "https://staging.example.org/bulletin.php?bulletin_id=1"
+    ],
+    "required_remote_files": [
+      "config/secrets.php"
+    ]
   },
   "production": {
     "host": "ftp.example.com",
@@ -15,6 +21,12 @@
     "remote_dir": "/iris-psy.org.ua/questionary",
     "tls": true,
     "require_reviewed": true,
-    "smoke_urls": ["https://questionary.iris-psy.org.ua/", "https://questionary.iris-psy.org.ua/bulletin.php?bulletin_id=1"]
+    "smoke_urls": [
+      "https://questionary.iris-psy.org.ua/",
+      "https://questionary.iris-psy.org.ua/bulletin.php?bulletin_id=1"
+    ],
+    "required_remote_files": [
+      "config/secrets.php"
+    ]
   }
 }

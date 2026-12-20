@@ -1,12 +1,13 @@
 <?php
 /**
- * Deployment settings and secrets, loaded from a JSON file outside the web root.
+ * Deployment settings and secrets, loaded from config/secrets.php in the web root
+ * (or from $QUESTIONARY_CONFIG if that environment variable is set).
  *
- * The file is $QUESTIONARY_CONFIG if that environment variable is set, otherwise
- * <home>/.site-config/<domain dir>/<site dir>.json, following the hosting's
- * ~/<domain>/<site> layout: for the web root ~/iris-psy.org.ua/questionary it is
- * ~/.site-config/iris-psy.org.ua/questionary.json.
- * Format: see config/README.md. Written for old PHP versions on purpose.
+ * The hosting's open_basedir keeps PHP inside the web root, so the file can't live
+ * outside it. It is not in git and deploys never touch it. It is a PHP file that
+ * exits on its first line, followed by JSON, so requesting it over HTTP returns
+ * nothing even if the .htaccess block on config/ were lost.
+ * Format: see config/README.md. Written for PHP 5.6 on purpose.
  */
 
 function site_config_path()
@@ -15,9 +16,7 @@ function site_config_path()
     if ($env) {
         return $env;
     }
-    $root = dirname(dirname(dirname(__FILE__)));  // lib/php/ -> web root
-    $domain = dirname($root);
-    return dirname($domain) . '/.site-config/' . basename($domain) . '/' . basename($root) . '.json';
+    return dirname(dirname(dirname(__FILE__))) . '/config/secrets.php';  // lib/php/ -> web root
 }
 
 function site_config()
@@ -27,7 +26,11 @@ function site_config()
         return $config;
     }
     $path = site_config_path();
-    $data = is_readable($path) ? json_decode(file_get_contents($path), true) : null;
+    $raw = is_readable($path) ? file_get_contents($path) : false;
+    if ($raw !== false && strncmp($raw, '<?php', 5) === 0) {
+        $raw = (string)substr($raw, strpos($raw . "\n", "\n") + 1);  // drop the guard line
+    }
+    $data = $raw === false ? null : json_decode($raw, true);
     $required = array('mysql_host', 'mysql_user', 'mysql_password', 'mysql_database',
                       'master_password', 'recaptcha_secret');
     $ok = is_array($data);

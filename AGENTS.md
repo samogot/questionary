@@ -21,7 +21,8 @@
 
 ## Secrets and environments
 
-- Secrets live in a JSON config file outside the web root, never in the repo (see `server/config/README.md`).
+- Secrets live in `config/secrets.php` on each server (untracked, never in the repo; see
+  `server/config/README.md`). The hosting's `open_basedir` confines PHP to the web root.
 - The agent works only against staging (staging-only FTP and MySQL credentials). It has no production access
   and never deploys to production; the owner deploys reviewed revisions (`main`) with `deploy/deploy.py`.
 - Participants self-register at any time, so production changes must be backward compatible with published
