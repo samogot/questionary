@@ -1,0 +1,31 @@
+<script src="/android_asset/js/jquery.js"> </script>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+<script>
+	$('h2').prepend('<i class="fa fa-minus-square-o"> </i> ').click(function() {
+		if($(this).find('.fa-minus-square-o').length)
+			$(this).find('i').addClass('fa-plus-square-o').removeClass('fa-minus-square-o')
+				.end().nextUntil('h2').hide();
+		else
+			$(this).find('i').addClass('fa-minus-square-o').removeClass('fa-plus-square-o')
+				.end().nextUntil('h3').show().end().nextUntil('h2').filter('h3,.extra_html').show()
+				.find('i').addClass('fa-plus-square-o').removeClass('fa-minus-square-o');
+	});
+	$('h3').prepend('<i class="fa fa-minus-square-o"> </i> ').click(function() {
+		$(this).find('i').toggleClass('fa-plus-square-o').toggleClass('fa-minus-square-o')
+			.end().nextUntil('h2,h3').toggle();
+	});
+	$('<span class="button"><i class="fa fa-minus-square"></i> Згорнути всі &nbsp; </span>')
+		.insertBefore('h2:eq(0)').click(function(){
+			$('h2:eq(0)').nextAll(':not(h2)').hide();
+			$('h2 i').addClass('fa-plus-square-o').removeClass('fa-minus-square-o');
+		});
+	$('<span class="button"><i class="fa fa-plus-square"></i> Розгорнути всі </span>')
+		.insertBefore('h2:eq(0)').click(function(){
+			$('h2:eq(0)').nextAll(':not(h2)').show();
+			$('h2 i, h3 i').addClass('fa-minus-square-o').removeClass('fa-plus-square-o');
+		});
+</script>
+<style>
+	h2, h3, .button { cursor: pointer; }
+	h2:hover, h3:hover, .button:hover { text-decoration: underline; }
+</style>
